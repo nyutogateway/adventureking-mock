@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERBAL × CALLBACK × AK Web3.0 対談 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2023/02/c6ec9adfd6c3c42492e8594a8192a77b.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">VERBAL × CALLBACK × AK Web3.0 対談</h1>
+    <p class="post-hero__sub">Web3.0大航海時代の冒険者たち</p>
+    <p class="post-hero__date"><time datetime="2023-02-27">2023.02.27</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">インターネットが普及し、情報発信や商流など世界が急速な変化を遂げている。</p>
+<p class="post-lead">ホームページが普及した1990年頃〜2000年初頭頃を「Web1.0時代」、SNSが広まった2005年頃〜を「Web2.0時代」、そして昨今急に耳にするようになったブロックチェーン(暗号通貨／別称：仮想通貨)をつかう取引を「Web3.0時代」と区分けするのだそうだ。</p>
+<p class="post-lead">NFTやビットコインという言葉を耳にしたことがきっとあるのではないだろうか。</p>
+<p class="post-lead">それこそがWeb3.0の世界。</p>
+<p class="post-lead">これまで中央集権だった金融を、ブロックチェーンを使えば個人同士でやりとりができるという仕組みだ。</p>
+<p class="post-lead">面白いもので、情報もTVや雑誌からyoutubeなどの個人発信へとシフトしてきている中で、金融も徐々にその流れが出てきているというのである。</p>
+<p class="post-lead">「個」の時代。</p>
+<p class="post-lead">筆者にとってその感触が年々強くなっている。</p>
+<p class="post-lead">自分で考えた人だけが生き抜ける時代、とも言えるかもしれない。</p>
+<p class="post-lead">今回の鼎談はそんな”人生を切り拓く冒険野郎”と展開された。</p>
+<p class="post-lead">自ら帆を張り、自分で設計した航路と羅針盤を頼りにWeb3.0の荒波を進む2人の海賊。</p>
+<p class="post-lead">アーティスト(m-flo / TERIYAKI BOYZ®)、およびAMBUSH® CEOのVERBALとNFT配布プラットフォーム「コールバック」の共同創業者兼COO Dylan Westoverたちが今思う日本のNFTと未来や、いかに。</p>
+        <div class="post-meta">
+          <p class="post-credit">Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2023%2F02%2F27%2Fverbal-x-callback-x-ak-web3-0-%E5%AF%BE%E8%AB%87%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2023%2F02%2F27%2Fverbal-x-callback-x-ak-web3-0-%E5%AF%BE%E8%AB%87%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Photo: Chiaki Oshima</p>
+<p>Interview, text: Makiko Yamamoto</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/02/d38d15fe6d296abe2df55ccd1a7d5f6e.png.avif" alt="" loading="lazy"></figure>
+<p>VERBAL×CALLBACK×ADVENTURE KING限定NFT!</p>
+<p>QRコードから、もしくはこちらのリンクから無料でGET!!</p>
+<h2 class="post-heading">＜Web3.0時代＞</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">ADVENTURE KING (以下AK)</p>
+  </div>
+  <div class="chat__bubble">
+<p>お2人の出会いを教えてください。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>今年の6月14日に渋谷で行われたTHE NEW CONTEXT CONFERENCE 2022　”web3 Summer Gathering”というイベントでしたよね。出会ったその日にTERIYAKI BOYZ®のイベントに誘っていただいて…というのが始まりです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>同じ日だったね、確かに。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>僕は小さい頃からTERIYAKI BOYZ®を聴いていて。その世代なので嬉しかった！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>あの流れ不思議だったよね。会ってその日に「何やってんの？」みたいにライブに連れ込むみたいな。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/02/3ef639e2814d9423475488514a933c05.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>アメリカに半年ぐらいいてちょうどNYから東京に引っ越してきたばかりの時でした。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>あのイベントは良かったね。ジェイソン(Jaeson Ma：OP3N 共同創業者）はじめ、興味深い人が来ていて。お客さんはほとんどVC（ベンチャーキャピタル）だったけど、スピーカーはクリエイティブの人が多かったからね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね、世界中からWebの起業家が来ていた印象ですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>お二人とも、web系に造詣が深いですよね。VERBALさんがWeb3に興味を持たれたキッカケを教えてください。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>僕は元々VRから入ったんです。2010年くらいからモーションキャプチャスーツを使って、自分の音楽のステージのときにアバターを操作するということを、パフォーマンスの一環でやり始めたのが最初です。</p>
+<p>その流れで、モーションキャプチャスーツを駆使したエンタテインメントと、モーションキャプチャスーツのレンタル事業みたいなことを2012年くらいから始めました。</p>
+<p>そして近年、仮想空間でモーションキャプチャスーツを使えると知った矢先、コロナが始まって、みんな外に出られなくなった。ならば、バーチャルでライブやってみましょうということで始めたのがきっかけなんです。</p>
+<p>当時もNFTやブロックチェーンの存在は知っていましたが、自分の人生において、その使用用途が分らなかった。ただ、調べていくうちに、NFTを使ったデジタルウェアラブルなどのファッション分野でのビジネスモデルも構築できると知り、「NFTって面白いな」と。</p>
+<p>それでユーティリティとしてNFTを買い始め、勉強したところからどんどんWeb3にハマっていった感じですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>先日頂いたシルバーのNFTが初NFTになるんですか。(NFTリンク入れる)</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>あれはComplexCon(コンプレックスコン)という L.A.のロングビーチでやってるいイベントに僕たちがライブで参加するときに、名刺代わりに作ったもので、初めてではないんです。</p>
+<p>僕はm-floのほかに先ほど話にもあがったTERIYAKI BOYZ®のメンバーとしても活動しているんですが、その日はライブ前にファッション/Webに関するパネルディスカッションに登壇させていただいたんです。</p>
+<p>その登壇後に「セッション参加の記念にNFT配布します！ステッカーに携帯でタッチすれば貰えます！」と告知させていただいたところ、沢山の皆さんが声をかけてくださりNFTを配布したんです。 Complex Conって、アートやカルチャーなどの合同展示会みたいなフェスなんですけど、ファッション系の人たちが沢山あつまるんですよね。NFTのことをまだ理解していない人たちが多く来るので、NFTに対する障壁を減らすにはどうすればいいかなって思って。そんな人たちにも簡単にNFTをゲットできるように、ディランにお願いして急遽作ってもらったんです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ADVENTURE KINGでも2022年11月8日の創刊11周年記念イベント「皆既月食チャーターフライト」で CALLBACKのサポートをいただき初NFT(POAP)を発行するまでは、NFTに対して途方もなく難しい印象を抱いていました。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうそう、NFTってウォレットを開設したりしなきゃいけないイメージがあって、複雑そうじゃないですか。</p>
+<p>しかもUI(ユーザーインターフェイス)が全部英語のプラットフォームだから日本人にはさらに障壁が高い。</p>
+<p>でもCALLBACKは、スマホをタップするだけでゲットできるし、日本語だからわかりやすい。さらに、ウォレットを持っていない人も一時的に保管できる。</p>
+<p>まるでCALLBACKの回し者みたいな感じだけど(笑)、本当簡単で、みんなとても楽しんでくれたよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね。CALLBACKのサービスは初心者に対してNFTに触れる障壁をとても下げてくれました。VERBALさんはCALLBACK以外にもNFTを発行しているとか。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2023/02/7a0ece74c42254b6dd73c0e7221ceb91.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>AzukiというNFTのブランドがあるんですけど、そことAMBUSH®︎でコラボレーションしてフーディを作ったんです。フーディの肩のところにNFTチップが埋め込まれていて、Mint Day（NFT発行日）にそれをタップすると、Azukiの特別なNFTがMintされる仕組みになっています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>この取り組みのように、2022年夏くらいからファッションなどのリアルな世界とNFTがリンクしたプロジェクトを多々目にするようになりました。NFTに興味を持ち始めたのはちょうど2021年の後半くらいだったんですが、その時はゲームの中でお洋服や武器を買うという、ゲームが好きな方々の世界のツールかと思っていましたが、CALLBACKやAzukiのようにフィジカルなコンタクトでNFTをゲットするという。リアルとリンクさせたら一気に汎用性が広がる気がしています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>技術的にはリアルと連携するのはそこまでまだ広がっていませんが、商品にチップなどを埋め込み、商品とNFTを連携することで“商品が本物であるという証明”をする技術ができて、それは実際に活用されています。ブロックチェーンはWeb3のインフラで商品が存在する確認ができるという「透明性」が一番の強みかと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>海外では、NFTを会員証として使用して、そのNFTを持っていないと入れないクラブやバーがあると聞きました。NFTはコミュニティー形成の一つの手段にもなりうると。VERBALさんはどういう目的でNFTを活用されているのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>AMBUSH®︎においてはアクセスパスみたいにしたかったんです。例えば、AMBUSH®︎が発行する特定のNFTを持っていると、特設サイトにアクセスできて、AMBUSH®︎の実店舗で特別な商品が買えるとか、そういうことを実験的に実施しているところです。</p>
+<p>まだ日本だとファッション界隈でクリプト決済ができる実店舗の例がないので、これからだと思っています。要はNFTってゴルフの会員券みたいなものでもあり、ただ、トランスファー（売り買い）は自由というもの。</p>
+<p>ゴルフの会員権と違うのは、ゴルフ場にいちいち問い合わせたりしなくても、所有者が自由に次の人に売れる、という「オーナーシップのトランスファー」ができるのがブロックチェーンの魅力なのかなと。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね、ゴルフ会員のカードとかはやっぱりカントリークラブを通して売買しますけど、今のWeb3の技術を相互させたら、誰でもいつでもほぼ無料で売買できる。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>その場合、使用するブロックチェーン通貨は同じでなくてはいけないんでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>以前は同じである必要がありましたが、現在はそれも解消されました。わかりやすくお金に例えると、日本円でドルでもユーロでも買えるという技術ですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>NFT初心者でも、クレジットカード決済でNFTを買って、その後売ることができるということです。クロスチェーンみたいなことが出来るようにだんだんなってきていますね。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2023/02/9d2534345d3a8655d84900df6ca576a0-scaled-e1677452660792.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>法定通貨とブロックチェーンのミックスは理想的ですが、日本では法律がまだ整備されてないという懸念もありますね。何かあった時の対応が…。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>グレーエリアなのは確かです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>でも、だからこそ現在大手企業が入りづらい、そこにチャンスがあるという考え方もできますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>まだ知識も追いついていない面もあって、手がつけられていないのではないでしょうか。</p>
+<p>例えばアメリカでは、１つNFTを買ったら、もう1個もらえるというのもあるんですが、日本では景品法に引っかかっちゃうんですよ。</p>
+<p>僕たちが同じようなことをやろうとした時に、弁護士に「駄目です」ってめっちゃ怒られましたね(笑)。</p>
+<p>あとやり方によっては賭博法に引っかかることもある。NFT自体は合法ですが、その売り方や募集の仕方などには気をつけた方がいいですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>日本の法律が現状に全く追いついていないってことですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね。やはり理解度など、日本はちょっと遅れてるかな。でも3〜4年後には日本の決済インフラはブロックチェーンにほぼ対応すると思っています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>海外では通貨の一つになっているところもありますもんね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>ブラジルとかね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>先日、法定通貨の一つとしてブロックチェーン(ビットコイン)を採用しているエルサルバドル共和国大使館に行く機会がありました。</p>
+<p>国の政治・金融基盤が強固でない国では特に、暗号通貨という透明性の高い通貨を取り入れるのが実際とても効率的に働くと思いますね。。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">＜音楽業界とNFT＞</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>NFTと音楽の親和性はあると思いますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>VRでライブをやったりと色々な取り組みをしてきましたが、やっぱりコロナも少し落ち着いた今、ライブはリアルがいいという方向性になると思うんです。</p>
+<p>そうなるとNFTはデジタルライブチケットという使い方で音楽業界と関わっていく方が強くなるのかなと思います。</p>
+<p>実際、僕たちも、チケットをデジタル化して、年間チケットをNFTで売ろうとかそういった取り組みも水面下で進めているところです。</p>
+<p>NFTとエンタメって相性が良いんですが、音楽分野ではみんな模索してます。</p>
+<p>出版、レコード会社、現場など、色々な企業態が関わっているから、権利分散や配当をどうするのかとか、結構ややこしい。</p>
+<p>とはいえ、デジタルライブチケットとかはすぐに進むと思うんですけど…。</p>
+<p>いずれにしてもエンターテイメントはWeb3界隈の人達はむしろコンテンツとして欲しいのかなという印象はあります。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>今は無料配信、もしくはサブスクで音楽を聴くというのが主流になっていますよね。NFTを使ってミュージシャンが音楽そのもので潤う方法は模索できないんでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>原盤NFTを売っているミュージシャンはいますね。</p>
+<p>でもあまり買われていない。</p>
+<p>だって、例えばいくらDrake(ドレイク：現在シングルカタログで通算で1億8,400万枚相当の売上を達成しているラッパー)の曲でも同じ音をSpotifyで聴けるのに、原盤に5万ドルも出すのってどうなのと。熱狂的なファンならわかりますが、一般の人は音が聴ければそれでいいはず。</p>
+<p>そう考えると原盤を売るのはビジネスとしてあまり成立しない。</p>
+<p>あとはプレミアチケットみたいな使い方かな。これはものすごく有名なアーティストは数字出るんですよ。</p>
+<p>例えばNas(ナズ：ヒップホップ界のレジェンドと言われる)っていうラッパーがNFTを松竹梅の金額で出したんですが、一番高いものは1万ドルくらいして、ツアー中いつでも行けるVIP席2人分と、マーチャン（商品）ももらえるなどの特典がついてきたんだそうです。</p>
+<p>でもそれってNasだからこそ成立する「有名性ビジネスモデル」になっちゃう。</p>
+<p>本当はそれをさっき話したメーカーとかとまだ契約していないインディーズのアーティストとか使えるような座組みにしていかないと、活用と普及の加速に繋がらないのかなと思っています。</p>
+<p>そう考えるとNFTで音楽自体の普及は難しい。</p>
+<p>だから、さっき話した、エンタメでライブ見に行くとか、チケット感覚で広げていくっていう、そこじゃないかなと思いますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>やはりVERBALさんのファンは、webリテラシーが高い人が多いのでしょうか。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/02/54ad1c06f083dd2fdb165bfaf7dcf69d.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>それこそ、昨年3年ぶりに長崎県でライブに出演した時、お客さんたちはNFT初心者の方ばかりでしたが、「特設ブースに来てくれたらNFTあげますよ〜」みたいなことをしたら、100人以上来てくれましたね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>「暗号通貨持ってない、デジタルの知識ない、NFTって何？」っていう方々でも「NFTを獲得すればいいことあるよ」っていうVERBALの信用で、みんな獲得しに来てくれましたね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>もらって損はないしね。</p>
+<p>本当はね、それを何かのウォレットと接続して、あるサイトに行くと何か特別なことがあるとか、そういう使い方だともう少し画期的でいいのかなとも思いますけどね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>NFTだけではなく、有機的につなげていくことが必要なんです。そのための必要な要素が全部揃わないとせっかくプロジェクトを立ち上げても一回で終わってしまう。</p>
+<p>それを弊社が現在作成している技術なんですけど。</p>
+<p>ADVENTURE KINGのPOAPのNFTを獲得したから、コラボ先のファッションを買える、みたいな。やっぱりNFTもコラボが重要。</p>
+<p>コラボしてこの商品がかえるとか、経験に参加できるというエコシステムを作成しないと、やっぱりNFTプロジェクトは長持ちしない。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">＜NFTの未来＞</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>同感です。</p>
+<p>今後、VERBALさんとCALLBACKのネクストステージはエコシステムを作ってユーザーを囲い込んでいくというところですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>そういうのしたいよね。ウェアラブルを乗っけて、自社で作っているアバターがその中でスニーカーを履いているとか、そのくらい簡単にしたいですね。</p>
+<p>「ちょっとタップしてもらっていいですか」ってスマホで端末をタップしてもらってNFTを獲得したら、僕たちのメタバース上ではもう履けてるとか。</p>
+<p>そうしたら、みんなが疑問だった「ウェアラブルってどういうこと?」というのが、ものの数分で分かる。</p>
+<p>NFTってやっぱエントリーバリアが高くて、わかりづらい。でも体験したら理解度が格段にアップするんです。</p>
+<p>僕たちもNFTを出すときに、VOGUEとかELLEとか、いろんなファッション誌の人たちを集めて「メタマスクとは？」とか「NFTをMintするとは？」とか、色々解説してからプロジェクトをローンチしたんです。</p>
+<p>それくらいしないとなかなか一緒にNFTをMintするまでたどり着けない。</p>
+<p>だからこそ、 CALLBACKはWeb3.0が分からない人でもサクッと出来ちゃうので、そこが一番の利点じゃないかなと思いますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>お二人はNFTの今後をどう予想されますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>この1年で色々なことが結構はっきり見えてきたと思うんですよ。</p>
+<p>世界2位と言われていたエクスチェンジが破綻する(暗号資産取引所大手のFTXトレーディングが2022年11月11日に破産申告した)とか「そんなことある？」ってことが実際に起こった。</p>
+<p>でも2008年に金融ショックでリーマンブラザーズがなくなったり、日本も証券会社が潰れたりした事例がありますし、ブロックチェーンの世界でもそういうことがないわけじゃない。どんな企業でも潰れるってことはあるので。</p>
+<p>だからこそ、中央集権型から、今後はNFTを使ってもう少し一般の使用方法にインテグレイトしていくべきなのかなと思うんです。</p>
+<p>僕はこのWeb3のテクノロジーが普通に決済に使われるようになれば、色々変わるんじゃないかと思っているんです。特にファッションとは親和性がとても高い。</p>
+<p>ブロックチェーンが一つの決済方法になれば、現金で決済してもクリプトで決済しても別にいいわけです。</p>
+<p>NFTについてるトークンを使って支払いたい、それでいいんじゃないかと。</p>
+<p>AK：そうですね。電子マネーみたいな感覚で。</p>
+<p>V：便利であれば説明がなくてもいいわけです。PayPayを使うとき、誰もその決済技術とかその辺を考えてるわけじゃないですよね。PayPayみたいにWeb3を使っていけるようになったらもっと加速的に広まるんじゃないかと思っています。</p>
+<p>D：弊社みたいな技術会社の視点でも同じです。どれほど技術を開発してしてもカルチャー的にテクノロジーが運用されなかったら意味がないですよね。やっぱりカルチャーは結構アートとかファッションからくるので、弊社はブランディング、マーケティングとかちゃんと選んでこの先進めたい。</p>
+<p>VERBALさんも最初からずっと応援してくれてて、やっぱりVERBALさんとかインフルエンサーの方がこういう技術を押すとより一般にも浸透しやすい。スティーブ・ジョブズも言ってましたが「素晴らしい技術を作っても伝えなければ意味がない」ということですね。</p>
+<p>伝えて、使ってもらってこその技術。</p>
+<p>ローソンとかでチケットを買うときに、ピッと携帯をかざすとそのチケットが携帯に入って、売買したかったらすぐに売買できる、その利益をすぐ得るっていう技術が普通になる。そしてその裏（仕組み）がブロックチェーンだという。</p>
+<p>この先の日本はそうなると思います。</p>
+<p>決済、売り買いの手段は変わったとしても、ほぼ世界は変わってないんです。</p>
+<p>別にPayPayとかどのサーバー利用してるとか、このチェーンは何だとか、このアプリは何だとか、聞くレベルでもなくみんな「便利だな」と思って、普通の生活を過ごす。</p>
+<p>そういう世界がすぐそこにきています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>新しい決済方法が一つ追加された、その考え方はとてもわかりやすいですね。</p>
+<p>今年プランニングしていることはありますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>2022年には僕たちのWeb3プロジェクトをローンチして、いくつか事例を見せていけたと思っています。</p>
+<p>Web3ではこういうことができて、ファッションアイテムと紐付けることができるんだってことを提示できたので、このケーススタディを使って2023年は他のブランドやプロジェクトも入ってきやすい座組みを提案できたらと思っています。</p>
+<p>というのも、周りのファッションブランド達も「Web3に興味あるけど、どうやるの？難しい？」っていうフェーズにいる方々が多いと思うんです。</p>
+<p>それをCALLBACKみたいに簡単に“タップしたらすぐもらえる”みたいな簡単なところから始めれば、普及すると思うので。</p>
+<p>そういうツールもどんどん増えてるので、2023年はそれらを駆使して周りのファッション、エンタメでWeb3.0を広めて行きたいですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ツアーとかライブにも使えますしね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/3283c6ba22f5f2f995f47f00dbd93c59.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>自分の分かるツールとかパートナーを通して、会場に行ったら簡単に何かもらえるとか、分かりやすいところからスタートすると良いかなと思います。会場でもらったNFTで同じ系列の飲食店行ったらビール1杯無料になったとか。そういったユースケースが増えていくとポジティブなものに繋がっていくと思う。そういう意味でフィジカルのところにどんどん誘導できるところを、2023年は目指していければと思ってます。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/02/83f9dcacd5846f993900ed79efee4eed.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Dylan</p>
+  </div>
+  <div class="chat__bubble">
+<p>弊社はこのままソフトウェアを開発していければと思っています。</p>
+<p>現在大企業からの依頼が結構きているので、やっぱり日本もこれからWeb3を推していくんだろうなという実感を得ています。</p>
+<p>Web2のブームに乗り遅れた企業も、Web3に向けて投資とかプロジェクトを準備していたりしますね。</p>
+<p>その中でたくさんの課題もあると思うので、弊社もこれから社員増やして彼らのサポートができたらと思っています。</p>
+<p>2022年はNFT配布システムをメインに行なっていましたが、2023年はエネルギーのエコシステムに重点を置いて考えていきたい。そうすれば日本の他のWeb3の会社を支えていくことも出来ますし、海外の卓越したWeb3のアプリも持って来れるかと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>たくさんの人がNFTを認知しているとはいえ、ブロックチェーンにおいてはまだまだ日本ではブルーオーシャンだと言えるのではないでしょうか。</p>
+<p>これからもweb3の動向から目が離せないですね。</p>
+<p>ADVENTURE KINGも今年また何か新たなチャレンジができたらと思っています。</p>
+<p>ということで、今回、CALLBACKさんのご好意で、特別に当インタビュー限定のNFTを発行していただきました。</p>
+<p>下記のQRコードを読み込むことで先着でNFTを無料でプレゼントいたします。</p>
+<p>GETすると今後いいことあるかも…。</p>
+<p>お楽しみに！</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/02/b61c2f879a8eb8110643c29437ee13c6.png.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2023/02/966fc7c9c413a7105577778675553a92.jpg.avif" alt="" loading="lazy"></figure>
+<p>VERBAL</p>
+<p>アーティスト(m-flo / TERIYAKI BOYZ®)</p>
+<p>AMBUSH® CEO</p>
+<p>m-floでの活動の他、超豪華ラップグループ TERIYAKI BOYZ® のメンバーとしても知られ、独自のコネクションを活かし数多くのアーティストとコラボレーション。Pharrell  Williamsなどの海外アーティストとも交流が深い。</p>
+<p>そのスタイルはファッション界からの注目も熱く、パートナーでありデザイナーのYOONと共に2008年にスタートしたファッションブランド ”AMBUSH®” ではCEOを務め、Nike、Levis、Louis Vuitton（Kim Jones）、MOËT ET CHANDON、BVLGARI、Rimowa、GENTLE MONSTER、General Mills といった様々なコラボレーションを実現させている。</p>
+<p>2016年9月2日には東京にてブランド初となるショップを東京にオープン。2022年には上海と香港にAMBUSH®の新店舗がオープンし、従来のショップ形態の枠を超える新たなクリエイションやカルチャーを発信するスポットとなっている。</p>
+<p>世界のファッションビジネスを中心とするオンラインニュースサイト”Business of Fashion (BOF)” が発表する「ファッション界を変える世界の500 人」にVERBAL &amp; YOONの2人が5年連続選出、2022年には “Hypebeast100”に選出されるなど、その活躍の場は多岐にわたる。</p>
+<p>2022年2月にはブランドとして初となるNFTアイテムを販売し2分で完売。独自メタバース「AMBUSH® SILVER FCTRY」をオープンするなど独自のクリエイティブで常に話題を集めている。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2023/02/23397f90f500dfd17c495f95988cf8a4.jpg.avif" alt="" loading="lazy"></figure>
+<p>Dylan Westover</p>
+<p>東京を拠点にしたNFT配布プラットフォーム「コールバック」の共同創業者兼COO。伊藤穰一、本田圭佑、m-flo、三菱地所、Wired、デジタルガレージなど、テックインフルエンサーや著名人、大企業とパートナーシップを結んでいます。SIW期間中のNFT配信のインフラとしてコールバックを採用。</p>
+<p>コールバック以前は、マイクロソフトやパランティア・テクノロジーズなどのテック企業で勤務。</p>
+<p>（Callback：NFT プロジェクトを構築する最も簡単な方法を提供する会社。Callbackのプラットフォームでは、数クリックで NFT プロジェクトを作成、展開、管理できる。  今までにWIRED、渋谷区、m-flo、ANA NEO、本田圭佑、伊藤穣一、ADVENTURE KINGなどのパートナーとの NFTプロジェクトをサポートしてきた）</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2023/02/IMG-7746.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20200329-dr-vape.html"><span class="pager__dir">PREV</span><span class="pager__title">阿部祐二〜エレガンスとタフネスの秘訣〜</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20231209-mototaka-ikawa.html"><span class="pager__dir">NEXT</span><span class="pager__title">Mototaka Ikawa</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20230227-verbal-x-callback-x-ak-web3-0.html">A案</a>
+  <a href="../../b/posts/20230227-verbal-x-callback-x-ak-web3-0.html" aria-current="page">B案</a>
+  <a href="../../../2023/02/27/verbal-x-callback-x-ak-web3-0-対談/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

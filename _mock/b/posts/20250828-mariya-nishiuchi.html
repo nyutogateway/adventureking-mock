@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariya Nishiuchi | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/08/mariya121.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">Mariya Nishiuchi</h1>
+    <p class="post-hero__sub">明鏡止水な女神</p>
+    <p class="post-hero__date"><time datetime="2025-08-28">2025.08.28</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">ファッションアイコン、歌手、女優など多岐にわたる活動を経て、2018年に独立。大人しくて可愛らしかった昔の印象から、凛としたカッコ良さを纏った大人の女性に変化を遂げた西内まりや。</p>
+<p class="post-lead">そんな彼女が経験してきた、これまでの葛藤と挑戦を本音で語る特別インタビューが急遽決定した表現者・西内まりやを掘り下げるロングインタビューをご覧いただきたい。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview, text: Makiko Yamamoto<br>Photo: Chiaki Oshima<br>Styling: Rieko Sanui<br>Hair&amp; Make-up: Tomohiro Kogure</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F08%2F28%2Fmariya-nishiuchi%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F08%2F28%2Fmariya-nishiuchi%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">――今日の撮影では本当に生き生きしていましたね。シャッターが切られるごとに、</h2>
+<h2 class="post-heading">西内さんの色々な表情や側面が滲み出ていて、まるで「西内まりや」の年表を辿っているような気持ちになりました。</h2>
+<p>この数年は洋服が主人公のファッション撮影が多かったのですが、そこではパーソナルな部分を出すことへの抵抗感があったなと今日の撮影で気付きました。今日は改めて自分の心の扉を開くことができた時間でしたね。</p>
+<p>西内まりやとして撮られる瞬間が嬉しくもあり、恥ずかしくもあり……。自分の人間的な部分にフォーカスする撮影は久しぶりで嬉しかったです。</p>
+<p>今までは正直カメラを向けられると、どこか塞いでしまう部分があったんです。過去の経験からくる、人に対しての恐怖心や自信のなさが積み重なって、カメラを向けられた時に素直に笑えなかったり、柔らかい表情ができなくなったり。</p>
+<p>でも一歩踏み出して自分をもっと愛しながら、世の中の人たちにまた光を届けたい。最近そういう想いに気がつけて、今日こうやって自分をさら出せたのも嬉しかったです。</p>
+<h2 class="post-heading">――そんな想いから今回のインタビューが実現したんですよね。</h2>
+<h2 class="post-heading">今までの人生様々な経験をされて、数々の扉を開いてきた西内さんですが、</h2>
+<h2 class="post-heading">小さい頃はどんな女の子だったのでしょうか。</h2>
+<p>バドミントンに夢中なスポーツ少女でした。両親がスポーツ関係で、母は国体優勝選手だし従兄弟もみんな全国レベルのスポーツ選手なんです。だから私も「バドミントン選手として日本一になるんだ」という夢を持って打ち込んでいました。</p>
+<p>小学3年生くらいには「スポーツに明け暮れている」という感じで、他の女の子みたいにオシャレをしたり、スカートを履くような機会もなく、ジャージで汗だくの毎日。体育館を走り回って、先生に怒られて、毎晩22時頃まで練習していました。給食が終わったら全校生徒の誰よりも早く運動場へ出てドッジボールを始める、少年みたいな子どもでした。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya04-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――そんなお転婆っ娘が芸能界に入るきっかけはなんだったのでしょう。</h2>
+<p>先に姉（西内ひろ）が芸能界に興味を持って、上京したんです。私は姉に会えないのが寂しくて、それを母に話したら「まりやもオーディションを受けてみれば？　もし受かったら月1で東京行けるやん」と軽い感じで（笑）。それで某ファッション雑誌に応募してもらったのですが最後の10人まで残りつつも落選。</p>
+<p>でも落ちた応募用紙の写真を見た当時の事務所からスカウトされて、それが芸能界に携わるきっかけになりました。</p>
+<h2 class="post-heading">――スポーツ少女から芸能界へと世界が一気に変わったわけですね。</h2>
+<p>そこからの1年間は毎週末、福岡で歌・ダンス・演技・モデルの4レッスンを受けました。ポージング練習を通して自己表現を学んだり、スカートやヒールを履かせてもらって、オシャレの楽しさを知りました。キラキラした世界だなとワクワクしていました。</p>
+<p>もうバドミントンの練習よりも、そちらに興味が湧いてしまって。そのタイミングで事務所から「雑誌のオーディションがあるので、東京に出てこないか」と言ってもらったんです。無事に受かってファッション誌『ニコラ』でモデルデビューが決まりました。</p>
+<p>当時は身長が低くて、同世代の子より頭ひとつ小さかったんです。1年で13センチ伸びる成長期の真っ只中。だから最初は全身ではなく、メイクのページしか起用してもらえなかったんです。</p>
+<p>そんななか、毎月集計する読者アンケートを基に編集部に張り出される「人気コーデランキング」の上位にどうにか入りたいと思うようになって、毎月そのランキングを研究していきました。頑張って研究した結果、ありがたいことにファッションページや自分の私服特集が増えていったんです。</p>
+<p>トップモデルとしてお世話になって、8年間ぐらいファッションモデルとしては『nicola』と『Seventeen』で大きな仕事をさせていただいて、たくさんの方に応援してもらうきっかけになりました。</p>
+<h2 class="post-heading">――世間からの注目も高まったころですね。街で声をかけられたりもし始めたり。</h2>
+<p>そうですね。それまではやんちゃでおちゃらけた男の子みたいな私でしたが、中学2年生で上京してからは「ファンです」とか「いつも応援してます」「まりやちゃんみたいになりたくて。憧れです」と言っていただける、真逆な環境。だんだんと周囲から求められる“西内まりや”のイメージを無意識につくる……というか“西内まりや”を演じるのが当たり前になってきて。</p>
+<p>そこから23歳ぐらいまでの10年くらいは走り続けました。ありがたいことにドラマのお仕事やMC、歌など、仕事も増えて表現する機会が増えましたが、“西内まりや”があまりに遠い存在に感じる瞬間もありましたね。</p>
+<h2 class="post-heading">――偶像としての“西内まりや”ですね。</h2>
+<p>そうです。書店に並んでいる表紙の自分を見たり、街を歩いていて自分の広告を見つける度に、自分なのに自分じゃない、みたいな「自分ってどんな人だったっけ？」って。そんな瞬間が結構多くなってきて。</p>
+<p>ダメな部分や完璧じゃない部分を自分が受け止められなかったんだと思います。そういう部分を見ない振りをして、ずっとキラキラで素敵な人間に見せるように頑張っていたなと。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya08-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――バドミントンもそうだし、モデルを始めてからも研究してトップに上り詰めた。</h2>
+<h2 class="post-heading">常にベストを尽くそうっていう、真面目で完璧主義だからこその辛さというか。</h2>
+<p>我が家では昔から頑張ることや結果を出すことが当然でした。だから、わかりやすい「優勝」や「一番になる」を常に求められる。それに私も応えていくことが当たり前だったから芸能界でも突っ走っていた。友達と他愛もない会話をしたり、家族と何気ない時間を過ごすなどの時間が10年近くないままで働き続けていた気がします。</p>
+<p>当時は、カフェを通り過ぎた時など、同世代の子たちが会話をしてる風景を見て「何を喋るんだろう？」、「そんなことよりも他にやることがあるよ」と考えてしまっていたんです。友達からの「いつか結婚して子どももほしいよね」という話にも「どうして？仕事していたら子どもは要らないんじゃないかな」と言ってしまうほどで、もう本当に仕事ばかり。周囲からは「隙がなくて完璧。ストイックだよね」と言われていました。</p>
+<p>でも本当の自分は完璧ではなかったんです。芸能界って出続けていないと忘れられるし、オーディションを100回以上受けて落ち続けていた時期からそこまで積み上げてきたので、それを失いたくなくて、常に焦りがありました。</p>
+<p>その後事務所を辞めて、23歳で独立し新たな扉を開いた時は、もう未知の世界。とにかく“普通の生活”が初めての経験でした。</p>
+<h2 class="post-heading">――なぜ独立されたんですか？</h2>
+<p>当時の自分ができる範囲で、可能な限りやり尽くしたんです。もう搾り出せるものがない、カラカラな状態（笑）。声も出ないし、心身ともに支障をきたしていました。そんな自分に嘘をついてまで表現したくなかったんです。「今のままでは表現者としてカメラの前や人前に立ってはいけない、一度自分を見つめ直さなければ」と。“人間的”とされる“一般的な感覚”を取り戻す必要があったんです。</p>
+<p>カフェで友達をお茶をしたり、お酒を一緒に飲んで夜遊びしたりもしたことがありませんでしたから。それに巨大な金額が動く「芸能界」という特殊な世界に中学生の頃から入り、多くの大人のなかで働いていたので金銭感覚もズレている。だから色々なことに「ちゃんと向き合わなきゃ」という気持ちで独立したんですよ。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya03-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――今でこそ独立は当たり前ですが、当時は珍しかったですよね。</h2>
+<h2 class="post-heading">海外だと俳優にエージェントが付いて、俳優の「個性」を売り出していきますが、</h2>
+<h2 class="post-heading">日本は事務所とメディアが求める女性像にタレントを当てはめた売り出し方が主流だったという印象です。</h2>
+<p>それは感じました。恐らく後者、日本の中の芸能界で求められる女性像に合わせて活動させてもらっていたのが私だと思います。それはそれで否定はしません。国内でビジネスとして成り立つ以上は必須だと思うので。もともとスポーツ少女で活発な男の子みたいな子だったので、いわゆる日本の方が求める「可愛いくてピュアで清楚で」という感じじゃないんですよ（笑）</p>
+<p>今はワールドワイドな時代。韓国を始め、色々な国の方が自国以外で活動される中で、女性像も変わってきています。もう「女性だからこうあるべき」というルールは必要ないという考えが当たり前になってきているなと感じています。名刺代わりのようにインスタグラムを交換してすぐで繋がって、仕事依頼があってとか。そういう時代に「こういう自分じゃなきゃいけない」という考え方はもう意味がありません。</p>
+<h2 class="post-heading">――それに気付いたきっかけは？</h2>
+<p>「天真爛漫な少年のような自分でいいんじゃないか」と思えたのは、海外に行くようになってから。パリコレクションやニューヨークコレクションに行ってみたいと思ったのがきっかけで、毎月転々といろんな国に行く機会が増えたんです。</p>
+<p>外国のAirbnbで洗濯や家事、料理をして「明日は何の予定を入れよう？」と考えることすらも新鮮で。今まで知らなかった自分の一面を知って、驚きもありましたが、逆に自分の魅力も発見できましたね。海外にいくことで、日本の良さを思い知ることもできましたし、そこで視野が広がりました。</p>
+<h2 class="post-heading">——そこで発見した“新しい自分”どうアウトプットしていったのでしょうか。</h2>
+<p>自分が変わらないと周りも変わらないなと思ったので、自分が着たい服や、やってみたいメイクをひたすら自分で纏い続けて、Instagrmaも投稿を全部消して、もう総入れ替えで新しい自分を作り始めました。</p>
+<p>そうしたら、ご一緒したかったハイブランドさんとも自然にお仕事できるようになっていったんです。この4、5年ぐらいではすっかり「西内まりやは、キツいキャラ」というイメージがあるみたいなのですが、それも自分にとってはよしよしという感じ（笑）。</p>
+<p>「完璧」だったり「憧れ」じゃなくて、もっと自然な自分でいいと理解できて、もうキラキラと光る自分でいる必要はないんだなって、そう思えるようになってから、朝日が目の前に差し込んできた時に涙が止まらなくなりました。日常にある美しさに気がついて「今までなぜ何も見えてなかったんだろう？」と。まず一番近くにある幸せを見つけなきゃいけないよねって。</p>
+<p>私はみんなが持っている怒りや孤独に寄り添える人間になりたいんです。きらびやかな世界にずっといたら、同世代で苦労している子とか、大変な思いをされている方に寄り添えないですから。</p>
+<h2 class="post-heading">――別の進路に大きく舵を切ったら、やっぱり人間関係も変わってきますよね。</h2>
+<p>独立後は本当に辛かった。もう人間関係で大変だったのでボロボロ、真っ暗な世界にひとりでいる気持ちでした。本当にみんな連絡を取れなくなって。この業界で活動する以上は色々なことを言われるのを覚悟しなければいけません。それは中学生の頃からそうで、何か行動したことが全然違う話に変わったりすることもある。</p>
+<p>でもそれを私が自分でひとつひとつ正していくのは難しいんです。「自信を持った生き方や責任を持った行動で伝えていけば、きっと伝わるはず」と信じてはいても、叶わない時だってありました。悔しい経験でしたね。</p>
+<p>2年ぐらいは本当に孤独で、友達も全くいなくなったように思う日々でした。色々と報道されたこともあり、自分を閉ざして壁を作っていた時期でもあります。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya06-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――そんな中でどのようにして光を見出してきたんでしょうか。</h2>
+<p>人間はひとりで生きられないんだなと実感して、もう一度だけ勇気を持って進んでみようと決意した瞬間から、また世界が広がりました。新たな出会い、新たなきっかけ、新たなお仕事、そこから再び人生が始まったんです。心の支えになる友達、自分の居場所と思える仲間、信頼できるビジネスパートナーもできたり。やっぱり自分の気持ちや決意には力がありますね。</p>
+<p>とはいえ、許せない時もあるし、乗り越えられない時もある。でも大事なのは、そんな許せない自分自身を許して、受け入れてあげること。そこから一歩ずつ始めると、いつの間にかちゃんと自分を大切にできているんですね。なぜか許せなかった人のことも許せるようになったり、自分のことを何と言われても「自分が自分を一番分かっているから大丈夫」という強さが湧いてくる。</p>
+<p>正直、完全に引退しようかなと考えた時期もあるんですけど、表現することの美しさや伝えていく仕事が好きだし、「自分に与えられているのは表現すること。だからやり続けたい」という気持ちが心の奥深いところにあるんですね。だから他人にどう思われても、何を言われても、自分が自分を大切にして信用していれば、いつか周りにも伝わると思って生きていまいす。</p>
+<p>今はキラキラしていた時期と、暗闇で自分と向き合って葛藤してた時期のバランスが取れている感じ。もう何も怖くないですよ。</p>
+<h2 class="post-heading">――悟りましたね。</h2>
+<p>31歳なので、まだまだこれからなんですけど、濃度が高い10代、20代を過ごして、今が一番楽。楽しく生きられる時間が増えました。人間関係もそうですけど、本当に楽。7、8年かけて、ようやく自分のことを受け入れられた感覚ですね。だから今は「ありのままの新しい自分で再び表現していきたいな」というタイミングです。</p>
+<h2 class="post-heading">――自分の心ととことん向き合って、受け入れて、今の光を掴んだんですね。覚醒した。</h2>
+<p>この数年は本当にそこが一番大事だなっていうのを身にしみて感じています。いいも悪いも自分次第というか、自分が意図したものが、本当に形になったり、環境になったり、引き寄せちゃったり、全ては本当に自分次第だなって思います。</p>
+<p>あとは無意識な直感とか感覚、「何か嫌」とか「こっちへ行きたい」とか、それがすべて。それこそが誰もが平等に持ってる無限の能力な気がします。考えることに限りはないし、イメージがきっかけで革命が起きたり、発明が生まれる。それで世の中が変わるわけじゃないですか。</p>
+<p>考えることで「覚醒」する。もう見えないものに対する抵抗はいらない、そう思うようになってから余計に私は豊かになりました。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya02-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――暗闇を歩むような経験を経て、覚醒を手に入れた。</h2>
+<p>やっぱり人って大きな出来事が起きた時に覚醒して、レベルアップすると思います。苦労とか大変な経験によって人間性が磨かれる。その都度、今までなかった感覚が芽生えたりとか、今までこう思わなかったけど、何かこういうことが起きてから変わったなとか。自然に目が覚めるというか。</p>
+<p>自分の内側と向き合った時に、蓋をしている感情、見えない重いエネルギーが心の奥に溜まってる気がしたんです。そこに一度向き合って、その感情を解放すること。辛いですけど追体験して、もう一度その感情をちゃんと出してみる。そうするとトラウマや傷はちゃんと手放せるし、克服というか乗り越えられるんですよ。</p>
+<p>さらにその経験によって何を学び、どう自分の強さに変えられたか、というプラスな思考をするようになって、全ての経験に感謝できるようになりました。感謝することが自信になるんですね。それに、同じことが再び起きても、もう対処法は知っているじゃないですか。今は恐れが自信に変わっているので、表に出たり発信することももう怖くないです。</p>
+<h2 class="post-heading">――もう安心ですね。今の西内さんはスーパーマリオでいうスターをゲットした無敵状態に見えます。</h2>
+<h2 class="post-heading">これから目指す光、開けたい扉はありますか。</h2>
+<p>今の瞬間を生きてるので、最近将来のことを深く考えていませんでした。でも思考することによってイメージする未来に近づけると思うので、今決めるとしたら……これからは自分で何かを創り出していきたいって思います。</p>
+<p>自分がどこまで日本で活動できるかといえば、いろんな規制もあるし難しいかもしれません。でも本当に自分がやりたいことだったら、どんな環境でもやると思うんですね。そこで自分自身を磨いていると「これをやりたい」とか「あれを作りたい」って、想像して何かを作り出す気がします。</p>
+<p>また作曲も再開したいですね。この数年はピアノと向き合っても「どうせ上手くいかない」と考えたり、諦めが強かったですが、今は「別にダメでもいいじゃん。私しか出せない何かがあるかもしれないし」という前向きな気持ち。仕事としてではなく趣味だったとしても、発信したら誰かに届いて、いずれ仕事になるかもしれない。</p>
+<p>ここ数年自分の心との向き合い方を意識してきたので、自分の心との向き合い方を軸に考え方や生活のバランスの取り方なども一緒に発信をしたいなと思ってます。</p>
+<p>これからも色々なドラマがあると思いますが、それすらも楽しんで、もがいて、受け止められる自信はあります。あとは子どもを産んで母親になる、家族を持つといった女性としての夢もあります。一つに絞らず、流れに身を任せていたいですね。</p>
+<p>初めて彼女に会ったのは4年ほど前だろうか。</p>
+<p>繊細で壊れそうな彼女の印象に、「この世で生きていくのは本当に大変だろうな」と</p>
+<p>胸が締め付けられるような気持ちになったのを覚えている。</p>
+<p>その後幾度か会う度に、醸し出すオーラやエネルギーの変化をふんわりと感じてきたが、</p>
+<p>今回の対話を終えて、予感は確証に変わった。</p>
+<p>ここまでにたくさんのプロセスや努力を要したのは明らかだが、それらは完全に報われた。</p>
+<p>今の西内まりやは無敵だ。</p>
+<p>どんな状況でも自分に丁寧に向き合い、心の声に耳を傾けながら人生を紡いでいる彼女から、</p>
+<p>勇気と希望を受け取ったインタビューとなった。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/mariya01-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<p>Profile:</p>
+<p>西内まりや</p>
+<p>福岡県出身 1993年12月24日生まれ。</p>
+<p>トップモデルとして数々の表紙を飾りドラマや映画では主演に抜擢。アーティスト活動では作詞作曲など、自身でも楽曲制作を手掛けており、第47回日本有線大賞新人賞受賞、第56回日本レコード大賞新人賞および最優秀新人賞を受賞。現在は海外のファッションショーや雑誌、Netflixでの女優活動など活動の幅を広げている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2025/08/mariya07-200x300.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20250827-kaito-yoshimura.html"><span class="pager__dir">PREV</span><span class="pager__title">Kaito Yoshimura</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20251116-inoran-3.html"><span class="pager__dir">NEXT</span><span class="pager__title">INORAN</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250828-mariya-nishiuchi.html">A案</a>
+  <a href="../../b/posts/20250828-mariya-nishiuchi.html" aria-current="page">B案</a>
+  <a href="../../../2025/08/28/mariya-nishiuchi/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

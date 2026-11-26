@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RELATED | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2019/11/191116_top.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ARTICLE</p>
+    <h1 class="post-hero__title">RELATED</h1>
+    <p class="post-hero__sub">RELATED</p>
+    <p class="post-hero__date"><time datetime="2019-11-08">2019.11.08</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2019%2F11%2F08%2Fman-in-the-mirror-vol-5%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2019%2F11%2F08%2Fman-in-the-mirror-vol-5%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">− I know −</h2>
+<p>Starring: Kaito Yoshimura</p>
+<p>Interviewer / 2nd camera : Genta Tsukamoto</p>
+<p>Cinematographer : Kousuke Yokota</p>
+<p>Photo : Ryo Onodera</p>
+<p>stylist : Yuji Yasumoto</p>
+<p>Music : Kazuki Matsumoto</p>
+<p>—絵を描いて撮影をした日についてカイト本人に日記を書いてもらった。</p>
+<p>あの日、僕たち撮影組とカイト本人とでは、見えていたものが違うような気がした……</p>
+<p>それを「日記」という形で知りたいと思ったからだ。</p>
+<p>以下、カイトに書いてもらった“あの日の日記“だ。</p>
+<h2 class="post-heading">「Man In The Mirror」 Vol.5 − I know −</h2>
+<p>この撮影（アドキンの連載）に関してはいつも「うまくいくかな……」と考える</p>
+<p>距離が近いやつらと何か表現をするときは、1番深く考える</p>
+<p>他人、いや他の人との撮影時は何も考えずにやることやるだけ、みたいな感じなのに</p>
+<p>友達だとなんかやりにくい、やりやすいはずなのに</p>
+<p>だとすると、他人にはどう思われてもよくて、</p>
+<p>友達にはどう思われるかって気にしてるんだろう</p>
+<p>そんなことを考えていると、ちゃんと眠れなかった</p>
+<p>朝、寝てたらみんなが起こしに家に勝手に入ってきた</p>
+<p>「あっそうだ今日は撮影だ」って我に返って起きた</p>
+<p>気がついたらパソコンからyoutubeで野球が垂れ流れていた</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/11/191116_1.jpg.avif" alt="" loading="lazy"></figure>
+<p>朝起きたらまずブラックコーヒーが飲みてえ、最近ブラックにハマってる</p>
+<p>起きかけ時に俺ん家でヘアメイクが始まって</p>
+<p>約7.5畳の部屋に俺入れて7人、</p>
+<p>なんだこれ本当俺頑張って広い部屋に住まなきゃ、と思った</p>
+<p>みんなこの部屋かよ</p>
+<p>もっとあっちの方とか適当に座ってくれって言いたいって思ったよ</p>
+<p>みんなここじゃねえか</p>
+<p>あの日連れて行った同居人のゆうくんがワクワクしてたのが嬉しかった</p>
+<p>なんで連れてったんだろう、</p>
+<p>よくわかんねえことばっかだな。</p>
+<p>家出てスタイリストのゆうじの家ついてまず、問題が起きた</p>
+<p>ゆうじが起きねえ、、、</p>
+<p>二階で寝てるのは知ってたから、ハイエースを俺が「登ろう」って言って登ろうとしたら、</p>
+<p>げんたが登って窓叩いたらゆうじが起きた</p>
+<p>そこで衣装のフィッティングを済ませて</p>
+<p>最初の撮影に向かった</p>
+<p>今回の撮影から入ってもらってる横田</p>
+<p>あいつとはもう5.6年の付き合いだけど、</p>
+<p>5.6年前に会った時はあいつは役者だった</p>
+<p>どんな演出をするのか楽しみだし新鮮だった</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/11/191116_2.jpg.avif" alt="" loading="lazy"></figure>
+<p>正直今回の撮影がどうなるのかと思っていた</p>
+<p>常にモチベーションを探していた</p>
+<p>スクランブル交差点での演出は豊田利晃監督のポルノスターをオマージュしてるらしい</p>
+<p>そん時俺は、また渋谷かよ来年も渋谷とかでやってそうだな。つうか東京で俳優やってんなら一生これだな……って思った</p>
+<p>そんなこんなで絵を描く倉庫へみんなで向かった</p>
+<p>あの倉庫に向かうまでは、またいつもと同じというか「俺今日も何やってんだろうな」って</p>
+<p>いつもの撮影と同じで真新しさがなくて</p>
+<p>でもやるって決めたからあの日もやろうって思って</p>
+<p>あの倉庫について、実際倉庫、キャンバスを見てから楽しくなってきた</p>
+<p>みんなの顔も真剣になっていくのを感じた</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_3.jpg.avif" alt="" loading="lazy"></figure>
+<p>やっぱりひとりでやれることの方が好きだなって思ったし</p>
+<p>誰かと何かやるのは得意ではないなとつくづく感じた</p>
+<p>俺が勝手に絵を描いて、好きなタイミングで休憩して</p>
+<p>それを勝手に静止画なり映像なりで勝手に切り取ってくれる方がいいんだな</p>
+<p>最初にman in the mirrorって描いてから白で消す演出だ</p>
+<p>それに関しては、すごくよかった</p>
+<p>1回描いてからman in the mirrorを消すことで</p>
+<p>“今回は連載で描くんじゃない『絵を描く』ことを考えて描け“</p>
+<p>って言われてる気がして頭のスイッチが入った</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_4.jpg.avif" alt="" loading="lazy"></figure>
+<p>最初絵が全然描けなくて、俺はアーティストではないんだなって</p>
+<p>絵描きじゃないな……どうやって何を描こうかって迷った</p>
+<p>みんなには言わなかったけど心の中でテーマを変えてみようって思って、</p>
+<p>『夜、女性、街』って考えていたんだけど、それでも描けなかった</p>
+<p>そん時にげんたから「絵を描くの、全部足し算でいいじゃない？」って言われて</p>
+<p>あっなるほどって思ってすいすい筆が進んで描いてくうちに</p>
+<p>俺の気持ちこんな感じだ</p>
+<p>今まで自分一人で勝手に絵を描いてきたけど、</p>
+<p>今回、初めて本気で絵と向き合って、描いてて楽しかった。</p>
+<p>吉村界人</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_5.jpg.avif" alt="" loading="lazy"></figure>
+<p>ー文章を読んで、今まで「Man in the mirror」で、自分たちは自分たちは企画、動画、絵、写真などを通して思っていることやかっこいい形を表現してきたけれど、やはり、カイトが見えていたもの、考えていたのは全く違うんだなと思った。</p>
+<p>そしてカイトの表現について他の人にも意見を聞きたくなった。</p>
+<p>そこで良き理解者である、ちゃんみなさんに、カイトについて話を聞いてみた。</p>
+<p>私が彼に思うことは、大きく分けると二つあります。</p>
+<p>『人間的』というのと『個人主義』というものです。</p>
+<p>一度私の作品に呼ばせていただいた時に、彼の絵の話をしました。</p>
+<p>私が『へー、絵描くんですね。一度見てみたいです』</p>
+<p>と興味本位で聞いたのにもかかわらず、後日本当に自分の絵の写真を何枚も送ってきてくれました。</p>
+<p>まず、現代にこういう人間はとても少ないです。</p>
+<p>少なくとも、私が出会ってきた人間の中では</p>
+<p>まだまだ未熟な私ですが、大体わかってきてしまうんですよ</p>
+<p>大人の世界というのは、本音、本物を見ることも見せることも物凄く難しい事だと。</p>
+<p>〝社交辞令”という言葉が存在するくらいに難しいんです。</p>
+<p>まぁ、そんな話は置いておいて</p>
+<p>そんな世界に少しウンザリしていた時に、彼の行動はとても人間的で説得力がありました。</p>
+<p>そして、彼の絵を見た時にハッとしたのを覚えています</p>
+<p>彼の絵には、感情があるように見えました</p>
+<p>そんな、アートなんて感情ありきでしょ。と思うかもしれません、私もそう思います</p>
+<p>でも、沢山の物が溢れかえってる今、自分が思うアートに出会えるのは難しいんじゃないかな。</p>
+<p>いい意味で古風な人間だなあと思い</p>
+<p>私が彼に素晴らしいと伝えると</p>
+<p>彼は『そうか？趣味だよ、趣味』と、急にとっても現代的な対応をしてきました</p>
+<p>その時に、あぁ、この人ってアートで喋る人なんだなぁと思いました</p>
+<p>彼の絵が好きな大きな理由はそれでした。</p>
+<p>彼の絵は喋ってるように思えます、とっても大きな声で、小さな声で、誰かに向けて、</p>
+<p>自身に向けて、何様かもわからないところに向けて。</p>
+<p>アーティスト、表現者という者は、孤独であるべきだ。とよく聞きます</p>
+<p>その気持ちも理由もなんとなくわかります</p>
+<p>私自身も、音楽をやっていて、一つの表現をする時にその言葉が過る事もあります</p>
+<p>確かに、そうなんです。</p>
+<p>何かを作り出す時は、独りになりたい。理由は、自分と向き合いたいから</p>
+<p>ということは、この先表現を続けていく限り、孤独からは逃げられない。</p>
+<p>確かに一理ありますが、私は少し違うと思います</p>
+<p>何がどう違うかは、まだ説明できるくらい自分でも理解してませんが</p>
+<p>なんかちょっと違うんですよ。そもそも、孤独って、聞こえが悪いじゃないですか。</p>
+<p>でも、なんとなく一つの言葉が見つかりました</p>
+<p>それが『個人主義』でした。孤独とはちょっと違う、もう少しだけポジティブで</p>
+<p>冷静だけど、メラメラしてる。人間と全ての感情を共感できるかといったら、違う</p>
+<p>それを心から望んでるわけでもない。だって、それが私たち表現人間にとっては</p>
+<p>何にも変えられない宝物だと思うんです。</p>
+<p>ただ、面白い部分だけ分かり合える人間はいて、それで笑えている</p>
+<p>ある意味、とっても人間らしい</p>
+<p>あくまでも私の主観ですが、私の目に彼はそう映りました。</p>
+<p>この絵は、初めて見た時からお気に入りです</p>
+<p>彼の世界観や感情等が込められていてなんだかトータルで凄く優しい印象でした</p>
+<p>私の好きな色がサイドに大きく描かれてるから、余計に好きなのかもしれません（笑）</p>
+<p>彼の事だから特に何も考えずに書き始めたとは思うんですけど、色も、配置も、強さも全てのバランスがいい、不思議です</p>
+<p>彼の目に映ったものが、頭の中に入っていって分解されて、アウトプットされて、こうなる</p>
+<p>面白いですよね</p>
+<p>右上の『I know』が何を意味してるのか、この絵を見る度に私の解釈は変わります</p>
+<p>その時の感情や、環境によって、こんなにシンプルな言葉がこの絵と一緒になるだけで、不思議とその時にぴったりな形で喋りかけてきます</p>
+<p>褒めすぎですね。</p>
+<p>長くなっちゃいましたね、見ただけで、このくらいの事を思わせるようなものが彼の絵にはありました。とても好きです。心から</p>
+<p>ちゃんみな</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_7.jpg.avif" alt="" loading="lazy"></figure>
+<p>ちゃんみな</p>
+<p>日本語、韓国語、英語を巧みに操るトリリンガルラッパー／シンガー。</p>
+<p>幼少期よりピアノやバレエ、ダンス、歌を始める。作詞作曲のみならず、トラック制作、ダンスの振り付けなど全てをセルフ・プロデュースで行い、アーティスト活動をスタート。</p>
+<p>高校2年生時に制作した「未成年 feat. めっし」、「Princess」が高く評価され一躍注目を集め、2017年2月に「FXXKER」でメジャー・デビュー。</p>
+<p>代表楽曲にもなった「LADY」、「CHOCOLATE」は、iTunes HIP HOP / RAPチャート1位、LINE MUSICで1位を獲得し、「CHOCOLATE」においてはYouTubeでのMVの再生回数が1,000万回を突破した。</p>
+<p>2018年9月、ワーナーミュージック・ジャパンへ移籍。</p>
+<p>同月に発売した移籍第一弾シングル「Doctor」は、LINE MUSICで最高2位を獲得し、その風刺的な歌詞と独特な振り付けで、国内外から称賛を受けた。</p>
+<p>同年11月には、自身が20歳になる直前の想いを綴った「PAIN IS BEAUTY」を発売し、LINE MUSICで最高3位を獲得。</p>
+<p>2019年に入ると、日本語、英語、韓国語での歌唱に初挑戦した「I’m a Pop」を発売し、キャリア初となる東阪Zeppツアーを行う。</p>
+<p>同年4月、国内女性ソロアーティストとして初、「モンスターエナジー」とスポンサーシップを締結し、同年5月には、MTV Asia制作、アジア版「Yo! MTV Raps」に日本人アーティストとして初めて出演を果たす。</p>
+<p>同年8月、2ndフルアルバム『Never Grow Up』を発売すると、LINE MUSICのアルバムランキングでデイリー、ウィークリーともに1位を獲得し、iTunes、Apple Musicともに総合3位にランクインした。</p>
+<p>2年連続でROCK IN JAPAN、3年連続でSUMMER SONICへの出演を果たすなど、 国内外問わず、同年代から圧倒的な支持を受ける、今最も注目すべき若手アーティストの一人である。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_6.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">——Profiles——</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/mitm0724_6.jpg.avif" alt="" loading="lazy"></figure>
+<p>吉村界人</p>
+<p>俳優</p>
+<p>1993年2月2日生まれ、東京都出身。</p>
+<p>2014年『ポルトレ－PORTRAIT－』で映画主演デビュー。以降、多数の映画、ドラマ、CMに出演。</p>
+<p>2018年 第10回 TAMA映画賞 最優秀新進男優賞を受賞。現在公開中の映画『いちごの唄』、『Diner ダイナー』に出演している他、『わたしは光をにぎっている』への出演を控えている。</p>
+<p>〈主な出演作品〉</p>
+<p>2014『ポルトレ－PORTRAIT－』（監督：内田俊太郎）</p>
+<p>2014『百円の恋』（監督：武正晴）</p>
+<p>2016『ディストラクション・ベイビーズ』（監督：真利子哲也）</p>
+<p>2016『TOO YOUNG TO DIE! 若くして死ぬ』（監督：宮藤官九郎）</p>
+<p>2017『獣道』（監督：内田英治）</p>
+<p>2017『お前はまだグンマを知らない』（監督：水野格）</p>
+<p>2017『関ヶ原』（監督：原田眞人）</p>
+<p>2017『ビジランテ』（監督：入江悠）</p>
+<p>2018『モリのいる場所』（監督：沖田修一）</p>
+<p>2018『グッド・ドクター』フジテレビ</p>
+<p>2018『コールドケース 2~真実の扉~』WOWOW</p>
+<p>2019『いちごの唄』（監督：菅原伸太郎　原作：岡田惠和・峯田和伸）</p>
+<p>2019『Diner ダイナー』（監督：蜷川実花）</p>
+<p>2019公開予定『わたしは光をにぎっている』（監督：中川龍太郎）</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/07/mitm0724_7.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺亮 おのでら・りょう</p>
+<p>写真家 / 映画監督</p>
+<p>1993年福島県生まれ。</p>
+<p>ポートレートを軸に、ファッション、アーティスト写真など幅広く活動。映画監督としても活動しており、監督作品である「トウメイの壁」はゆうばり国際ファンタスティック映画祭他、全国の映画祭で注目を集めた。現在最新作準備中。</p>
+<p>HP : http//onoderaryo.com/top</p>
+<p>Instagram : https://www.instagram.com/onodera_ryo/</p>
+<p>Photo Exhibition</p>
+<p>2016 “ヨソモノ” （吉村界人）</p>
+<p>2016 “Nobod Knows” （木竜麻生 / 森優作 / 井端珠里 / 潮みか）</p>
+<p>2017 “0.1cm” （木竜麻生 / 玄理 / 中村映里子）</p>
+<p>2017 “ZÔTÔKA” （村上虹郎 / 小林竜樹）</p>
+<p>監督作品</p>
+<p>2017『トウメイの壁』（映画）</p>
+<p>2017『Nehanne MIHARAYASUHIRO 18SS COLLECTION MOVIE』（CM）</p>
+<p>2018『育学園 Web Movie』（CM）</p>
+<p>2018『津山市 City Promotion Movie』（CM）</p>
+<p>2018『phai – I’ll do(feat.POINT HOPE)』（MV）</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/mitm0724_8.jpg.avif" alt="" loading="lazy"></figure>
+<p>塚本弦汰</p>
+<p>Photographer/Director</p>
+<p>1993年生/ 東京都出身</p>
+<p>instagram @g_zooo1</p>
+<p>Twitter @g_zooone</p>
+<p>2015年 日本写真芸術専門学校を卒業後スタジオで働きながら活動を続けアーティスト写真、ライブ写真映画ポスター、ドラマスチール、MVなどを中心に活動中。</p>
+<p>【STEEL】</p>
+<p>2015 どついたるねんライブ</p>
+<p>2017 映画『スクールアウトサイダー』(監督:松本花奈)</p>
+<p>2017 短編映像『hello Never Mind』(監督:浅井一仁)</p>
+<p>2018 MV『ガラスを割れ』下り坂46 アバンティーズ</p>
+<p>2018 MV『BOY』踊ってばかりの国</p>
+<p>2018 TBS 情熱大陸松本花奈短編</p>
+<p>2018 テレビ東京ドラマ『恋のツキ』</p>
+<p>2018 テレビ東京『電影少女特別編』</p>
+<p>2019 映画『テラリウムロッカー』（監督:葛 里華）</p>
+<p>【個展】</p>
+<p>『ぴゅあ尻展』atはやとちりギャラリー</p>
+<p>『Pure ass展』atはやとちりギャラリー</p>
+<p>【作品】</p>
+<p>どついたるねん2014-2017</p>
+<p>踊ってばかりの国ZINE Vol.1</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/mitm0724_9.jpg.avif" alt="" loading="lazy"></figure>
+<p>安本 侑史</p>
+<p>スタイリスト</p>
+<p>鳥取県米子市出身</p>
+<p>国内外のファッション媒体、アーティスト、タレントなど幅広い分野で活躍中。</p>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/11/191116_top.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/11/191116_1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_3.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_4.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_5.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_6.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_top.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_3.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_4.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_5.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/191116_6.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#ARTICLE</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <span class="pager__item pager__item--prev is-empty"></span>
+  <a class="pager__back" href="../list.html">記事一覧へ</a>
+  <span class="pager__item pager__item--next is-empty"></span>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20250427-claseazul-dinner.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/04/872982064ac5710fa46b82e85df50900.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Gourmet</span><time datetime="2025-04-27">2025.04.27</time></p><h3 class="piece__title">『ADVENTURE KING×うだつ鮨×クラセアスール』　ペアリングディナー</h3></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20221108-yosuke-kubozuka.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2022/11/221020_JJ0265-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Events</span><time datetime="2022-11-08">2022.11.08</time></p><h3 class="piece__title">Yosuke Kubozuka  </h3><p class="piece__sub">満月の夜は特別だ </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20210429-kerala-india.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2021/04/PCTOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Special</span><time datetime="2021-04-29">2021.04.29</time></p><h3 class="piece__title">コロナ時代こそアーユルヴェーダで心身を整える（インド・ケララ州）</h3><p class="piece__sub">アフターコロナはアーユルヴェーダのメディカルツアーが流行する兆し</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20191108-man-in-the-mirror-vol-5.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20191108-man-in-the-mirror-vol-5.html">B案</a>
+  <a href="../../../2019/11/08/man-in-the-mirror-vol-5/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+/* ==========================================================
+   B案 article.css — 記事ページ（対談・通常記事 共通）
+   冒頭は「写真＋タイトルの面」の見開き。本文の横にサイドバー（PC）
+   ========================================================== */
+
+/* ---------- 冒頭（見開き：左に写真、右にタイトル） ---------- */
+.post-hero {
+  display: grid;
+  max-width: var(--container);
+  margin-inline: auto;
+}
+
+@media (min-width: 1024px) {
+  .post-hero {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    padding: 32px var(--gutter) 0;
+  }
+}
+
+.post-hero__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .post-hero__media {
+    aspect-ratio: auto;
+    min-height: 620px;
+  }
+}
+
+.post-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-hero__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: clamp(28px, 4vw, 56px) var(--gutter);
+  background: var(--panel);
+}
+
+@media (min-width: 1024px) {
+  .post-hero__text {
+    padding: 56px;
+  }
+}
+
+.post-hero__cat {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+}
+
+.post-hero__title {
+  margin-top: 24px;
+  font-family: var(--font-title);
+  font-size: clamp(2.25rem, 4.4vw, 4.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.post-hero__sub {
+  margin-top: 20px;
+  font-family: var(--font-ja);
+  font-size: clamp(1.0625rem, 1.5vw, 1.3125rem);
+  line-height: 1.7;
+  letter-spacing: 0.08em;
+}
+
+.post-hero__date {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  color: var(--fg-muted);
+}
+
+/* ---------- 本文＋サイドバー ---------- */
+.post-layout {
+  display: grid;
+  gap: 64px;
+  padding-block: clamp(48px, 6vw, 80px);
+}
+
+@media (min-width: 1200px) {
+  .post-layout {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 80px;
+  }
+}
+
+.post-body {
+  width: 100%;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.post-body > p,
+.post-body .post-closing p {
+  margin-top: 1.7em;
+  line-height: 2.05;
+}
+
+.post-lead {
+  font-family: var(--font-ja);
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: 2.1;
+}
+
+.post-lead + .post-lead {
+  margin-top: 1.1em;
+}
+
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-top: 32px;
+  padding: 16px 20px;
+  background: var(--panel);
+}
+
+.post-body > .post-meta:first-child {
+  margin-top: 0;
+}
+
+.post-credit {
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: var(--fg-muted);
+}
+
+.share {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.share__label {
+  margin-right: 6px;
+  font-family: var(--font-label);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.share a {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: var(--fg);
+  color: var(--bg);
+  transition: opacity 0.3s;
+}
+
+.share a:hover {
+  opacity: 0.8;
+}
+
+.post-heading {
+  margin-top: clamp(56px, 7vw, 88px);
+  padding-left: 20px;
+  border-left: 4px solid var(--fg);
+  font-family: var(--font-ja);
+  font-size: clamp(1.3125rem, 2vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+/* 写真はすべて本文の幅で（サイドバーがあるため） */
+.post-photo {
+  margin-block: clamp(32px, 4vw, 48px);
+}
+
+.post-photo img {
+  width: 100%;
+}
+
+.post-photo--full img {
+  max-height: 80vh;
+  object-fit: cover;
+}
+
+/* ---------- 記事末尾 ---------- */
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 56px;
+  font-size: 0.8125rem;
+}
+
+.post-tags a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  transition: border-color 0.3s;
+}
+
+.post-tags a:hover {
+  opacity: 0.6;
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.pager__item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  transition: border-color 0.3s;
+}
+
+.pager__item:hover {
+  opacity: 0.6;
+}
+
+.pager__item.is-empty {
+  border-style: dashed;
+  opacity: 0.4;
+}
+
+.pager__item--next {
+  text-align: right;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.pager__dir {
+  font-family: var(--font-label);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  color: var(--accent);
+}
+
+.pager__title {
+  font-family: var(--font-title);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.pager__back {
+  grid-column: 1 / -1;
+  padding: 16px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.2em;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.pager__back:hover {
+  opacity: 0.6;
+}
+
+/* 施設情報 */
+.info {
+  margin-top: clamp(56px, 7vw, 80px);
+  background: var(--panel);
+  padding: clamp(24px, 3vw, 40px);
+}
+
+.info__label {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+}
+
+.info__title {
+  margin-top: 8px;
+  font-family: var(--font-ja);
+  font-size: 1.375rem;
+  font-weight: 400;
+}
+
+.info__list {
+  margin-top: 20px;
+  border-top: 2px solid var(--fg);
+}
+
+.info__list div {
+  display: grid;
+  grid-template-columns: 8em 1fr;
+  gap: 16px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+}
+
+.info__list dt {
+  font-weight: 400;
+}
+
+.info__list dd {
+  margin: 0;
+  color: var(--fg);
+}
+
+@media (max-width: 639px) {
+  .info__list div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+/* ---------- サイドバー ---------- */
+.post-side {
+  display: grid;
+  gap: 48px;
+  align-content: start;
+}
+
+@media (min-width: 1200px) {
+  .post-side {
+    position: sticky;
+    top: 100px;
+    align-self: start;
+  }
+}
+
+.post-side__title {
+  padding-top: 14px;
+  border-top: 2px solid var(--fg);
+  margin-bottom: 8px;
+  font-family: var(--font-label);
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.row--small {
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 14px;
+  padding-block: 14px;
+}
+
+@media (min-width: 1280px) {
+  .row--small {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+}
+
+.row--small .row__title {
+  margin-top: 4px;
+  font-size: 0.9375rem;
+}
+
+/* 画面に固定したサイドバーは中だけスクロールできないので、
+   LATEST・PICK UP が1画面に収まる大きさまで詰める */
+@media (min-width: 1200px) {
+  .post-side {
+    gap: 28px;
+  }
+
+  .post-side__title {
+    padding-top: 10px;
+    margin-bottom: 4px;
+    font-size: 0.9375rem;
+  }
+
+  .post-side .row--small {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 9px;
+  }
+
+  .post-side .row--small .tag {
+    padding: 0 6px;
+    font-size: 0.625rem;
+  }
+
+  .post-side .row--small .row__title {
+    margin-top: 2px;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    /* 長い題名は2行まで */
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+}
+
+/* 背の低い画面（ノートPC など）は PICK UP を3件にする */
+@media (min-width: 1200px) and (max-height: 860px) {
+  .post-side .post-side__block:nth-child(2) li:nth-child(n + 4) {
+    display: none;
+  }
+}
+
+/* ---------- ギャラリー（横に流れるスライダー。動きは gallery.js） ---------- */
+.post-gallery {
+  padding-bottom: clamp(64px, 8vw, 112px);
+}
+
+.post-gallery__title {
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--fg);
+  font-family: var(--font-en);
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.gallery__stage {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--panel);
+  touch-action: pan-y;
+}
+
+.gallery__stage:focus-visible {
+  outline-offset: 4px;
+}
+
+/* 写真を横一列に並べ、帯ごと横に流して次の1枚へ送る（gallery.js が位置を動かす） */
+.gallery__slides {
+  display: flex;
+  height: 100%;
+  transition: transform 1s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.gallery__slides.is-jump {
+  transition: none; /* 最後→最初に戻るときの、見えない位置合わせ */
+}
+
+.gallery__slide {
+  flex: 0 0 100%;
+  height: 100%;
+}
+
+/* 縦長・横長が混ざるので、切り取らずに全体を見せる */
+.gallery__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.gallery__nav {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: var(--bg);
+  color: var(--fg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-50%);
+  transition: opacity 0.3s;
+}
+
+.gallery__nav:hover {
+  opacity: 0.8;
+}
+
+.gallery__nav--prev {
+  left: 16px;
+}
+
+.gallery__nav--next {
+  right: 16px;
+}
+
+.gallery__count {
+  margin-top: 16px;
+  font-family: var(--font-en);
+  font-size: 1.125rem;
+  letter-spacing: 0.08em;
+}
+
+.gallery__total {
+  color: var(--fg-muted);
+}
+
+/* サムネイル：今の1枚だけはっきり見せる */
+.gallery__thumbs {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding-bottom: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.gallery__thumbs::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery__thumbs button {
+  display: block;
+  width: 96px;
+  flex: none;
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.gallery__thumbs li {
+  flex: none;
+}
+
+.gallery__thumbs button:hover,
+.gallery__thumbs button[aria-current="true"] {
+  opacity: 1;
+}
+
+.gallery__thumbs img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.gallery__thumbs button[aria-current="true"] img {
+  outline: 1px solid var(--fg);
+  outline-offset: 2px;
+}
+
+@media (max-width: 639px) {
+  .gallery__stage {
+    aspect-ratio: 4 / 5;
+  }
+
+  .gallery__nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .gallery__thumbs button {
+    width: 64px;
+  }
+}
+
+/* 灰色の面をやめたので、白の上は細い線で区切る */
+.post-hero__text {
+  border: 1px solid var(--line);
+}
+
+@media (min-width: 1024px) {
+  .post-hero__text {
+    border-left: 0;
+  }
+}
+
+.post-meta {
+  padding-inline: clamp(20px, 2.4vw, 32px); /* Black のときは面に色が付くので、文字を端から離す */
+  border-block: 1px solid var(--line);
+}
+
+.info {
+  border-top: 2px solid var(--fg);
+  border-bottom: 1px solid var(--line);
+  padding-inline: clamp(20px, 2.4vw, 32px);
+}
+
+/* ---------- データベースから作った記事ページ（posts/）：縦長の写真が画面からはみ出さないように ---------- */
+.post--db .post-photo img {
+  width: auto;
+  max-width: 100%;
+  max-height: 80vh;
+  margin-inline: auto;
+  object-fit: contain;
+}

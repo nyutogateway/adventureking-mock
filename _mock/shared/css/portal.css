@@ -1,0 +1,147 @@
+/* ==========================================================
+   portal.css — モック一覧ページ（_mock/index.html）
+   ========================================================== */
+body {
+  background: #0c0c0c;
+  color: #f3f0ea;
+  font-family: "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", serif;
+  line-height: 1.8;
+}
+
+.portal {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: clamp(48px, 8vw, 96px) 16px;
+}
+
+.portal__logo {
+  width: 200px;
+  filter: invert(1);
+}
+
+.portal__title {
+  margin-top: 40px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 400;
+}
+
+.portal__note {
+  margin-top: 12px;
+  color: #a9a49b;
+}
+
+.portal__list {
+  display: grid;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+@media (min-width: 768px) {
+  .portal__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.portal__card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 32px 28px;
+  border: 1px solid rgba(243, 240, 234, 0.2);
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.portal__card:hover {
+  border-color: #f3f0ea;
+  background: #161616;
+}
+
+.portal__key {
+  font-family: "linotype-didot", "Didot", serif;
+  font-size: 0.8125rem;
+  letter-spacing: 0.24em;
+  color: #a9a49b;
+}
+
+.portal__name {
+  font-size: 1.375rem;
+  font-weight: 400;
+}
+
+.portal__desc {
+  color: #cfcac1;
+}
+
+.portal__ref {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 0.8125rem;
+  color: #a9a49b;
+}
+
+.portal__card--current {
+  opacity: 0.75;
+}
+
+/* ページ別の表 */
+.portal__subtitle {
+  margin-top: 72px;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.portal__table {
+  width: 100%;
+  margin-top: 24px;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.portal__table th,
+.portal__table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(243, 240, 234, 0.16);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.portal__table thead th {
+  font-family: "linotype-didot", "Didot", serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  color: #a9a49b;
+}
+
+.portal__table tbody th {
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.portal__table td:nth-child(2) {
+  color: #a9a49b;
+}
+
+.portal__table a {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid rgba(243, 240, 234, 0.3);
+  white-space: nowrap;
+}
+
+.portal__table a:hover {
+  background: #f3f0ea;
+  color: #111;
+}
+
+@media (max-width: 639px) {
+  .portal__table td:nth-child(2) {
+    display: none;
+  }
+
+  .portal__table th,
+  .portal__table td {
+    padding: 12px 6px;
+  }
+}

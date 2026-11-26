@@ -1,0 +1,580 @@
+/* ==========================================================
+   B案 parts.css — 誌面の共通パーツ（全ページで使う）
+   段の見出し（番号＋英字＋和文）／記事の小片（写真＋下のキャプション）／目次のような文字の一覧
+   ========================================================== */
+/* ---------- 段と見出し ---------- */
+.ed-section {
+  padding-top: clamp(80px, 9vw, 152px);
+}
+
+.ed-section:last-child {
+  padding-bottom: clamp(80px, 9vw, 152px);
+}
+
+.ed-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 24px;
+  margin-bottom: clamp(36px, 4vw, 64px);
+}
+
+@media (min-width: 1024px) {
+  .ed-head--right {
+    justify-content: flex-end;
+    text-align: right;
+  }
+}
+
+
+.ed-head__title {
+  font-family: var(--font-en);
+  font-size: clamp(2.25rem, 4.6vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.ed-head__ja {
+  font-family: var(--font-ja);
+  font-size: 0.875rem;
+  letter-spacing: 0.24em;
+  color: var(--fg-muted);
+}
+
+.ed-head__more,
+.page-top .text-link {
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  font-family: var(--font-en);
+  font-size: 1rem;
+  font-style: italic;
+  transition: color 0.3s;
+}
+
+.ed-head__more:hover,
+.page-top .text-link:hover {
+  opacity: 0.6;
+}
+
+/* ---------- 記事の小片（Qualitas 風：写真の下に文字） ---------- */
+.piece {
+  display: block;
+}
+
+.piece__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.piece__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+.piece:hover .piece__media img {
+  transform: scale(1.04);
+}
+
+.piece__cap {
+  display: grid;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.piece__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-family: var(--font-en);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.piece__title {
+  font-family: var(--font-title);
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  font-weight: 400;
+  line-height: 1.45;
+  transition: color 0.3s;
+}
+
+.piece:hover .piece__title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.piece__sub {
+  font-family: var(--font-ja);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--fg-muted);
+}
+
+/* ---------- 文字の一覧（目次のように） ---------- */
+.index-list {
+  border-top: 1px solid var(--fg);
+}
+
+@media (min-width: 1024px) {
+  .ed-section--interview .index-list {
+    margin-right: 33.333%;
+  }
+
+  .ed-section--column .index-list {
+    margin-left: 16.666%;
+  }
+}
+
+.index-list__item {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  column-gap: 20px;
+  align-items: center;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+
+.index-list__thumb {
+  grid-column: 1;
+  grid-row: 1 / 4;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.index-list__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+  transition: filter 0.5s;
+}
+
+.index-list__item:hover .index-list__thumb img {
+  filter: grayscale(0);
+}
+
+.index-list__series {
+  grid-column: 2;
+  font-family: var(--font-en);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.index-list__name {
+  grid-column: 2;
+  font-family: var(--font-title);
+  font-size: clamp(1.125rem, 2vw, 1.625rem);
+  line-height: 1.3;
+  transition: color 0.3s;
+}
+
+.index-list__item:hover .index-list__name {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.index-list__catch {
+  grid-column: 2;
+  margin-top: 2px;
+  font-family: var(--font-ja);
+  font-size: 0.8125rem;
+  color: var(--fg-muted);
+}
+
+
+/* ---------- リズム：3列にそろえ、真ん中の列だけ一段下げる ----------
+   骨格（列・写真の比率）はそろえたまま、余白に動きをつける。全段で同じ仕掛けを使う */
+.rhythm {
+  display: grid;
+  gap: 48px;
+}
+
+.rhythm .piece__media {
+  aspect-ratio: 4 / 5;
+}
+
+@media (min-width: 640px) {
+  .rhythm {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .rhythm > :nth-child(even) {
+    margin-top: 56px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .rhythm {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(20px, 2.6vw, 44px);
+    row-gap: clamp(56px, 6vw, 96px);
+    align-items: start;
+  }
+
+  .rhythm > :nth-child(even) {
+    margin-top: 0;
+  }
+
+  .rhythm > :nth-child(3n + 2) {
+    margin-top: clamp(64px, 7vw, 120px);
+  }
+}
+
+
+/* 写真の列のあとに一覧が続くときは、間を空ける */
+.rhythm + .index-list {
+  margin-top: clamp(72px, 9vw, 140px);
+}
+
+/* 画像に文字が焼き込まれている写真は、人物のいる左側で切り抜く */
+.obj-8 {
+  object-position: 8% 50%;
+}
+
+/* ---------- 写真の上に文字（ADVENTURE KING らしさ。リード文なし） ---------- */
+.piece--overlay {
+  position: relative;
+  color: var(--on-photo);
+}
+
+.piece--overlay .piece__media {
+  position: relative;
+}
+
+.piece--overlay .piece__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.42) 34%, rgba(0, 0, 0, 0) 60%);
+  pointer-events: none;
+}
+
+.piece--overlay .piece__cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  margin: 0;
+  padding: clamp(20px, 2.2vw, 32px);
+}
+
+.piece--overlay .piece__meta {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.piece--overlay .piece__sub {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* 人物：名前を大きく、キャッチは写真の右上に縦書きで */
+.piece--person .piece__title {
+  font-family: var(--font-en);
+  font-size: clamp(1.75rem, 2.8vw, 2.75rem);
+  line-height: 1.05;
+}
+
+.piece__catch {
+  position: absolute;
+  top: clamp(20px, 2.2vw, 32px);
+  right: clamp(16px, 2vw, 28px);
+  z-index: 1;
+  writing-mode: vertical-rl;
+  font-family: var(--font-ja);
+  font-size: clamp(1rem, 1.5vw, 1.375rem);
+  letter-spacing: 0.32em;
+  text-shadow: 0 1px 16px rgba(0, 0, 0, 0.55);
+}
+
+
+/* 写真の上の文字は、白黒どちらでも白。下線もはっきり */
+.piece--overlay .piece__title {
+  color: var(--on-photo);
+}
+
+/* 長い英字の説明も、カードの中で折り返す */
+.piece__title,
+.piece__sub {
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================================
+   セクションの見出し：縦に立てる（サイト共通）
+   （B案は縦に立てない。横書きの柱にする。下の指定を参照）
+   ========================================================== */
+.ed-head {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  background: none;
+}
+
+.ed-head__title {
+  font-family: var(--font-en);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+    text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.ed-head__ja {
+  display: none;
+}
+
+.ed-head__more,
+.page-top .ed-head__more {
+  margin: 0;
+  justify-self: auto;
+  font-family: var(--font-en);
+  font-size: 0.9375rem;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+/* B案：見出しは縦に立てず、罫線の上に太い大文字の見出し、右に View all（Qualitas 風の柱） */
+.ed-head {
+  align-items: flex-end;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--fg);
+  margin-bottom: clamp(32px, 4vw, 56px);
+  /* 中身は横いっぱいでも、見出しだけは左右に余白をとる */
+  padding-inline: var(--gutter);
+}
+
+.ed-head__title {
+  font-size: clamp(2rem, 4vw, 3.75rem);
+}
+
+
+/* 絞り込みができる一覧（TRAVEL・COLUMN）は、表示中のものだけで「真ん中を一段下げる」 */
+@media (min-width: 1024px) {
+  .rhythm.is-filterable > :nth-child(n) {
+    margin-top: 0;
+  }
+
+  .rhythm.is-filterable > .is-mid {
+    margin-top: clamp(64px, 7vw, 120px);
+  }
+}
+
+/* 絞り込みのタブ（ボタン） */
+.list-head__tabs button {
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  font-family: var(--font-en);
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  transition: opacity 0.3s;
+}
+
+.list-head__tabs button[aria-pressed="true"] {
+  color: var(--fg);
+  border-color: var(--fg);
+}
+
+.list-head__tabs button:hover {
+  opacity: 0.6;
+}
+
+/* ==========================================================
+   段ごとに見出しの組み方を変える（同じ見出しを繰り返さない）
+   rule：見出しの右へ罫線が伸び、その先に View all（Latest・Related）
+   rail：左の余白に縦に立てる（Interview）
+   right：右寄せの大きな見出し（Travel）
+   center：中央に、左右へ短い線（Column）
+   over：特大の見出しを、下の写真の帯に少し重ねる（Video）
+   frame：細い枠で囲む（Back Number）
+   ========================================================== */
+.ed-head--rule,
+.ed-head--right,
+.ed-head--center,
+.ed-head--over,
+.ed-head--frame {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* rule */
+.ed-head--rule {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.ed-head--rule::after {
+  content: "";
+  order: 2;
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.ed-head--rule .ed-head__title { order: 1; }
+.ed-head--rule .ed-head__more { order: 3; }
+
+/* right */
+.ed-head--right {
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+  text-align: right;
+}
+
+.ed-head--right .ed-head__title {
+  font-size: clamp(3rem, 8vw, 7rem);
+}
+
+/* center */
+.ed-head--center {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.ed-head--center .ed-head__title {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.ed-head--center .ed-head__title::before,
+.ed-head--center .ed-head__title::after {
+  content: "";
+  width: clamp(32px, 6vw, 80px);
+  height: 1px;
+  background: var(--fg);
+}
+
+/* over：大きな見出しを写真の帯のすぐ上に置く（写真にかぶせると文字が読めないので、かぶせない） */
+.ed-head--over {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: clamp(20px, 2.4vw, 36px);
+  pointer-events: none;
+}
+
+.ed-head--over .ed-head__more {
+  pointer-events: auto;
+  margin-bottom: 0.4em;
+}
+
+.ed-head--over .ed-head__title {
+  font-size: clamp(3.5rem, 11vw, 10rem);
+  line-height: 1; /* 0.8 だと下に伸びる字（Video の o など）が写真に食い込む */
+}
+
+/* frame */
+.ed-head--frame {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(16px, 2vw, 24px) clamp(20px, 2.4vw, 32px);
+  border: 1px solid var(--fg);
+}
+
+.ed-head--frame .ed-head__title {
+  font-size: clamp(1.5rem, 2.4vw, 2.125rem);
+  letter-spacing: 0.08em;
+}
+
+/* rail（B案でも Interview だけ縦に立てる） */
+.ed-head--rail {
+  border-bottom: 1px solid var(--fg);
+}
+
+@media (min-width: 900px) {
+  .ed-section {
+    position: relative;
+  }
+
+  .ed-section .ed-head--rail {
+    position: absolute;
+    top: clamp(80px, 9vw, 152px);
+    bottom: 0;
+    left: calc(max(0px, (100vw - var(--container)) / 2) + var(--gutter) / 2);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transform: translateX(-50%);
+  }
+
+  .ed-section .ed-head--rail .ed-head__title {
+    writing-mode: vertical-rl;
+    font-size: clamp(1.625rem, 2.6vw, 2.5rem);
+  }
+
+  .ed-section .ed-head--rail::after {
+    content: "";
+    order: 2;
+    flex: 1;
+    width: 1px;
+    min-height: 40px;
+    background: var(--fg);
+  }
+
+  .ed-section .ed-head--rail .ed-head__more {
+    order: 3;
+    writing-mode: vertical-rl;
+    margin-bottom: 8px;
+  }
+}
+
+/* right・center は、列を横幅いっぱいにしてから寄せる */
+.ed-head--right,
+.ed-head--center {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* ---------- PC の「View all」：小さくて読みにくいので大きく ---------- */
+@media (min-width: 1024px) {
+  .ed-head__more,
+  .page-top .ed-head__more,
+  .page-top .text-link {
+    font-size: 1.1875rem; /* 19px */
+    letter-spacing: 0.06em;
+    padding-bottom: 3px;
+  }
+}
+
+/* スマホ：枠（.container）の中の見出しは、枠の余白だけで足りるので、見出し自身の余白はなくす（二重にならないように） */
+@media (max-width: 767px) {
+  .container .ed-head {
+    padding-inline: 0;
+  }
+}
+
+/* トップ以外のページ：枠の中の見出しは枠の余白だけで足りるので、見出し自身の余白はなくす（二重にならないように） */
+body:not(.page-top) .container .ed-head {
+  padding-inline: 0;
+}

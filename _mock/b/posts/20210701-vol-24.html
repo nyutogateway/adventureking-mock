@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol.24 界 霧島 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2021/06/0f4fff7813320ec375d9f4e06b73fd5e.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ADVENTURE JAPAN</p>
+    <h1 class="post-hero__title">Vol.24 界 霧島</h1>
+    <p class="post-hero__sub">鹿児島が誇る雄大な自然を見渡す温泉宿</p>
+    <p class="post-hero__date"><time datetime="2021-07-01">2021.07.01</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">鹿児島県霧島市、緑豊かな広大な国立公園内に2021年1月に開業した、星野リゾート　界 霧島。</p>
+<p class="post-lead">上質な温泉に癒され、鹿児島の土地の恵みを味わう、心づくしの滞在を味わって。</p>
+        <div class="post-meta">
+          <p class="post-credit">Photo, text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2021%2F07%2F01%2Fvol-24-%E7%95%8C-%E9%9C%A7%E5%B3%B6%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2021%2F07%2F01%2Fvol-24-%E7%95%8C-%E9%9C%A7%E5%B3%B6%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>星野リゾートが手がける界ブランド、九州では2施設目となる界 霧島は、天孫降臨の神話が伝えられる高千穂峰や霧島連山など、美しい自然環境が保護されている景勝地である霧島錦江湾国立公園の内部、高千穂峰の中腹に位置する。</p>
+<p>ケーブルカーで行く湯浴み小屋など、広い敷地を活かした施設設計に、我々の冒険心が密かに刺激されることだろう。</p>
+<h2 class="post-heading">ご当地部屋「薩摩シラス大地の間」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/06/batch_IMG_5962.jpg.avif" alt="" loading="lazy"></figure>
+<p>全室がご当地部屋「霧島シラス大地の間」となっており、気候条件が整えば全ての部屋から霧島高原と桜島を見下ろすことができる。</p>
+<p>一面の広い窓に面したソファに座り、夕暮れには桜島の右側に沈む夕陽を、朝は高原の木々を楽しみながら霧島特産のお茶をいただく贅沢！</p>
+<p>刻一刻と姿を変えゆく美しい景色に時間が経つのも忘れることだろう。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2021/06/batch_IMG_5967.jpg.avif" alt="" loading="lazy"></figure>
+<p>鹿児島県本土のおよそ6割を覆うシラス。噴火のときの火砕流や、空中に舞いあがった軽石や火山灰などが堆積したもので、吸湿性に富み、消臭と空気の浄化作用がある唯一無二の物質といわれる。</p>
+<p>そんなゆかりから部屋のベッドボードに採用されたシラス壁。</p>
+<p>日本百名山の一つ「霧島山」を含む霧島連山が見事に表現されており、デザイン性と機能性が両立したアイコニックなインテリアとして際立っていた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/batch_IMG_5971-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/batch_IMG_6053.jpg.avif" alt="" loading="lazy"></figure>
+<p>全49のご当地部屋。</p>
+<p>様々な部分に鹿児島の伝統工芸がさりげなく配されている。</p>
+<p>こちらは客室入り口に設えられた薩摩和紙でできた灯篭。</p>
+<p>薩摩藩の家紋「轡(くつわ)十字」がデザインに採用されているのもまた憎い。</p>
+<p>さらに薩摩ボタンをあしらった鍵や薩摩錫の一輪差しなどの伝統工芸が滞在をさらに豊かなものに格上げする。</p>
+<p>「薩摩の風」を感じながらのひと時は忘れられないエクスペリエンスとして記憶に遺るだろう。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/6012e7054f694be385edf8e26a03c0f2.jpg.avif" alt="" loading="lazy"></figure>
+<p>オープンエアな部屋の露天風呂では静かに自分の時間を過ごすことができる。</p>
+<p>晴れていれば桜島や錦江湾を望むことができるし、霧で視界が閉ざされれば、まるで空中に浮いた瞑想空間のような不思議な世界観が我々を包み込む。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/c3fa4666c443f1de862a98f28d81a6d9.jpg.avif" alt="" loading="lazy"></figure>
+<p>部屋風呂の他に、離れの温泉の用意もある。</p>
+<p>客室棟からスロープカーで向かう湯浴み小屋で、2種の内風呂（源泉掛け流しのあつ湯、長湯ができるぬる湯)と露天風呂を楽しもう。</p>
+<p>特に広大なすすき草原と桜島を眼前に臨む露天風呂からの景色は贅沢そのもの。</p>
+<p>遮るもののない平原に広い空……心の底からくつろげること間違いなしだ。</p>
+<p>余談だが、ここ、霧島山の懐から湧出する霧島神宮温泉郷は、霧島神宮の参拝客のためにつくられたのが発祥とされ、ミネラルたっぷりの硫黄泉が美肌効果が高いと女性客から特に人気を博しているのだそう。</p>
+<h2 class="post-heading">ご当地の楽しみごと</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/06/batch_IMG_5969-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここではたくさんの「ご当地」ならではのアクティビティが用意されている。</p>
+<p>不要な外出が憚られる昨今、時間が許せばできるだけ多く体験して、「土地を知る」のがいいだろう。</p>
+<p>上の写真は、鹿児島名物「かるかん」を煎餅にしたユニークなウェルカムスイーツだ。</p>
+<p>筆者は幼少期から自然薯でできたしっとりふわふわのお菓子「かるかん」が大好物だったのだが、パリパリとした煎餅状は初見。また違ったお菓子として美味しくいただけた。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2021/06/batch_IMG_5968-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>到着後は夕食まで土地を感じる手仕事を。</p>
+<p>界 霧島では「おこもりグッズ」として、霧島のシラス大地の地層作り体験ができるジオテラリウムを提供する。</p>
+<p>カラフルな砂を郁恵にも重ね、苔や溶岩を配置、さらにミニチュアの牛や人間を添えれば自分だけの小さな世界の完成だ。</p>
+<p>土いじり気分で小一時間集中していると、なんだか日常のストレスや心配事がふっと溶けてなくなったような……そんな気がした。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/batch_IMG_5974.jpg.avif" alt="" loading="lazy"></figure>
+<p>ジオテラリウムで神経を集中させた後は、景色を前にリラックスタイム。</p>
+<p>スイーツをアテに地元の焼酎を味わうというユニークなコンビネーション「だれやめセット」を注文しよう。</p>
+<p>だれやめとは南九州の方言で「疲れを癒す」という意味があるのだそう。</p>
+<p>ラムレーズンアイスクリームを挟んだ最中に芋焼酎。</p>
+<p>ラムが焼酎へのいい架け橋になって、これが意外とイケる。</p>
+<p>甘いものと適度なアルコールの相乗効果で、文字通り疲れがすっと癒えていくのを感じた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/06/shaden01.jpg.avif" alt="" loading="lazy"></figure>
+<p>歴史や神話に興味があるなら、車で約10分の霧島神宮に足を伸ばして。</p>
+<p>建国神話の主人公であるニニギノミコトを祀った霧島神宮は、創建が6世紀と古い歴史を誇る神社で、南九州屈指のパワースポットとして知られる。</p>
+<p>またこの近辺には霧島の七不思議や古宮址などもあり、ミステリーハンティングにはうってつけの場所だ。</p>
+<p>境内は花と紅葉の名所でもあり、四季折々の美しい景色が見られるので多めに時間をとってのんびりと散策するのもいいだろう。</p>
+<h2 class="post-heading">特別会席「黒豚しゃぶしゃぶ会席」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/06/batch_IMG_5990-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>温暖な気候と広大な畑地を活かし、畜産が盛んな鹿児島県。</p>
+<p>鹿児島県の名産品として広く知られている黒豚は、アミノ酸が多く含まれ旨味があり、柔らかく、脂がさっぱりしているのが特徴だ。界 霧島ではその黒豚に、さらに旨味のある鰹節をたっぷりと合わせしゃぶしゃぶで味わうことを提案している。</p>
+<p>甘みのある黒豚の脂が鰹節によって軽くいただけるヘルシーな一品だ。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2021/06/batch_IMG_5989.jpg.avif" alt="" loading="lazy"></figure>
+<p>鹿児島といえば焼酎！</p>
+<p>地元の焼酎を数多く取り揃えており、飲み比べが楽しい。</p>
+<p>東京では幻と言われ高価で販売されている焼酎も気軽に飲めることもある……かも知れない。</p>
+<p>焼酎に詳しくなくても大丈夫。</p>
+<p>スタッフに好みの味わいを伝えると、おすすめを用意してくれる。</p>
+<p>満腹&amp;ほろ酔いの幸せ気分で食後のアトラクションへ向かおうか。</p>
+<h2 class="post-heading">天孫降臨ENBU</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/06/batch_IMG_6039.jpg.avif" alt="" loading="lazy"></figure>
+<p>夕食後には「ご当地楽 天孫降臨ENBU」に参加したい。</p>
+<p>古事記と日本書紀に記されており、日本建国神話のはじまりである「天孫降臨神話」。</p>
+<p>アマテラスオオミカミから命を受けた孫神ニニギノミコトが高天原から地上に降り立ち、この国を豊かに、平和に治めていく様子を伝える物語だ。</p>
+<p>ニニギノミコトは、最初に降り立った高千穂山に剣を逆に刺してしるしをつけたという話があり、今も高千穂の山頂に残る天の逆鉾は、その時の鉾と言われているのだそう。</p>
+<p>この迫力ある演舞、実は、施設スタッフが地元の方の指導を受けて演じており、「伝統芸能を絶やさないように」という界 霧島の方々の姿勢に筆者は深く感銘を受けたのだった。</p>
+<p>滞在を通して、食で、アクティビティで感じた土地の歴史と味覚や空気感。</p>
+<p>神話に彩られ、またシラス大地に育まれた霧島の地にはなにか特別な力が宿っている、そんな気がした。</p>
+<p>星野リゾート　界 霧島</p>
+<p>〒899-4201</p>
+<p>鹿児島県霧島市霧島田口字霧島山2583-21</p>
+<p>界予約センター（10:00~18:00）：0570-073-011</p>
+<p>https://kai-ryokan.jp/kirishima/</p>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#ADVENTURE JAPAN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20210615-vol-23.html"><span class="pager__dir">PREV</span><span class="pager__title">Vol.23 界 阿蘇</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20210810-vol-25.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vol.25 星のや沖縄 ~前編~</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20210701-vol-24.html">A案</a>
+  <a href="../../b/posts/20210701-vol-24.html" aria-current="page">B案</a>
+  <a href="../../../2021/07/01/vol-24-界-霧島/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

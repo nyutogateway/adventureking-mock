@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenji Sakaguchi（対談記事） | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../shared/js/fonts.js"></script>
+<script src="../shared/js/theme.js"></script>
+<script src="../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../shared/css/reset.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/card.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/media.css">
+<link rel="stylesheet" href="css/cover.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/parts.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="../shared/css/print.css">
+<link rel="stylesheet" href="../shared/css/modal.css">
+<link rel="stylesheet" href="css/article.css">
+<link rel="stylesheet" href="css/chat.css">
+<link rel="stylesheet" href="../shared/css/mockbar.css">
+</head>
+<body class="page-interview">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="index.html">
+      <img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="list.html">INTERVIEW</a></li>
+      <li><a href="travel.html">TRAVEL</a></li>
+      <li><a href="column.html">COLUMN</a></li>
+      <li><a href="index.html#voice">VOICE</a></li>
+      <li><a href="video.html">VIDEO</a></li>
+      <li><a href="backnumber.html">COVER</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--interview">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../shared/img/w1600/2026/08/PC.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">Kenji Sakaguchi</h1>
+    <p class="post-hero__sub">知行合一な冒険野郎</p>
+    <p class="post-hero__date"><time datetime="2026-08-16">2026.08.16</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <div class="post-meta">
+          <p class="post-credit">Interview, text: Makiko Yamamoto<br>Photo: Takeshi Hirabayashi<br>Styling: Shuichi Ishibashi<br>Hair &amp; Make-up: Kiyosuke Kita (337inc)</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2026%2F08%2F16%2Fkenji-sakaguchi%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2026%2F08%2F16%2Fkenji-sakaguchi%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+        <div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>今までの人生でたくさんの選択肢に出会われたと思うのですが、坂口さんはどのような基準で判断されてきたのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>僕はシンプルな人間なので、物選びの基準は“カッコいいか、カッコよくないか”。自分の中で「カッコいい」っていうのは、“イケてる”と思うかどうか、って感じかな。すごくシンプルに、自分の心の声に従いますね。</p>
+<p>二つの選択肢があったとしたら、“大変なほうを選択する”ということも、物事を選ぶときに大切にしています。カッコつけた言い方になりますけど、下り坂と上り坂だったら上り坂に行くようにしていますね。</p>
+<p>とは言っても、若い頃は楽なほうを選んでいました。でも、ある年齢から、向かい風、上り坂に向かうようにしたんです。その方が後悔がないし、そこで失敗したとしても、その経験は次に活かせると気がついた。それに、次の坂を登る時に、もっと登りやすい道も見つかるかもしれないので。迷った時はなるべく大変な道を選ぶ。自分の子どもたちにもそう教えています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>坂口さんと言えばサーフィンですが、それも“カッコいい”の出会いからですか？</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>サーフィンは高校卒業後、ハワイに留学したときに本格的に始めました。せっかくハワイにいるならハワイでしかできないことをやりたいなと思って。</p>
+<p>サーフィンっていうのは自然がフィールド。人間対人間とは違って、対自然だからこそ、自分に嘘をつけない。サボっていたら波にのまれてしまうし、体力がなくなっちゃうし。特にハワイは波が大きかったですからね。危ない思いもするし、海では誰も助けてくれない。だからこそ、経験や準備が大事になってきます。</p>
+<p>逆に、対人間…例えば日常で人と接していると、やっぱり感覚が次第に鈍っていくんですよね。嘘をついたり、自分を大きく見せたり。人間同士だとそういうことができてしまう、意外とね。その感覚に慣れてどんどん麻痺してくると、自分を見失ってしまいそうになる。でも、そういう時に自然に触れると「やべぇ、俺なんかこんなちっぽけな人間なんだ」って体感できるんです。そのバランスを大事にしていますね。</p>
+<p>芸能界って、どこかで自分を大きく見せたり、カッコよくあるべきとか、人に憧れられるような存在じゃなきゃいけない。僕らの業界でずっとそんなことばかりやっていると、本当に自分がどこにいるのか見失っちゃうんです。だからこそ、自然に身を置いて、改めて自分を感じる。そうすると、すっとリセットできるから。</p>
+<p>もう一つ、サーフィンのいいところは、本当にアドベンチャーっていうか、旅ができるところ。鞄一つで旅に行くより、そこにサーフボードを携えて旅をした方が、旅先でも知り合える人の数が違うんですよね。</p>
+<p>“サーフボード”っていうツールがあるだけで「お前サーフィンやるのか！」ってコミュニケーションが始まる。言葉も通じないような国の人でも、ボードを持った自分の姿を見つけて、「お前サーファーか。よく来たな。ウェルカムだよ。ここ俺のポイントなんだけど案内してやるよ」って、サーフィンという共通言語を通して世界が広がるというか。</p>
+<p>別にサーフィンじゃなくても、楽器や料理とか、なんでもいいと思うんです。何かひとつ、自分の武器みたいなものがあると旅行って一気に面白くなる。それが自分にとってサーフィンの本当の醍醐味でもあるし。</p>
+<p>国や見た目で区別しがちだけれど、俺たちはみんな同じ人間。サーファーっていう人種みたいなもん。その認識は世界中どこにだってあるんです。そういうところに共感する人たちがいるって知ることができて、その価値観との出会いをもたらしてくれたのはサーフィンだなって。本当に面白いスポーツだと思います。</p>
+  </div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2026/08/web3.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>自分の武器を磨いて世界を広げるってとても素敵。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>得意分野があるとね、それが武器だし、言葉を超えた共通言語になる。好きっていう気持ちって意外と大事だと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ADVENTURE KINGも冒険を推奨して15年…ただ、今の日本はパスポート所有率が18%と、国民の２割にも満たない。日本のパスポートはビザなしで行ける国が多く、最強と言われているのに。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>例えば俺らの時代、18歳になって免許取るのをめっちゃ楽しみにしてた。当時はカーナビもなくて、地図見ながらあれやこれや、渋谷に行くのに3時間くらいかかったりとかして（笑）、それすら一つの冒険だった。</p>
+<p>なんだろうな。今の時代、周りが海外に行っていないからこそ、それをチャンスと思って行ってみる。そうすると、他のやつらとは違う発見ができる。僕はそういうことがチャンスだと思う。そして若者にはもっとギラギラしていてほしいな。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>旅は人生を変えますよね。坂口さんが珈琲の焙煎を始めるきっかけも旅がきっかけで。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう。仕事をお休みして時間が空いたので、一度行ってみたいと思っていたポートランドに、ふと思いつきで行ってみたんだけど。実際にポートランドに着いたら、カフェ文化がすごく良くて。めちゃくちゃ屈強な、全身タトゥーだらけのおじさんが、めっちゃ丁寧にコーヒーを淹れていたりとか（笑）。そのアンバランスさとか、「カッケー、この人すげえな」って思って。そしてコーヒーを飲んで、それがまた美味しくてさ。「やべえ、すげえ世界だな。こういう価値観いいな」と思ったんですよね。自由っていうか。</p>
+<p>ポートランドってね、「Keep Portland Weird」というスローガンがある街なんです。日本語にすると「ポートランド、ずっと変わり者でいこう」っていう意味なんですけど。</p>
+<p>ヒッピー文化が根付いている街で、LGBTQにもめちゃくちゃ寛大だし。基本、人目とかみんな気にせず、とっても自由。</p>
+<p>そういう街が本当にすごく自分に合ってた。言葉でいえば単なる珈琲だけど、そこにはもっと奥行きがあって。いろんな人とつながって、自分を表現できて…めちゃくちゃ面白い世界だなって。それで美味しかったら言うことないなって、そういう意味でとても興味を惹かれたんです。</p>
+<p>でも珈琲をやるからにはちゃんと知識がないといけないと思って勉強もしたんですけど。</p>
+  </div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2026/08/web2.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>「好き」が原動力になって焙煎士に。坂口さんの判断基準はブレてない。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね。セカンドキャリアって表現はあんまり好きじゃなくて、珈琲に関しては仕事っていうより、自分の中から出てくる情熱が形になったという感じ。興味があって止められない。知りたい、知りたい。やりたい、やりたい、やりたい。その気持ちが「もう止められない」ってなって。そして人とのご縁もあった。</p>
+<p>結果は後から結構ついてくると思っているから、上手くいくかどうかってあんまり考えてなかったし、とにかく珈琲で何かやってみたいなって気持ちだけで動いてましたね、その時は。</p>
+<p>むしろ、自分で「珈琲ってイケてんじゃん」って（笑）。「珈琲屋さんやって何があるんだよ」って思いながらも、イケてるからやりたいって。ちょっとあのタトゥーのオヤジに感化されたじゃないけども（笑）。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ポートランドで出会った屈強で珈琲を愛するオヤジが坂口さんの人生を動かした。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね。例えば音楽でも、ビートルズとかボブ・マーリーとか、いつ聴いてもかっこいいじゃないですか。そういう存在が好きです。好きというか、愛おしくなるというか…なんか唯一無二な感じがして。本当にいいな、と。時代を超越しているというか。「そういう存在」って何だろう、って考えることもありますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>珈琲でも芸術でも、純粋な想いを紡いで表現している人って、その想いは伝わりますよね。上手い下手ではない次元で、内面から滲み出てくる“何か”に奥行きを感じるというか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>それはあるかもしれないですね。僕も別に上手いとかではないし。不器用だから。本当にその生き様とか、心構えを見てもらうしかないなと思うので。30代の頃は、小手先の変な技術的なものに走って、それでちょっと悦に入ったりしてたけど、痛い思いもしたし。</p>
+<p>今はもうないですね。俺はいま、生き様というか、立ち姿とか、ありのままの、そういう姿でいられてる。でもそれは今日、明日で急に用意できるもんじゃない。日常の積み重ねだったりとか、自分の思考だったりとかだと思うので。</p>
+<p>だからこそ、些細なことを大事にしています。ちょっとした選択も、さっき言ったように大変な方を選んだり、より丁寧にやったり。ややこしいことも面倒くさがらずに今やっておこう、とか。そういう些細なことが、ちょっとした表情や所作などに佇まいとして滲み出てくるのかなと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>生き様って出ますよね。顔にも雰囲気にも身体にも、如実に。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>まあ、それは若いうちは分からないけどね。わからなくて当然だし。でも年を重ねると、経年の積み重ねって隠せないですね。自分も今年51歳になるんですけど、そういうところが大事だなと日々思いますね。</p>
+  </div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2026/08/web5.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>坂口さんの佇まいや雰囲気、とてもエネルギーに満ち溢れていて引力があります。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>ありがとうございます。俺の周りにもそういう方がたくさんいらっしゃる。昔は“大人になる”ってことは、我慢が増えるって思っていたところもあったけど。今は逆かな、って。サーフィンして、心から笑ってる小学生とか見てると、俺ら大人にもそういう時間がすごく大事だと思うんですよ。どうしても、全てを仕事として考えると、それは結構つまらないですよね、人生が。今日一日、心から笑えたら最高。そういうマインドでいるからこそ、僕らがこうやって表現するときに、人に喜んでもらえたり、憧れてもらえたりするものなので。</p>
+<p>気持ちは小学生くらいの気持ちで。マジで心から笑って。いいモノを届けられたらいいなと心から思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>坂口さんが表現を通して伝えたいことや、人生の使命として感じているものはありますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>生きるって一人では無理。誰かと一緒に…大きな意味でも小さな意味でも、仕事でも家族でも、全ては共存共栄で、だからこそ人に喜んでもらうことが一番大事なのかな、と。</p>
+<p>人を喜ばせることができたら、多分自分は幸せになれるかなって思ってる。喜ばせ合いの人生というか。一番喜ばせた人が、一番裕福になれるかもしれないし、一番幸せになれるかもしれないってね。関わる人全てに喜んでもらえたらなって考えるようにしているし、そうやって接するように心がけています。それって、人間同士の中で一番大事だと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>仕事、人生…今後挑戦したい冒険はありますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>やっぱり心が躍ることをやりたいですね。</p>
+<p>芸能のお仕事を長くやらせて頂いていますが、今回の『キングダム 魂の決戦』で演じた、元・野盗の頭領である秦国の名将・桓騎（かんき）みたいに「マジで想像つかない。どうなんの俺？」みたいな壮大な役柄を今後もやっていきたいです。</p>
+<p>お仕事の大きさは関係なく、ワクワクすることをしたい。童心に返るような日々を送れるようなお仕事ができたら一番最高だと思いますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>最後にADVENTURE KINGの読者にメッセージをお願いします。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../shared/img/w320/2026/08/icon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">K.Sakaguchi</p>
+  </div>
+  <div class="chat__bubble">
+<p>必ず自分のターンって回ってくるものです。人生において誰にでも“自分の回”が来るので安心してください。その時のために、日頃からしっかり準備をして、自分の椅子を取りに行けるように、心構えをしておくこと。僕もそうしてます。とはいえ、そんなに力む必要はないと思いますけどね。偉そうなことを言ってしまいましたね（笑）。</p>
+  </div>
+</div>
+        </div>
+        <div class="post-closing">
+          <p>「好き」を原動力に、心惹かれるものに挑戦する――坂口氏の核となる哲学。</p>
+<p>自分が何を求めているか、常に心の声に耳を傾けることで、自分の道を切り拓いていく。</p>
+<p>それはこの情報社会では簡単ではないかもしれない。だからこそ、意識をして自身と対話していくことが大切なのだ。ときに自然と一体化してみることで、本当に必要なことがみえてくるかもしれない。僕らもこの宇宙の一部なのだから。</p>
+        </div>
+        <aside class="profile">
+          <figure class="profile__photo"><img src="../shared/img/w320/2026/08/web1.jpg.avif" alt="" loading="lazy"></figure>
+          <div class="profile__text">
+            <p class="profile__label">PROFILE</p>
+            <h2 class="profile__name">坂口 憲二 (Kenji Sakaguchi)</h2>
+            <p class="profile__role"></p>
+            <p>俳優・タレント・実業家</p>
+<p>生年月日1975.11.8</p>
+<p>出身地：東京都</p>
+<p>身長：185 cm</p>
+<p>血液型：A。</p>
+<p>2014年にオレゴン州ポートランドを訪れた際に現地のカフェ文化に刺激を受ける。その後The Rising Sun Coffeeにてヘッドバリスタを務める成澤敬介に出会い、コーヒーの抽出から焙煎までコーヒーのいろはを学ぶ。</p>
+<p>サーフィンの後に飲みたいコーヒーとしてAfter Surf Blendを考案し、仲間内のサーファーの中で話題となりThe Rising Sun Coffeeをスタートする。</p>
+<p>現在も千葉県に設立した焙煎所でより美味しいコーヒーを求めて、自らコーヒーの焙煎を行う。</p>
+          </div>
+        </aside>
+        <ul class="post-tags">
+          <li><a href="list.html">#坂口憲二</a></li>
+          <li><a href="list.html">#COVER STORY</a></li>
+          <li><a href="list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="posts/20260802-theinterview.html"><span class="pager__dir">PREV</span><span class="pager__title">『THE INTERVIEW』地方創生</span></a>
+  <a class="pager__back" href="list.html">INTERVIEW 一覧へ</a>
+  <span class="pager__item pager__item--next is-empty"></span>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="posts/20251118-megumi.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2025/11/PC-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">MEGUMI</h3><p class="piece__sub">進取果敢な女侍</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20251116-inoran-3.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2025/11/DSC08190PC-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-16">2025.11.16</time></p><h3 class="piece__title">INORAN</h3><p class="piece__sub">Special Interview 「過去・今・未来」</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20250828-mariya-nishiuchi.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2025/08/mariya121.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-08-28">2025.08.28</time></p><h3 class="piece__title">Mariya Nishiuchi</h3><p class="piece__sub">明鏡止水な女神</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="index.html"><img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="list.html">INTERVIEW</a></li>
+      <li><a href="travel.html">TRAVEL</a></li>
+      <li><a href="column.html">COLUMN</a></li>
+      <li><a href="video.html">VIDEO</a></li>
+      <li><a href="backnumber.html">COVER</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../index.html">MOCK</a>
+  <a href="../a/interview.html" aria-current="page">A案</a>
+  <a href="../b/interview.html">B案</a>
+  <a href="../../2026/08/16/kenji-sakaguchi/index.html">現行</a>
+</nav>
+
+<script src="../shared/js/nav.js"></script>
+<script src="../shared/js/slider.js"></script>
+<script src="../shared/js/media.js"></script>
+<script src="../shared/js/filter.js"></script>
+<script src="../shared/js/gallery.js"></script>
+<script src="../shared/js/carousel.js"></script>
+<script src="../shared/js/video-modal.js"></script>
+<script src="../shared/js/stack.js"></script>
+<script src="../shared/js/sticky-side.js"></script>
+<script src="../shared/js/scroll-spy.js"></script>
+<script src="../shared/js/notice.js"></script>
+<script src="../shared/js/motion.js"></script>
+</body>
+</html>

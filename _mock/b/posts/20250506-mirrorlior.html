@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>気宇壮大な映画プロジェクト | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/05/mirroriar2-scaled.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">気宇壮大な映画プロジェクト</h1>
+    <p class="post-hero__sub">MIRRORLIAR FILMS </p>
+    <p class="post-hero__date"><time datetime="2025-05-06">2025.05.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">素人でも無名でもいい、映画を作りたい全ての人が活躍できる場を――多方面で活躍している伊藤主税、阿部進之介、山田孝之らが企画・プロデュースする短編映画制作プロジェクト『MIRRORLIAR FILMS』。</p>
+<p class="post-lead">ともすれば閉塞的とも言われている日本の映画業界に一石を投じるこのムーブメントはシーズンを重ねるごとに活動の場を広げている。</p>
+<p class="post-lead">シーズン5公開直前の5月に敢行した当インタビュー。映画はもちろん日本のエンタテインメントの将来を危惧し、行動に移している3人の冒険野郎たちとの対話を一人でも多くの人に読んでいただきたい。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview &amp; text: Makiko Yamamoto<br>Photo: Teppei<br>Video: Hiro Mitsuzuka</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F05%2F06%2Fmirrorlior%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F05%2F06%2Fmirrorlior%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">MIRRORLIAR FILMS 伊藤主税＆阿部進之介＆山田孝之のスペシャルトーク。日本の映画業界に新風を吹かせるプロジェクトへの情熱を語る</h2>
+<h2 class="post-heading">ADVENTURE KING（以下：AK)</h2>
+<p>2020年に発足した『MIRRORLIAR FILMS』。今年でシーズン5を迎えましたが、改めて本プロジェクトを立ち上げた経緯を教えてください。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>阿部さんが企画・原案・主演、山田さんがプロデュースした『デイアンドナイト』(2019年公開)に僕も参加し、3人で一緒に映画を作っていた時に「俳優部に向けた情報提供や学びになるサービスを作ろう」というアイデアが浮かんだのが事の発端です。</p>
+<p>オーディション情報やキャスティング、プロフィール、こういうトピックが話題になっているなど、クローズドになりがちな芸能界の情報をオープンにすることを目的として、「MIRRORLIAR」という活動がスタートしたんです。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>山田孝之：オーディションに呼ぶ側としてはその人がどんな声か、どんな動きをするのか、現在はどんな髪型かとかを知りたいのですが、日本は今も、何年か前に撮ったプロフィール写真が載っているような紙媒体が情報源なんです。知りたいのは「今」の情報なのに。</p>
+<p>そこで、写真を自分で更新できたり、自己紹介などの動画で声や雰囲気もみることができるプラットフォームがあればいいんじゃないか。「ネット上にデジタルなプロフィールを作る」というのも大きな目的のひとつでした。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>それを続けていたら自己PR動画を撮ったり、ちょっとしたショートフィルムを掲載する人が現れてきて。テクノロジーの進化で俳優や監督、職業すらも関係なく映画を作る人が増えていたんですね。だったら「MIRRORLIAR」も映画を募集して上映するという方向性に変えようという方向性に変えようと。それが「だれでも映画を撮れる時代」とういテーマであり、『MIRRORLIAR FILMS』なんです。</p>
+<h2 class="post-heading">AK</h2>
+<p>それが原点だったのですね。誰でもフラットに応募できる映画祭はとても斬新ですね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>世界中どこでも「映画祭」というハコを用意して、あとは作品を募集するだけという仕組みです。『MIRRORLIAR FILMS』のように、主催側からも声をかけて制作することはありません。あっても映画祭の賞に受かって協賛が付いて制作するという形。最初から一緒に作って、それらをオムニバスとして上映するというのは海外でもないですね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>自分たちで挑戦の場を作りたかったんです。僕自身も監督を務めましたし。</p>
+<p>MVなどの映像は撮っていても映画となると敷居が高いイメージがあるのではないでしょうか。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>そうですね。(業界が)ガチガチかもしれません。映画祭に出品したあとに劇場公開という流れが一般的です。それに対して僕ら『MIRRORLIAR FILMS』では作品を応募してもらって選定されたら、ダイレクトに劇場公開に直結なんですよ。そこが一番の特徴だと思いますね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>シーズン1から4までも配信していましたが、今年のシーズン5からはスマホならdocomoの映像メディア「Lemino」、非劇場のカラオケ店舗や提携している複合施設ではJOYSOUND『みるハコ』でも観れるようになりました。映画館がない場所の方が多くなってきているし、金額的にも映画館よりハードルが低いと思うんです。上映時間も15分ですし、気楽に映画を観られる場所が増えてほしいという想いで始めました。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>5分以上15分以内という募集ルールは作り手だけではなく、観る側にとっても優しいし、近い存在なれるんじゃないかなと。</p>
+<h2 class="post-heading">AK</h2>
+<p>秋田市と提携した「MIRRORLIAR FILMS AKITA」も立ち上げられましたね。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>映画に関係してくれる方の人口を増やしたい、というのが大前提としてあります。映画撮影がされないような場所であっても、多くの人に製作に触れあってもらいたいので、色々な地域で撮るようにしてきました。そうすることで映画の興行収入が上がるかもしれないし、クリエイターが増えるかもしれない。</p>
+<p>あとは企業版ふるさと納税を活用した、映画の新しい作り方へのチャレンジという側面もあります。これは市や町に企業が寄附をすると、利益の1%までの税が最大9割控除される制度です。地域と連携して立ち上げた、映画を活用したシティプロモーションや人材発掘・育成の事業に賛同された企業に支援して頂きます。、これを用いるのは制作費的にもプラスなのかなと。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/05/ito1-1024x683.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">AK</h2>
+<p>具体的に地域とどんな取り組みをされているのでしょうか。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>ワークショップを行ったり、プロのスタッフがレクチャーしながら映画制作を実際に作ってみたり、我々の撮影を学生が見学して手伝ってくれたり、実際に映画体験をしてもらう機会を作っています。秋田では上映イベントも行って、お祭りみたいな形でみんなと共有しました。それで地元も盛り上げていけたらと。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>著名な監督の撮影現場を見ることで感性や雰囲気を味わうことはもちろん、企画の立て方や機材について知ってもらったり、お芝居から脚本制作に至るまでも地元の方と協力しながら進めていきました。取り組みを形としてしっかり残すという意味も込めて、上映イベントのポスターも地元の学生の方々にお願いしました。ビジネス云々というよりも、映画業界に興味がある若者たちと少しでも触れ合い、プロとして一緒に作り上げていくというプロセスを重視しています。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>「映画を作るためには東京に行かなきゃいけない」とか「こんな秋田で何ができるんだ」、「夢ばかり見ていないで地に足を付けて働きなさい」と言われることもあると思うのです。でも秋田だから、その子たちだからできることもあるんですよ。それをぶつけたポスターなんです。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>まさに「ここは、田舎なんだから。」というキャッチコピーから始まる文言が描かれた内容になりました。「挑戦なんて、できやしない。夢を見るだけ無駄だって鏡を見るたび、そう呟いていた」と自分たちの言われてきたワードを含め、表現したいことを力強い表情とともに提示してくれたのが嬉しかった。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>「こういう映画作りました」というよりも、「こんな人が作りました」という感じですね。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>なかには広報をやりたいという学生もいて、秋田出身のフリーアナウンサー・相場詩織さんと一緒に山田さんや竹中直人さんへのインタビューを「秋田魁新報」で実施して宣伝につなげたり。僕たちにとっても彼らを信じて託す、というチャレンジでもありました。僕らの想いを受け取ってもらって彼らが作る、双方が学びあった取り組みだったのでやってよかったですね。</p>
+<h2 class="post-heading">AK</h2>
+<p>このインタビューのような取材を学生たちに取り組んでもらったということですね。そのような機会の提供は若い世代にとって大変価値のあることだと思います。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>やっぱり未経験だろうと関係なくて、まずはやることが大事。『MIRRORLIAR FILMS』の伝えたいことはそれなんです。実際に経験しないと映画が良いいいか悪いかもわからない。最初は下手でも続けていけばスキルアップしていくし、そのなかで足りない部分は仲間に補ってもらえばいい。結局は始めることが大事なんです。</p>
+<h2 class="post-heading">AK</h2>
+<p>『MIRRORLIAR FILMS』は皆さんの失敗を恐れないチャレンジ精神から立ち上がったプロジェクトだったのですね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>とにかく「やった方がいい」という感じでした。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>ないものを無理やり生み出す、ということでもなく。フワっとみんなで集まる仲間がいるからスタートできたと思います。「じゃあやろうよ」というだけでした。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>動き出したからこそ、自然と仲間が見つかってきた。始まる前はみんな不安だから、仲間を見つけようとするんです。でも最初はいないんですよ。目標に向かって一歩、二歩と踏み出していくと、最終的なゴールは違っても、大きく見たら同じと同じ場所を目指している人が他にも絶対いる。だから動きだせば仲間って勝手に集まってくるんですね。それで互いに補い合って、少しずつ目標が実現していく。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>『デイアンドナイト』を企画した時もそうでした。最初は監督とふたりででしたが、孝之が参加してくれて、伊藤さんも仲間に加わってくれた。まさに今の話と同じ成り行きですよね。自然と方向が一緒だった3人が引き寄せられてきた感じです。ちょっと話しただけなんですよ。飲んだ帰りのタクシーを拾う直前に「今監督と映画を作っているんだよね」、「だったら俺も今度呼んでよ」みたいなやりとりで。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>その時の僕はプロデューサーの経験がまったくなかったですけれども、色々な状況を考えた時にやった方がいいと思ったんですよ。だから「学びながらやることになるけど、チームに入れてもらえない？」と。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>まさかやりたいと思っているとは思っていませんでした。ただの報告だったので。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/05/abe1-1024x683.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">AK</h2>
+<p>自然発生的だったんですね。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>やってみないとわからないんですよね。それぞれが自分が信じたことをやっていて、たまたま出会っていったので。そこには計算も何もない。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>計算していたら出会い方が下手くそすぎるよね（笑）。当時は茶髪でヒョロヒョロしていて、調子よさそうだったんですよ。「この人、大丈夫かな？」という感じでした。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>おふたりのマネージャーから怪しまれていたみたいです。でもそれは慣れているので、そこには傷つきませんでしたね（笑）。どう伝えれば、相手に想いが伝わるかというのは常に考えて実践していたので、しっかり話をしましたね。特に『MIRRORLIAR FILMS』はやりたいことでもありますし、絶対必要だと思っています。信じているからやれました。</p>
+<h2 class="post-heading">AK</h2>
+<p>多くの方に笑顔や希望を届け続けている、素晴らしい活動だと思います。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>ワークショップで実際に映画体験をしてくれた学生で「映画が好きで携わりたかったけど、何をやっていいかわからなかった。でも私はプロデューサーになると決めました」という人もいました。上映会後にコミュニケーションする時間があったのですが、みんな本当に熱かった。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>熱かったね。彼らには今まで、自分の想いを明かす場所が無かったなかったんだろうなと思います。少し会場を回って軽く話し始めたら、もう泣きだす子もいて。今までの悔しさを含めて言えたことが嬉しかったんだと思います。</p>
+<h2 class="post-heading">AK</h2>
+<p>私も田舎出身ですが「どうせダメだよ」という言葉は度々聞いてきましたね。そこで諦めてしまう同級生も多かった。残念ですよね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>よく言われる話ですけど、「どうせダメだよ」っていう人はそれは自分がダメだったから他人に当てはめて言っている場合がほとんど。その人の経験上の判断に過ぎないじゃないですか。でも若い時にそれを聞くと呪いの言葉のようにのしかかってくる。だから少しでも呪いを解いて、のびのびしてもらいたいですね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>エンタテインメントに携わるなら特にね。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>僕も「どうせ無理」と言われてきたタイプ。でもそれがエネルギーに変わる時もあるんです。呪いの言葉だけれども、僕はそれが悔しくて立ち上がる力になりました。力に変換できる人とできない人がいますが、仲間がいれば立ち上がれるかもしれない。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>我々は既に秋田でバラバラだったかもしれない学生を集めましたよね。無理と言われたかもしれないけど、浅野忠信や小栗旬が撮っている現場が自分の住んでいる場所で行われていて、実際に参加したり話せる場所を作った。これが呪いの言葉を解く活動なんじゃないかな。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>経験した我々が彼らの逃げ道、それでも勝負できる場所を作り続けることが大事なんですね。</p>
+<h2 class="post-heading">AK</h2>
+<p>『MIRRORLIAR FILMS』の活動自体が、彼らの道標、「光」になっているんだと思います。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>みんな不安なのか、難しく考えすぎてしまうところがあるんです。人生をもっとゲームみたいに考えていいと思う。なぜ他人が「どうせ無理」と言っているかという視点を持っているのかと。例えば『MIRRORLIAR FILMS』も「日本でオムニバス映画は当たらない」と言われたんですよ。</p>
+<p>それがチャンスだと思ったんです。「当たらないと踏んでいるから、誰も挑戦しない」ということは、俺らしかいないじゃんと。もちろん難しさはあります。ヒットしてこなかった歴史があるわけだから。でも一方でまだ試みられたことのないアプローチの仕方も無限大。苦戦するかもしれないけど、それでもやっていこうよって。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>逆説的に考えればブルーオーシャンみたいな考え方はありますよね。手つかず。孝之の問題を逆手に取った前向きな発想に助けられることは多いですね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>イタズラ心も大事だと思うんです。生まれてからずっとイタズラしてますからね。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/05/yamada1-683x1024.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">AK</h2>
+<p>ではこれは映画業界に対するイタズラなのかもしれませんね。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>映画業界も歴史が長いので色々なルールがありますが、「そのルールを決める時、俺いなかったんですけど」という気持ちがあるんですよ。そこで苦しんでしまうなら、こちらから出てしまえばいい。そうすれば『みるハコ』で非劇場上映するとか、劇場上映後すぐに配信に出すとかもそう。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>組織や業界が出来上がっていて、そこに入らないとできない空気ってあるじゃないですか。もちろんそれがプラスになる時もありますが制限になる時もありますね。でも、そこにいなきゃいけないという訳でもない。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>東京じゃなくても映画は撮れるんです。ていうか、伊藤さんは東京で撮ってないでしょ？</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>ほぼ撮ってないですね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>（伊藤さんは）『MIRRORLIAR FILMS』以前から既にそう考えていて、東京にない画や現地の人と関わって作る意味を地方に見出していたんですよね。</p>
+<h2 class="post-heading">AK</h2>
+<p>『MIRRORLIAR FILMS』の活動アイデアはどのように生み出されるのですか？</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>僕たちはそれぞれ別々の仕事もしていますが、どこかで『MIRRORLIAR FILMS』のことは頭の片隅にあって、何かアイデアが浮かんだら「これは提案なんですけど……」と投げ合うんですよ。それで閃いちゃったらザワザワするし。こういう報告をしあえるのが一番楽しいですね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>突然「阿部さん、僕わかりました！」と言い出すんですよね（笑）。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>こういうチームワークを地方でも体験してほしいという気持ちも強いですね。ひとりじゃ何もできなくてもチームになれば10倍以上の力になるし、助けてもらえる。喧嘩もありますけどね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>映画制作を通して人間関係って深まっていきます。だから『デイアンドナイト』を作った時の信頼関係で前に進んでいる感覚。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>やってみると改善点が見えてくるんです。でも一気に変えられないから、進めていくなかで修正する。だから続けられるのかもしれません。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>『MIRRORLIAR FILMS』はシーズン化しているから、ずっと続けられるという利点もありますね。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>普通はひとつの作品が終わったら解散で、また次に使ってもらえるかという話になるので「次はこうしよう」と一緒にブラッシュアップできることは大きいです。</p>
+<h2 class="post-heading">AK</h2>
+<p>シーズン5はこれから公開、配信、秋にはDVDにもなりますね。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>劇場公開、非劇場での公開、配信というパッケージが大切だと思ってます。これを改善しながら回していこうと思っています。それにしても小栗旬さんと浅野忠信さんがそれぞれの作品を出すって面白いですよね。『MIRRORLIAR FILMS』でしかありえないキャスティング。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>あれも旬君から「誘ってよ」と言ってきたんですよね。それで「まじですか？ぜひぜひお願いします」と。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>浅野さんと『SHOGUN 将軍』の撮影で長くご一緒していたので、その時に自分の作品も見せて「浅野さんもどうですか？」と言ったら「撮りたい」と言ってくださったんです。そういうご縁があって広がっていくのは嬉しいですね。</p>
+<h2 class="post-heading">AK</h2>
+<p>俳優や監督、プロデューサーという枠を超えて、誰もが表現するというのが素晴らしいです。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>そうであってほしいですからね。プロじゃなきゃ表現者を名乗れないなんて変だと思いますし。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>そこからすごい作品や映画監督が出る可能性がありますよ。最初は誰もが何者でもないですが、何かやってみると何かが起こる。それが単純に楽しい。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>僕らは枠のなかで考えてないんだなと、いま話しながら理解できました。僕らは面白いから、どうしたらできるのかを考えられる。そういうチームなんだと再確認しました。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>僕たち映画業界にいませんからね（笑）。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>どこに属しているという感覚じゃないからこそできているのかもしれない。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>映画って総合的かつ多角的なビジネスができると思うんですよ。映像や音楽、ファッション、建築、美術とか色々ある。シーズン7を撮る愛知県・東海市では来年5月に映像ホール映画館とギャラリー美術館、映像編集スタジオが併設された文化施設が隈研吾さんのデザイン建築で建つ予定です。そうやって広がっていくのが映画の特徴でもある。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>シーズン6も撮り終えていますし、これからシーズン7に向かっていきますよ。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/05/mirroriar1-1024x683.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">AK</h2>
+<p>最後に、皆さんにとっての冒険や人生観を教えてください。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>僕は映画みたいに生きられたらいいなと思っています。生きる上で映画がお手本になっていることもあるんですよね。僕は緊張すると手汗をかくのですが、崖から落ちそうなシーンとか観ても提案するのですが、「俺だったら手汗で滑って死ぬな」と思って観てます。この映画の中では生きられないなといながら提案しています（笑）。</p>
+<h2 class="post-heading">伊藤主税</h2>
+<p>本当に想いを持って頑張っている人を否定しない人生を送りたいですね。そういう人が増えればチャレンジする人も増えると思うので。</p>
+<h2 class="post-heading">山田孝之</h2>
+<p>（仕事って）そもそもワクワクしたり、好きなものをやっていくべきだと思うのですが、それすらも忘れさせるくらい良くない環境や状況があるのも事実。ワクワクを増やせれば後輩たちの素敵な芝居を僕たちも観られるんじゃないかなと。</p>
+<h2 class="post-heading">阿部進之介</h2>
+<p>我々はそんな意識はまったくないのですが、『MIRRORLIAR FILMS』自体、周りの方々から見たら冒険なのかもしれませんね。</p>
+<p>既成概念にとらわれることなく、映画業界にいる自分たちが今、何ができるか。</p>
+<p>そこに正直に向き合っている彼らからでた言葉の数々に、筆者は勇気と希望を受け取った。</p>
+<p>そして、この活動こそが業界の未来を明るく照らす大きな力になるのだと、そう確信させられた。</p>
+<h2 class="post-heading">Profile</h2>
+<p>伊藤 主税</p>
+<p>1978年生まれ、愛知県出身。and pictures代表取締役。プロデューサーとして『青の帰り道』『デイアンドナイト』『Daughters』『ゾッキ』『裏ゾッキ』『DIVOC-12』『その声のあなたへ』『Winny』『唄う六人の女』などを手掛ける。待機作に、山下幸輝主演『マンガ家、堀マモル』(24年8月30日公開)、内野聖陽主演『アングリースクワッド 公務員と7人の詐欺師』(24年11月劇場公開)。映画製作をきっかけとした地域活性化や、俳優向けワークショップで映画産業の発展を目指す。</p>
+<p>阿部進之介</p>
+<p>1982年生まれ。大阪府出身。2003年に「ラヴァーズ・キス」で映画デビュー。近年の出演</p>
+<p>作品に『ミュジコフィリア』(2021)、『千夜、一夜』(2022)、『Winny』(2023)、『かぞく』(2023)、『SHOGUN 将軍』(ディズニープラス／2024)、など。短編映画『point』では監督・脚本を、『デイアンドナイト』(2019)では企画・原案・主演を務めるなど、俳優に限らず活動の場を広げている。</p>
+<p>山田孝之</p>
+<p>1983年生まれ。鹿児島県出身。1999年に俳優デビューし、2003年「ウォーターボーイズ」でテレビドラマ初主演。以後、「世界の中心で、愛をさけぶ」、「電車男」、「闇金ウシジマくん」シリーズ、「勇者ヨシヒコ」シリーズ、「全裸監督」など、数々のドラマ、映画で主演を務める。</p>
+<p>最新作として、Disney＋「七夕の国」が配信中、主演映画「十一人の賊軍」の公開(１１月１日)を控えている。</p>
+<p>MIRRORLIAR FILMS</p>
+<p>クリエイターの発掘・育成を目的に、映画製作のきっかけや魅力を届けるために生まれた短編映画制作プロジェクト。年齢や性別、職業やジャンルに関係なく、メジャーとインディーズが融合した、自由で新しい映画製作に挑戦。、全国の地域と連携した制作支援や上映会、ワークショップと連動することで、だれでも参加できる参加型プロジェクトを目指す。</p>
+<p>https://films.mirrorliar.com/</p>
+<p>『MIRRORLIAR FILMS Season5』</p>
+<p>新しい映像配信サービス「Lemino」での独占無料配信を実施中</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20250427-hisashi-udatsu.html"><span class="pager__dir">PREV</span><span class="pager__title">高材疾足な味の匠</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250511-11879.html"><span class="pager__dir">NEXT</span><span class="pager__title">MEGUMI</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250506-mirrorlior.html">A案</a>
+  <a href="../../b/posts/20250506-mirrorlior.html" aria-current="page">B案</a>
+  <a href="../../../2025/05/06/mirrorlior/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

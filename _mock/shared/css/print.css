@@ -1,0 +1,102 @@
+/* ==========================================================
+   print.css — 誌面の質感（両案・全ページ共通）
+   写真が「画面に貼った1枚」に見えないよう、控えめに紙と影の手がかりを足す
+   1. 紙の質感：ページ全体にごく薄い粒子
+   3. 表紙：ほかの写真と同じ自然な影
+   4. すべての写真：少し浮いて見える自然な影
+   ========================================================== */
+
+/* ---------- 1. 紙の質感 ---------- */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 999; /* 比較用のバー（1000）より下 */
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+}
+
+/* 白い背景のときは、粒子が灰色のくすみに見えるので、ほとんど見えない程度に */
+:root[data-theme="light"] body::after {
+  opacity: 0.018;
+  mix-blend-mode: multiply;
+}
+
+/* ---------- 3. 表紙 ----------
+   作り物の厚みや光沢は付けず、ほかの写真と同じ自然な影だけ（下の 4. で指定） */
+.issue-cover,
+.cover-item img,
+.about-covers__list img {
+  box-shadow: var(--photo-shadow);
+}
+
+/* ---------- 4. すべての写真を少し立体的に ----------
+   紙に刷った写真が少し浮いているように、接地の影と柔らかい影を重ねる。
+   黒の背景では影が見えにくいので、縁にごく細い光の線を足す */
+:root {
+  --photo-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.14),
+    0 8px 16px -4px rgba(0, 0, 0, 0.22),
+    0 28px 48px -16px rgba(0, 0, 0, 0.34);
+  --photo-shadow-lift:
+    0 2px 4px rgba(0, 0, 0, 0.16),
+    0 16px 28px -6px rgba(0, 0, 0, 0.28),
+    0 44px 64px -20px rgba(0, 0, 0, 0.42);
+}
+
+:root[data-theme="dark"] {
+  --photo-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 2px 4px rgba(0, 0, 0, 0.5),
+    0 14px 28px -6px rgba(0, 0, 0, 0.7),
+    0 36px 60px -18px rgba(0, 0, 0, 0.85);
+  --photo-shadow-lift:
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 4px 8px rgba(0, 0, 0, 0.55),
+    0 22px 40px -8px rgba(0, 0, 0, 0.75),
+    0 52px 80px -22px rgba(0, 0, 0, 0.9);
+}
+
+.piece__media,
+.card__media,
+.row__media,
+.contents__thumb,
+.index-list__thumb,
+.post-photo img,
+.gallery__stage,
+.gallery__thumbs img,
+.video-thumb__media,
+.video-card__media,
+.video-stage,
+.feature__media,
+.profile__photo img,
+.voice-block__visual img,
+.voice__visual img {
+  box-shadow: var(--photo-shadow);
+  transition: box-shadow 0.6s var(--ease, ease), transform 0.6s var(--ease, ease);
+}
+
+/* B案の記事冒頭（余白の内側に置いた写真）も */
+.page-interview .post-hero__media:not(:only-child),
+.page-article .post-hero__media:not(:only-child) {
+  box-shadow: var(--photo-shadow);
+}
+
+/* マウスを乗せると、写真が少し浮き、影が深くなる */
+.piece:hover .piece__media,
+.card:hover .card__media,
+.row:hover .row__media,
+.contents__item:hover .contents__thumb,
+.video-thumb:hover .video-thumb__media,
+.video-card:hover .video-card__media,
+.feature:hover .feature__media {
+  box-shadow: var(--photo-shadow-lift);
+  transform: translateY(-4px);
+}
+
+/* 一覧の写真（A案はマウスを乗せると浮かび上がる）の動きを残す */
+.index-list__thumb {
+  transition: opacity 0.5s var(--ease, ease), transform 0.7s var(--ease, ease), box-shadow 0.6s var(--ease, ease);
+}

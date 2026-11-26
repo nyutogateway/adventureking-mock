@@ -1,0 +1,271 @@
+/* ==========================================================
+   B案 base.css — 色・文字・共通レイアウト・セクション見出し
+   コンセプト：白基調の編集グリッド型（Qualitas / Pen / THE RAKE JAPAN）
+   ========================================================== */
+:root {
+  /* 色 */
+  --bg: #ffffff;
+  --bg-tint: #f5f5f3;
+  --panel: #ffffff;  /* 灰色の面は使わない（見本っぽく見えるため）。区切りは線で */
+  --bubble: #f0efec; /* 対談の吹き出しだけ、LINE のような薄いグレー */
+  --fg: #111111;
+  --fg-muted: #6a6a6a;
+  --line: rgba(17, 17, 17, 0.12);
+  --line-strong: rgba(17, 17, 17, 0.45);
+  --accent: #000000; /* 強調は金を使わず、純黒で */
+  --header-bg: rgba(255, 255, 255, 0.96);
+  --members-bg: #111111;
+  --logo-filter: none;
+
+  /* 写真の上に載せる文字の色 */
+  --on-photo: #ffffff;
+  --on-photo-muted: rgba(255, 255, 255, 0.85);
+  --accent-on-photo: #ffffff;
+
+  /* 文字（現行サイトと同じ Adobe Fonts：Linotype Didot ＋ リュウミン） */
+  --font-en: "linotype-didot", "Didot", serif;
+  --font-ja: "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-title: "linotype-didot", "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", serif; /* 英字は Didot、和文はリュウミン */
+  --font-label: "linotype-didot", "a-otf-ryumin-pr6n", serif;
+  --font-body: "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-head: "linotype-didot", "a-otf-ryumin-pr6n", serif; /* セクション見出し（Didot の太字） */
+
+  /* 余白 */
+  --gutter: clamp(20px, 6vw, 96px); /* 左右の余白（広め） */
+  --section-space: clamp(64px, 8vw, 120px);
+  --container: 100vw; /* 最大幅は決めず、画面の横幅いっぱいに（左右の余白 --gutter だけ残す）。もとは 1296px */
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* 黒に切り替えたとき（theme.js が data-theme を付ける） */
+:root[data-theme="dark"] {
+  --bg: #0e0e0e;
+  --bg-tint: #161616;
+  --panel: #1c1c1c;
+  --bubble: #1c1c1c;
+  --fg: #f5f4f1;
+  --fg-muted: #a3a09a;
+  --line: rgba(245, 244, 241, 0.16);
+  --line-strong: rgba(245, 244, 241, 0.5);
+  --accent: #ffffff;
+  --header-bg: rgba(14, 14, 14, 0.94);
+  --members-bg: #1c1c1c;
+  --logo-filter: invert(1);
+  color-scheme: dark;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* スマホは全体を一回り小さく（rem で決めた文字・見出しがまとめて縮む）
+   本文は 15px を確保する */
+@media (max-width: 767px) {
+  html {
+    font-size: 87.5%; /* 14px */
+  }
+
+  html body {
+    font-size: 1.0715rem; /* 15px */
+  }
+}
+
+body {
+  overflow-x: clip; /* 横から滑り込む動きの途中などで、横幅がはみ出してもスクロールさせない（sticky は効いたまま） */
+  background: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.5s, color 0.5s;
+  font-family: var(--font-body);
+  font-size: 1.0625rem; /* 17px */
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.is-menu-open {
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem; /* 18px */
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  /* padding-inline: var(--gutter); 左右の余白は一旦外す（戻すときはこの行を生かす） */
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+.section--tint {
+  background: var(--bg-tint);
+}
+
+/* ---------- 見出し：英字の大文字ラベル＋日本語（THE RAKE 風） ---------- */
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  margin-bottom: clamp(24px, 3vw, 40px);
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--fg);
+}
+
+.sec-head__en {
+  font-family: var(--font-head);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.sec-head__ja {
+  font-family: var(--font-ja);
+  font-size: 0.9375rem;
+  letter-spacing: 0.1em;
+  color: var(--fg-muted);
+}
+
+.sec-head--small .sec-head__en {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+/* サブカテゴリのタブ（右寄せ） */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+}
+
+.tabs a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  transition: border-color 0.3s, background 0.3s, color 0.3s;
+}
+
+.tabs a:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 767px) {
+  .tabs {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+/* ---------- ラベル（カテゴリ） ---------- */
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-label);
+  font-size: 0.6875rem;
+  line-height: 1.6;
+  letter-spacing: 0.16em;
+}
+
+/* ---------- ボタン・リンク ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--fg);
+  color: var(--bg);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn--ghost {
+  background: none;
+  color: var(--fg);
+  border: 1px solid var(--line-strong);
+}
+
+.btn--ghost:hover {
+  opacity: 1;
+  opacity: 0.6;
+}
+
+.more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.2em;
+  transition: color 0.3s;
+}
+
+.more-link:hover {
+  opacity: 0.6;
+}
+
+/* 各ブロックの下の VIEW MORE（Pen 風の横長ボタン） */
+.view-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: min(100%, 420px);
+  margin: clamp(32px, 4vw, 48px) auto 0;
+  padding: 18px 24px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  transition: background 0.3s, color 0.3s;
+}
+
+.view-more:hover {
+  opacity: 0.6;
+}
+
+
+/* 白の背景のときは、文字を少しだけ太く見せる
+   （リュウミンは細め1種類だけなので、太字は使わず輪郭にごく細い線を足す） */
+:root:not([data-theme="dark"]) body {
+  -webkit-text-stroke: 0.3px currentColor;
+}
+
+/* スマホ：どのページも、文字が画面の端にくっつかないよう左右に余白 */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 20px;
+  }
+}
+
+/* トップ以外のページ：PC でも文字が画面の端にくっつかないよう、枠に左右の余白
+   （トップは段ごとに余白を付けているので対象外） */
+@media (min-width: 768px) {
+  body:not(.page-top) main .container {
+    padding-inline: var(--gutter);
+  }
+}

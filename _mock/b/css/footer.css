@@ -1,0 +1,180 @@
+/* ==========================================================
+   B案 footer.css — SNS・会員制サイトの入口・フッター
+   ========================================================== */
+
+/* ---------- SNS と会員制サイト ---------- */
+.connect__grid {
+  display: grid;
+  gap: clamp(16px, 2vw, 24px);
+}
+
+@media (min-width: 1024px) {
+  .connect__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(28px, 3.4vw, 48px);
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.panel__label {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+}
+
+.panel__title {
+  margin-top: 16px;
+  font-family: var(--font-ja);
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.panel__title--en {
+  font-family: var(--font-en);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.panel__text {
+  margin-top: 12px;
+  color: var(--fg-muted);
+}
+
+.sns-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 28px;
+}
+
+@media (min-width: 640px) {
+  .sns-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.sns-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 8px;
+  border: 1px solid var(--line);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sns-grid a:hover {
+  opacity: 0.6;
+}
+
+/* 会員制サイトの入口 */
+.panel--members {
+  justify-content: center;
+  border-color: var(--members-bg);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 55%),
+    var(--members-bg);
+  color: var(--on-photo);
+}
+
+.panel--members .panel__label {
+  color: var(--accent-on-photo);
+}
+
+.panel--members .panel__text {
+  color: var(--on-photo-muted);
+}
+
+.panel--members .more-link {
+  align-self: flex-start;
+  margin-top: 28px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--accent-on-photo);
+}
+
+/* ---------- フッター ---------- */
+.site-footer {
+  padding-top: 64px;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: 40px 24px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.site-footer__grid > div {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .site-footer__grid {
+    grid-template-columns: 2fr repeat(4, 1fr);
+  }
+
+  .site-footer__grid > div {
+    grid-column: auto;
+  }
+}
+
+.site-footer__logo {
+  display: inline-block;
+  width: 200px;
+}
+
+.site-footer__logo img {
+  width: 100%;
+  filter: var(--logo-filter);
+}
+
+.site-footer__tagline {
+  margin-top: 12px;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.24em;
+  color: var(--fg-muted);
+}
+
+.site-footer dt {
+  margin-bottom: 12px;
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.site-footer dd {
+  margin-top: 6px;
+  font-size: 0.875rem;
+  color: var(--fg-muted);
+}
+
+.site-footer dd a:hover {
+  opacity: 0.6;
+}
+
+.site-footer__copy {
+  margin-top: 56px;
+  padding-block: 24px 88px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  color: var(--fg-muted);
+}
+
+/* 左右の余白（ページ全体は横いっぱいでも、フッターは端から離す） */
+.site-footer .container {
+  padding-inline: var(--gutter);
+}

@@ -1,0 +1,227 @@
+/* ==========================================================
+   A案 base.css — 色・文字・共通レイアウト・セクション見出し
+   コンセプト：表紙主導・余白型（Casa BRUTUS / SWITCH / Coyote）
+   ========================================================== */
+:root {
+  /* 色 */
+  --bg: #0a0a0a;
+  --bg-tint: #131313;
+  --fg: #f3f0ea;
+  --fg-muted: #b3ada3;
+  --line: rgba(243, 240, 234, 0.18);
+  --accent: #ffffff; /* 強調は金を使わず、純白で */
+  --header-bg: rgba(10, 10, 10, 0.92);
+  --media-bg: #151515;          /* 写真が読み込まれるまでの下地 */
+  --members-bg: #0f0e0c;
+  --logo-filter: invert(1);     /* 黒いロゴを白にする */
+
+  /* 写真の上の文字（白黒どちらでも白） */
+  --on-photo: #f3f0ea;
+  --on-photo-muted: rgba(243, 240, 234, 0.82);
+
+  /* 文字（現行サイトと同じ Adobe Fonts：Linotype Didot ＋ リュウミン） */
+  --font-en: "linotype-didot", "Didot", serif;
+  --font-ja: "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-title: "linotype-didot", "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", serif; /* 英字は Didot、和文はリュウミン */
+  --font-label: "linotype-didot", "a-otf-ryumin-pr6n", serif;
+  --font-body: "a-otf-ryumin-pr6n", "Hiragino Mincho ProN", "Yu Mincho", serif;
+
+  /* 余白 */
+  --gutter: clamp(20px, 6vw, 96px); /* 左右の余白（広め） */
+  --section-space: clamp(80px, 11vw, 168px);
+  --container: 100vw; /* 最大幅は決めず、画面の横幅いっぱいに（左右の余白 --gutter だけ残す）。もとは 1296px */
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* 白に切り替えたとき（theme.js が data-theme を付ける） */
+:root[data-theme="light"] {
+  --bg: #ffffff;      /* 灰色がかった白は見本っぽく見えるので、真っ白に */
+  --bg-tint: #ffffff;
+  --fg: #141414;
+  --fg-muted: #6b675f;
+  --line: rgba(20, 20, 20, 0.14);
+  --accent: #000000;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --media-bg: #eeeeee;
+  --members-bg: #141414;
+  --logo-filter: none;
+  color-scheme: light;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* スマホは全体を一回り小さく（rem で決めた文字・見出しがまとめて縮む）
+   本文は 15px を確保する */
+@media (max-width: 767px) {
+  html {
+    font-size: 87.5%; /* 14px */
+  }
+
+  html body {
+    font-size: 1.0715rem; /* 15px */
+  }
+}
+
+body {
+  overflow-x: clip; /* 横から滑り込む動きの途中などで、横幅がはみ出してもスクロールさせない（sticky は効いたまま） */
+  background: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.5s, color 0.5s;
+  font-family: var(--font-body);
+  font-size: 1.0625rem; /* 17px：高齢の読者を考えて大きめ */
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.is-menu-open {
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem; /* 18px */
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  /* padding-inline: var(--gutter); 左右の余白は一旦外す（戻すときはこの行を生かす） */
+}
+
+/* ---------- セクション ---------- */
+.section {
+  padding-block: var(--section-space);
+}
+
+.section--tint {
+  background: var(--bg-tint);
+}
+
+/* 英字の大文字ラベル＋日本語の見出し */
+.sec-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  column-gap: 24px;
+  margin-bottom: clamp(32px, 4vw, 56px);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sec-head__en {
+  grid-column: 1;
+  font-family: var(--font-en);
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.sec-head__ja {
+  grid-column: 1;
+  margin-top: 12px;
+  font-family: var(--font-ja);
+  font-size: 0.9375rem;
+  letter-spacing: 0.12em;
+  color: var(--fg-muted);
+}
+
+.sec-head__more {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.2em;
+  transition: color 0.3s var(--ease);
+}
+
+.sec-head__more:hover {
+  opacity: 0.6;
+}
+
+/* サブカテゴリへのリンク */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: -16px 0 clamp(32px, 4vw, 48px);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.16em;
+  color: var(--fg-muted);
+}
+
+.chips a {
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.chips a:hover {
+  opacity: 0.6;
+}
+
+/* ボタン */
+.btn-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 28px;
+  border: 1px solid var(--fg);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  transition: background 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.btn-line:hover {
+  opacity: 0.6;
+}
+
+.text-link {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+}
+
+.text-link:hover {
+  opacity: 0.6;
+}
+
+
+/* 白の背景のときは、文字を少しだけ太く見せる
+   （リュウミンは細め1種類だけなので、太字は使わず輪郭にごく細い線を足す） */
+:root[data-theme="light"] body {
+  -webkit-text-stroke: 0.3px currentColor;
+}
+
+/* スマホ：どのページも、文字が画面の端にくっつかないよう左右に余白 */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 20px;
+  }
+}
+
+/* トップ以外のページ：PC でも文字が画面の端にくっつかないよう、枠に左右の余白
+   （トップは段ごとに余白を付けているので対象外） */
+@media (min-width: 768px) {
+  body:not(.page-top) main .container {
+    padding-inline: var(--gutter);
+  }
+}

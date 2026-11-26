@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takumi Saitoh | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/07/saito2-300x200.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">Takumi Saitoh</h1>
+    <p class="post-hero__sub">外寛内明な冒険野郎</p>
+    <p class="post-hero__date"><time datetime="2025-07-06">2025.07.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">俳優のみならず、本名齊藤工として映画監督、プロデューサーとして映画制作を行うほか、移動映画館「cinéma birdシネマバード」を運営するなど、様々な立場で映画に携わりつづけている齊藤工。</p>
+<p class="post-lead">今回のインタビューはフランス・カンヌにて開催された第77回カンヌ国際映画祭期間中の5月17日、プロデューサー／女優のMEGUMIが立ち上げたパーティ「JAPAN NIGHT」当日に敢行した。</p>
+<p class="post-lead">「JAPANNIGHT」は、日本の映画と文化を世界に打ち出すとともに、海外の映画産業に携わる関係者の交流を目的とし、日本の価値あるコンテンツと人材が“国”という境を超えて、世界中の映画業界との自由な相互協力のもとに作品を作り出すことを願って開催され、齊藤氏はそこでスピーチをするために渡仏。</p>
+<p class="post-lead">世界一の映画祭として名高いカンヌ国際映画祭の華やかなムードの中、「今の日本の映画業界」を中心に繰り広げられた彼との対話をご一読いただきたい。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview/ text: Makiko Yamamoto<br>Photo: Yusuke Kinaka</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F07%2F06%2Ftakumi-saitoh%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F07%2F06%2Ftakumi-saitoh%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>外寛内明な冒険野郎</p>
+<h2 class="post-heading">国際映画祭の意義と存在理由</h2>
+<h2 class="post-heading">――今回初カンヌということですが、どんな印象をもたれましたか。</h2>
+<p>齊藤：映画祭のチケットを求めて争奪戦になる熱がありつつ、同時に余裕や余白も感じます。フランス映画の歴史の深さと積み上げてきたものが発する空気なのかな。始まったばかりの映画祭とは圧倒的に違う何か、奥行きみたいなものがありますね。想像してはいましたが、歴史を感じる3日間でした。</p>
+<h2 class="post-heading">――齊藤さんは海外の映画祭にも多数参加されていらっしゃいますね。</h2>
+<p>齊藤：シッチェス映画祭やウーディネ極東映画祭、サン・セバスティアン国際映画祭などです。初めて行ったのは2018年にエリック・クー監督『ラーメンテー（RAMEN TEH）』で招待されたベルリン国際映画祭。かつてベルリンの壁があった場所の西と東、両方に劇場があるんですよ。ただのイベントというより「歴史の上にある映画祭」というイメージでしたね。</p>
+<p>成り立ちや開催されなかった期間も含めてカンヌ映画祭も社会性と密接ですが、それは日本映画にも通じるはずなんです。だから今回のカンヌでも、黒澤明監督『八月の狂詩曲』が公式ポスターに使用されている。これは反核の物語、クリストファー・ノーラン監督『オッペンハイマー』がアカデミー賞を獲ったことへのアンサーでもあると思いますね。</p>
+<p>さらに『七人の侍』や宮崎駿監督作品の上映もありました。日本人クリエイターの社会派作品がなぜ用いられるのか。それを踏み込んで考える必要があります。「へぇ〜」で終わらせてはいけない。</p>
+<h2 class="post-heading">――映画は娯楽だけでなく、メッセージを伝えるメディアでもあります。齊藤さんも俳優や監督、プロデューサーとして、何かを発信したいという想いはありますか？</h2>
+<p>齊藤：世の中に関してのメッセージを国境を越えて受け止めあう、これが映画の責務のひとつだと思います。もう一歩奥に届く作品にはメッセージの強さがある。アジア圏や中東のプロパガンダ映画も端へ追いやられている現状がありますね。</p>
+<p>それを考えると、多くの日本映画の企画書に書かれる「カンヌを目指す」なんて安易に言えませんよ。自国で展開できない中国映画が上映されたり、ここには監督たちの戦いがある。一方、日本でそういう姿勢は見えづらい。</p>
+<h2 class="post-heading">――とはいえ、変革の流れは日本でもありますよね？</h2>
+<p>齊藤：もちろん是枝監督を筆頭に多くの映画人が「日本をどう表現するか」に取り組んだり、業界の改革をしています。しかし全体はまったく動いていません。メッセージを込めた作品を発表するには、日本のコンプライアンスは厳しすぎる。だから小林多喜二が伏字にした(※1)ように隠語で表現しなくてはいけない。</p>
+<p>日本はゆるやかに規制されているので、統制される危機感を持っている人は少ないですね。それにはっきりメディアで発言すると直接的に影響してきます。僕は戦って火花を散らすよりも折衷案を探すタイプですが、明らかにカンヌ映画祭の運営陣はその映画が“戦っている”ことを見抜いて作品をジャッジしていました。</p>
+<h2 class="post-heading">――なるほど。</h2>
+<p>齊藤：ただ、そうすると「この要素を入れておけばいい」という打算的なパターンが割り出されてもくる。最近でいうとLGBTQや人種差別というトピックなど。</p>
+<p>これについては日本だけでなく、ハリウッドなども含めた映画全体の危機ですね。文句を言われないようにすることが優先されて、映画の建付けが始まるような。映画ファンとして表現の不自由を感じますよ。</p>
+<h2 class="post-heading">――“多様性”を謳いすぎている風潮には私も疑問を感じますし、観る側もつまらないですよね。</h2>
+<p>齊藤：クリエイターの皆さんも日本のルールや産業的すぎる部分を気にかけているはずです。MEGUMIさんや山田孝之さん、窪塚洋介さんもそうだと思いますが、業界を変えようと動いても「これは時間がかかるな……」と痛感するばかりなんです。</p>
+<p>だから唯一の打開策は個人のIP（知的財産）をいかに強くして、点で穴を開けることなんじゃないかなと。その先にもしかしたら業界全体が変わるきっかけになる気がする。それに気付いた日本の映画人が今回カンヌに集まっているなという印象です。僕も目の前のことを懸命にやりつつ、その面を濃くしていきたい。</p>
+<p>ただ「インディーズ映画が多く作られていて、日本は自由だ。羨ましい」と海外の方から言われたこともありました。日本にあるのは閉塞感だけではないと信じたいですね。</p>
+<h2 class="post-heading">日本の映画業界の</h2>
+<h2 class="post-heading">現状と問題点</h2>
+<h2 class="post-heading">――今回の「JAPAN NIGHT」に参加されていかがでしたか。</h2>
+<p>齊藤：今回はMEGUMI号に乗せてもらったという感じ。自分の個を高めて一点突破すべきタイミングに、こういう機会を作って人々を繋げる姿勢は刺激を受けましたね。ただ本来、ユニオンがあれば総意として「明日にでも業界を変えよう」と会話できるんです。でも芸能事務所と放送会社、そして映画会社という企業が織りなす日本の世界線では不可能でした。</p>
+<p>業界の誰もが自分の置かれた状況とすべきことが見えていると思うんです。「何もしない」という選択の方が自分の立場も守れるし摩擦もない。</p>
+<p>けれども、それを選んだらMEGUMIさんみたいなことは絶対できません。「自分がしなかったら誰もしないし、何も変わらない可能性もある」、彼女はそういう思考で動いていると思います。</p>
+<h2 class="post-heading">――齊藤さんも移動映画館など、映画業界に新風を吹かせていらっしゃいますよね。</h2>
+<p>齊藤：MEGUMIさんは、能登でいち早く美容講座と炊き出しをされていましたが、僕も先月に自分のライフワークともいえる移動映画館「cinéma bird」を被災地で企画しました。映画で主演をはりたいという想いよりも自分の活かしどころを見つける年齢になってきたのかなと感じます。</p>
+<p>今年公開されるドキュメンタリー映画『大きな家』の舞台である児童養護施設もプライベートで通っている場所です。また、プロデューサーで入っている保護犬をテーマにした日米合作・劇場用長編映画「ボクがにんげんだったとき」に関しては、友人であり当作のプロデューサー森田真帆さんが10年かけて長編映画にしようとしていて、僕がエグゼクティブプロデューサーで入れば、さらに展開すると見込んだようで、オファーをいただいたのが始まりです。現時点でキャストとスタッフは決まっているのですが、まだクランクインできていないので年内にはと思っています。</p>
+<p>制作に必要な予算を一日でも早く集めるのが僕の役割。ハリウッドとの共同制作ということもあって、現地からの契約書がとても多く、色々サインをしなきゃいけなかったのは大変でしたが、そのなかの「編集に口を出さない」という契約書については、クリエイションを守るために大事だなと思いました。</p>
+<h2 class="post-heading">――ハリウッドならではといった感じですね。</h2>
+<p>齊藤：「プロデューサーという発言権のある人が何も言わない」という前提によってスタッフが本領を発揮できる。インディーズとはいえハリウッドの映画作りでは、こういう方法でクリエイティブが守られているんですよ。</p>
+<p>日本だとその辺がグレーなままクランクインすることが多く、その結果、アウトプットの一番大事な局面で意見が分かれて結果商業的な判断に至ってしまうということが多々ある。色々な考えを聞くことは大事なのですが、それによって素人っぽいものになっているのが日本映画の現状だと思います。</p>
+<h2 class="post-heading">――わかります。観客としても、スポンサーの意向を感じた瞬間に冷めてしまいます。そういった裏の事情で観客を冷めさせないでほしい。</h2>
+<p>齊藤：恋愛と同じですね。僕自身も映画を観る時は、作品に対して冷める瞬間がないように、興味を持ち続けられるようにと願っています。ですから観てくださる方々に対しても没頭して、作品に対する恋愛感情を維持させてほしい。そのために自分の監督作は、まず“ホンモノ”から始めることを大事にしています。</p>
+<p>火葬の話なら火葬の儀式を、畳の話なら職人さんが畳を作る様子を冒頭に入れて、映画を始める。『スイート・マイホーム』は地鎮祭のシーンからスタートしますが、あれも実際の工程をお坊さんに撮影させてもらいました。ホンモノを先に入れることで観る人にとって作品がリアルになる。逆に、最初のシーンで違和感が生まれると、一気に冷めてしまうと思うんですね。</p>
+<p>リアリティラインをどうやってキープするのか、これは自分への戒めでもあります。だからファーストカットは重要。監督のこだわりが詰まっているから、最初から観なかったら意味がない。冒頭こそ心を研ぎ澄まして受け止める感じ。映画館に遅れて行く時は次の回まで待つくらいしないといけません（笑）。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/07/saitotakumi1-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">齊藤工を突き動かす原動力</h2>
+<h2 class="post-heading">――多彩な活動をされている齊藤さんを突き動かす原動力とは何でしょう？</h2>
+<p>齊藤：30代くらいで「自分のために」というベクトルの限界を感じたんです。贅沢をしたわけではないですが、ほしいものを手にしたり、食べたいものを食べたりして「もうこれ以上はないかな」と。だから「自分のために」というより「他者のために」というエネルギーの方が強いです。これに関しては僕の100歩先にMEGUMIさんがいます（笑）。</p>
+<h2 class="post-heading">――人に喜んでもらいたい、ということですね。</h2>
+<p>齊藤：プレゼントする時もギフトを考えて「喜んでくれるかな？」と考える方が心が豊かになるように、他人を介した方が自分の力が増すと思うんですよ。友人の子どもに対しても「今、この子に何か悪いことが起きたら、親じゃなくても死んでも守るだろうな」という気持ちになる。この力を仕事にも使えないかなと。</p>
+<p>だから密かにやりたいのは、撮影現場に託児所を作ること。日本はサラリーマンプロデューサーが多いので、「極力余計な新しいものは入れたくない」という雰囲気も感じるのですが、自分の関わる現場や監督作ならトライできる。</p>
+<p>父が映像制作していたので、子どものころはよく現場に行っていましたが「うちはこういう仕事で食べているんだ」と子どもながらに感じたのを覚えています。そしてまんまと同じ業界を目指すことになりました（笑）。</p>
+<p>最近だとドラマ『君が心をくれたから』で託児所を導入してくれて、スタッフのお子さんたちが来てくれました。彼らが親の仕事を見るだけで「迷惑かけちゃいけない」ではない、Win-Winな空気。現場の士気も上がっている実感があります。</p>
+<p>サッカーなどのスポーツでも子どもと手を繋いで入場したりするじゃないですか。あれってフェアプレイの象徴で「子どもが見てるよ」という意味なんですね。だから撮影現場でも「より誇らしい仕事をしよう」と自然に思える。</p>
+<h2 class="post-heading">――素晴らしいですね！海外では家族が現場に同行するのは当たり前ですもんね。</h2>
+<p>齊藤：カンヌもゲストだけでなく、働くスタッフのための託児施設があります。たくさんベビーシッターさんがいるらしいですね。映画は誰のものかという部分にアジャストしているのだと思います。何がブレてしまうかを理解しないとそういったものは生み出されない。子どもがいるわけではないんですけど、やってみて必要だと思いました。</p>
+<h2 class="post-heading">――またテレビ番組『ボクらの時代』でも、山口智子さんとリリー・フランキーさんに現場における食についての大事さを話されていましたね。</h2>
+<p>齊藤：撮影中、俳優は与えられたものを食べることしかできないし、不思議と予算は弁当から削られるんですよ。「この弁当を食べ続けたらどうなるか」という検証をしてこなかったのが日本の映画業界。撮影が進むにつれて、だんだんと仲間の具合が悪くなっていくんです。</p>
+<p>台本が面白くなくても、彼らの演技がよければいい作品になる可能性があるんですよ。食がパフォーマンスにとって大事だと思うので、日本人なら発酵食品や味噌汁をプラスするとか、足りないものを補って管理してくれる人が必要なんです。雑誌の取材はケータリングが充実していて感動しますね。だから現場に栄養士を入れたいと思っているんです。</p>
+<p>実際、番組を観た現役だけでなく、リタイアされた栄養士さんからも「いくらでもやらせてください」と問い合わせがありました。あとは形が悪くて廃棄になる農家さんの野菜があるので、それを現場の食に導入できないかなと模索しています。</p>
+<h2 class="post-heading">――そのような取り組みで業界全体が動いていくことを期待しています。</h2>
+<p>齊藤：全体が変わるには参照できる実例が必要。「JAPAN NIGHT」もそうで、第1回目の開催がないと先を考えられません。僕らにできることは未来のサンプルを作ること。でもそれを未来に繋げていけなかったら、1回の花火で終わってしまう。だから「何かを始めること」と「それを繋いでいくこと」という意識が大切ですね。</p>
+<p>僕は「食」と「子ども」で日本の現場の風通しをよくすることが自分の天命だと思っています。それを夢物語じゃなく、具体的にMEGUMIさんのようにやっていきたい。やっぱり仲間と思える人たちの行動って掛け算になるんですよ。仲間に相談することで形になることも多いですから。それを今回の「JAPAN NIGHT」は証明するんじゃないかな。</p>
+<p>(※) 1929年に小林多喜二が発表したプロレタリア文学の代表作『蟹工船』。北洋蟹漁を舞台に労働者搾取の惨状と、それに抗う様子を描いた内容は厳しい検閲の対象となり、発禁処分や多くの伏せ字を強いられた。</p>
+<h2 class="post-heading">誰かが行動しなくては、</h2>
+<h2 class="post-heading">何も変わらない。
+
+芸能界しかり、</h2>
+<h2 class="post-heading">日本独特の慣習が</h2>
+<h2 class="post-heading">長く蔓延る映画業界。</h2>
+<h2 class="post-heading">問題意識をもって社会に向き合い、</h2>
+<h2 class="post-heading">解決策を投じ続ける彼の瞳には、</h2>
+<h2 class="post-heading">情熱の炎が燃えたぎっていた。</h2>
+<p>Profile:</p>
+<p>齊藤工</p>
+<p>1年デビュー以後、『昼顔』『糸』「ヒヤマケンタロウの妊娠」『シン・ウルトラマン』『碁盤斬り』など、話題作へ多数出演。9月から配信予定のNetflix「極悪女王」にも出演する。</p>
+<p>映画制作活動もしており、18年『blank13』で初めて長編映画の監督を務め国内外の映画祭で8冠を獲得。</p>
+<p>今冬公開予定のドキュメンタリー映画『大きな家』では企画・プロデュース、またダニー・トレホら出演のハリウッド映画『ボクがにんげんだったとき/When I was a human』ではエグゼクティブプロデューサーを務めている。</p>
+<p>被災地や途上国での移動映画館cinéma bird主宰、Mini Theater Park、撮影現場託児所プロジェクト、白黒写真家など、活動は多岐にわたる。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/07/saito4.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <span class="pager__item pager__item--prev is-empty"></span>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <span class="pager__item pager__item--next is-empty"></span>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250706-takumi-saitoh.html">A案</a>
+  <a href="../../b/posts/20250706-takumi-saitoh.html" aria-current="page">B案</a>
+  <a href="../../../2025/07/06/takumi-saitoh/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

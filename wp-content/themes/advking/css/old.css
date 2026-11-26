@@ -1,0 +1,66 @@
+/*-----------------------------------------------------------interview*/
+.old-interview strong {
+  margin: 3em 0 1em;
+  display: inline-block;
+}
+.old-interview img {
+  margin: 20px 0;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+.old-interview .qa {
+  text-indent: 0 !important;
+  margin-right: 0.3em;
+  line-height: 1 !important;
+}
+/*----------------------------------------------------------*/
+.old .p2 p, .old .p3 p {
+  display: flex;
+  justify-content: space-between;
+}
+.old .p1 img, .old .p2 img, .old .p3 img, .old .pl img {
+  object-fit: contain;
+  object-position: top;
+  height: 100%;
+  max-height: 80vh;
+  background-color: #f7f7f7;
+}
+.old .p1 img {
+  width: 100%;
+  display: block;
+  font-family: 'object-fit: contain; object-position: center;';
+	
+	/*
+	
+  font-family: 'object-fit: cover; object-position: center;';
+	*/
+}
+.old .p2 img {
+  width: 49%;
+}
+.old .p3 img {
+  width: 32%;
+}
+.old .pl {
+  overflow: hidden;
+  margin-bottom: 2em;
+}
+.old .pl img {
+  margin-right: 20px;
+  float: left;
+  width: 49%;
+}
+@media screen and (max-width: 780px) {
+  .post .entry-content-text .old .pl {}
+  .post .entry-content-text .old .pl img {
+    margin-right: 0;
+    float: none;
+    display: block;
+    width: 100%;
+  }
+  .post .entry-content-text .old .pl p {
+    padding: 0 13vw 0 4vw;
+  }
+}

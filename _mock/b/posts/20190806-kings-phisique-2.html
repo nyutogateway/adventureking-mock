@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethan Schellin | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2019/08/20190731_pctop.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">COLUMN</p>
+    <h1 class="post-hero__title">Ethan Schellin</h1>
+    <p class="post-hero__sub">King&#x27;s Physique</p>
+    <p class="post-hero__date"><time datetime="2019-08-06">2019.08.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          <p class="post-credit">Interview, text: Makiko Yamamoto<br>Photo: Taro Washio<br>Video: Yuki Tanzawa</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2019%2F08%2F06%2Fkings-phisique-2%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2019%2F08%2F06%2Fkings-phisique-2%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q素晴らしい肉体をされていますが、元々体格は良かったんですか。</p>
+<p>Aいえそうでもないです。でもスポーツは昔からずっと好きでしたね。サッカー、陸上、バレーボール、最終的にテニスを本格的にやることになって、16歳の時から実業団でテニスをやっていたのですが、当時はかなり細身でした。身長は今と同じで178cm、体重は60kg前半と、一般的にいわれる“ガリガリ体型”だったんです。</p>
+<p>体重の経緯でいうと、今年34歳になるのですが、28歳までは60〜65kgくらいの体重でした。29歳で70kg前後になって、今現在は80kgです。僕がやっているボディビルに似た“フィジーク”という競技には減量期と増量期があるのですが、増量期だと88kgくらいまであげて、大会に出る時には76kgまで絞るといった感じです。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190731_cut01-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qフィジークを始めたきっかけは？</p>
+<p>A2013年に日本では初めてのボディコンテスト「ベストボディ・ジャパン」が開かれ、出場したのがキッカケです。もともと身体というものがすごく好きで、遡ると多分好きなアニメから始まったんだと思います。ドラゴンボールなどにでてくるキャラクターの身体がかっこいいなと思ったり、TV番組の「筋肉番付」のケイン･コスギさんや、室伏広治さんたちの身体にすごく憧れて。</p>
+<p>正しい筋トレの方法を知らないながらも、自分が知っている腕立て伏せなんかをひたすらやっていた時代がありました。そんな感じだったので「ボディコンテストが出来た」というのが僕の中でとても嬉しくて、出場したんです。ただ、見よう見まねで身体を鍛えていて…圧倒的な知識不足だったので、初戦敗退に終わり、同時にそこが身体づくりの始まりでした。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/08/20190731_cut03-2.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q元々細身だったとおっしゃっていましたよね。筋肉をつけるのは大変だったんじゃないですか。</p>
+<p>Aそうですね、まず筋肉をつけるための知識が皆無でした。ものすごく筋トレを頑張るものの、栄養面が全くなってなくて。元々すごく少食なので1日1〜2食食べたら満足していたので、栄養が足りてなかったんです。初戦も身体は細いのに、浮腫みもすごくて、腹筋も割れていないという不完全な身体でスタートしました。</p>
+<p>Q栄養面の大切さを思い知ったと。</p>
+<p>Aはい。そこから勉強しまして、浮腫をとるためにすべき事なども。純粋に筋肉を付けるにはPFCのバランスが大切で、Protein(タンパク質)、Fat(脂質)、Carbohydrate(炭水化物)を徹底的に勉強して、身体作りに励みました。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut05.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q細いのは体質や遺伝と思いがちですが、栄養とトレーニングで身体は変わるということですね。</p>
+<p>Aそうですね。ちゃんとした知識とトレーニングの内容を把握していれば、身体は確実に変わります。僕はトレーニングではなく「練習」という言葉を使うんですけど、何事もいきなり上手に出来ることはなくて、練習を重ねて出来ていくと思うんです。</p>
+<p>僕自身もトレーニングをしているときは練習している気持ちで取り組みます。例えばベンチプレスをするにも一般的には10回4セットとか回数とかセット数が決まってるパターンが多いんですけど、単にそういった回数をこなすだけでなく、理想のフォームでターゲットとなる筋肉に効いているかどうかなど、しっかり考えながらやるんです。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut04-2.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q「練習」を続けた結果、見事優勝を手にされましたね。</p>
+<p>A「ベストボディ・ジャパン」初出場では初戦敗退でしたが、悔しさと同時に、そこで勝っている人たちがすごくかっこ良くて、僕にとってはヒーローみたいな存在だったので、「ああなりたい」と思ったんです。そこで勉強して練習を重ねて…初めて優勝したのは初挑戦から3年後です。</p>
+<p>Q3年あれば人は変わることができるんですね。</p>
+<p>A結構努力はしました。一般的にはある程度スポーツとか筋トレの経験のある人は1年に多くて2kg増えると言われているんですけど、3年で6kg増やすように努力していたので、その努力が報われたかなと。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut05-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q独学ですか？</p>
+<p>Aはい。僕は英語が出来るので、アメリカの最先端のトレーニング方法を勉強したり。今は日本でもパーソナルトレーナーとして活動しているので、そのライセンス取るための勉強にもなって良かったです。</p>
+<p>また、栄養学の資格を取るとともに、実践的に使えそうな知識は別に独学で習得していきました。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut06.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qアメリカと日本のフィットネスシーンは、以前より大差なくなったかなと思いますが、イースンさんはどう感じますか。</p>
+<p>Aちょうど昨年の12月にLAにいって、スポーツや筋トレなど現地ではどういったものが流行っているのかを見てきました。確かに日本はアメリカに近づいてきてるところは多いなと。</p>
+<p>実際行って感じたのは、日本人の“マメさ”は栄養面とか筋トレ面でもすごく活きているなということです。アメリカ人が何かを説明するときって、結構大まかに説明するんですが、日本人の場合は細かく説明するから理解しやすい。</p>
+<p>DNAで言えばアメリカ人の方が骨格が大きい分、身体が大きくなりやすいのは確かにあるかも知れませんが、アジア人ならではの骨格の細さを生かしたかっこいいシルエットというのもあると思います。</p>
+<p>現に世界のフィジークシーンでも活躍しているアジア人選手が増えてきていて、昨年もプロが2人出ているので、これからがすごく楽しみです。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut07.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qフィジークの世界に入って、心がけていることはありますか。</p>
+<p>A自分のモットーとして”何かをする時は120%の力でやる”というのがありまして、やはり7~8割とかで止めてしまうと高みにいけない。自分の中でずっと一緒の状態が嫌で、必ず昨日の自分より今の自分の方がレベルアップしていられるように心がけているので、そのためには毎回120%の力を出せる努力は昔からスポーツを通して、体感してきました。120%の力を注がないと昨日の自分には勝てないと思ってやっています。</p>
+<p>Qそんな中でも体調が良くなかったり疲れたりして、やめたいと思うときはないのでしょうか。</p>
+<p>Aいっぱいあります。特に大会が近づいてくると、栄養面では摂取カロリーを下げるので元気がなくなってきて、トレーニング行く前に「今日は行きたくないな」と思うこともあります。そんなときはモチベーションアップの方法を探ります。例えばドラゴンボールをまた観て初心に返るとか、なりたい身体を眺めてモチベーションを上げていくとか。あとは行動しないと何も始まらないので、とりあえずジムに行って普段と違うことをやってみたり。それが意外と楽しくてモチベーションがあがることもあります。そうやって日々変化をつけながら頑張っていますね。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut08-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q以前お話したときに「デカいだけではなく、動ける身体を目指したい」とおっしゃっていましたね。</p>
+<p>Aはい。長年このフィジークという世界でやっていて、それに気がつきました。今まで僕は「どれだけ自分の身体に筋肉をつけていくか」にあまりにもフォーカスしすぎた結果、もともと好きだったダッシュとか、ジャンプをするとかいう“動く”ことをしていないなと気がついたんです。</p>
+<p>僕の場合は体重が下がりやすいので有酸素運動をあまりやってこなかったんですよね。でも、この2年くらいは原点に返って、キックボクシングやダッシュ、ジャンプなど、アニマル的な動きも取り入れるようにしました。結果、メンタルヘルスにも良い影響があって、今の自分の身体は筋肉量が一番増えていると思います。これからは身体を大きくするだけでなくしっかりと、動かせる身体+α、もともと好きだったカッコイイ身体を同時進行でやっていきたいと思います。</p>
+<p>Q今回ADVENTURE KING新たにスタートする連載「King’s Physique」では、自重メインのトレーニングを紹介してもらいますよね。トレーニングはどこでも出来るということですね。</p>
+<p>A器具がなくてもトレーニングは可能です。例えば、忙しくて家で10分しかトレーニングの時間がとれない、出張先にジムがない、などのケースを想定して、部屋でできるトレーニングをご紹介したいと思っています。何もしないよりは動かした方が身体には絶対にいいですから。</p>
+<p>器具を使わなくてもしっかりと身体を引き締めて、服やドレスやスーツカッコ良く着こなすことは可能なので、それをお伝えできればと。</p>
+<p>Q今後挑戦したい冒険はありますか。</p>
+<p>A筋肉への憧れは昔から変わらず死ぬまでずっとあると思っていますし、今やっているフィットネスも死ぬまでずっとやっていくと思っているので、そこを常にステップアップしていく気持ちを持ち続けたいです。</p>
+<p>あとは常に知識や興味のアンテナを張りながら、自分がスポンジになった気持ちでどんどん吸収していきたいと思っています。</p>
+<h2 class="post-heading">Ethan Schellin 「King’s Physique」Special Interview</h2>
+<h2 class="post-heading">——Ethan Yuta Schellin Profile——</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190731_cut09.jpg.avif" alt="" loading="lazy"></figure>
+<p>イースン 裕太 シェレン</p>
+<p>フィットネスモデル・パーソナルトレーナー</p>
+<p>ACE GYM代表</p>
+<p>ベストボディジャパン2014優勝</p>
+<p>ADVENTURE KINGでは「King’s Physique」のでトレーニングを紹介。</p>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/08/20190731_pctop.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/07/20190731_cut01-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut03-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut04-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut05-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut08-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut09.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_pctop.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut01-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut03-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut04-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/08/20190731_cut05-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut08-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190731_cut09.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../column.html">#COLUMN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20190730-sakigake-otokotabi-1.html"><span class="pager__dir">PREV</span><span class="pager__title">馬ッ鹿パッカーズ</span></a>
+  <a class="pager__back" href="../column.html">COLUMN 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20190828-sakigake-otokotabi-2.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vol.2　俺たちが旅に出る理由</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20200703-life-is-a-journey-22.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/20200623_03_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-03">2020.07.03</time></p><h3 class="piece__title">LIFE IS A JOURNEY #022</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200702-life-is-a-journey-21.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_02_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-02">2020.07.02</time></p><h3 class="piece__title">LIFE IS A JOURNEY #021</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200701-life-is-a-journey-020.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-01">2020.07.01</time></p><h3 class="piece__title">LIFE IS A JOURNEY #020</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20190806-kings-phisique-2.html">A案</a>
+  <a href="../../b/posts/20190806-kings-phisique-2.html" aria-current="page">B案</a>
+  <a href="../../../2019/08/06/kings-phisique-2/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

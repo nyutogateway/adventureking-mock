@@ -1,0 +1,192 @@
+/* ==========================================================
+   A案 page.css — 固定ページ（ABOUT US）
+   ========================================================== */
+.about-hero {
+  display: grid;
+  place-items: center;
+  min-height: 92vh;
+  min-height: 92svh;
+  padding-block: 160px 96px;
+  text-align: center;
+}
+
+.about-hero__label {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.32em;
+  color: var(--accent);
+}
+
+.about-hero__logo {
+  width: min(86%, 760px);
+  margin: 48px auto 0;
+  filter: var(--logo-filter);
+}
+
+.about-hero__motto {
+  margin-top: 64px;
+  font-family: var(--font-ja);
+  font-size: clamp(1.375rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.12em;
+}
+
+.about-block {
+  padding-block: clamp(64px, 8vw, 128px);
+  border-top: 1px solid var(--line);
+}
+
+.about-block--message {
+  background: var(--bg-tint);
+}
+
+.about-block__inner {
+  display: grid;
+  gap: 32px;
+}
+
+@media (min-width: 1024px) {
+  .about-block__inner {
+    grid-template-columns: 4fr 8fr;
+    gap: 64px;
+  }
+}
+
+.about-block__label {
+  font-family: var(--font-en);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.about-block__body {
+  max-width: 720px;
+}
+
+.about-block__body p + p {
+  margin-top: 1.6em;
+}
+
+.about-block__body p {
+  line-height: 2.1;
+}
+
+.message__line {
+  font-family: var(--font-ja);
+  font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+  line-height: 2.2 !important;
+}
+
+.message__line + .message__line {
+  margin-top: 1.4em;
+}
+
+.history__item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding-block: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.history__item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+@media (min-width: 640px) {
+  .history__item {
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+.history__date {
+  font-family: var(--font-en);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+/* 表紙の帯 */
+.about-covers {
+  padding-bottom: var(--section-space);
+}
+
+.about-covers__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (min-width: 768px) {
+  .about-covers__list {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+.about-covers__list img {
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  object-fit: cover;
+}
+
+.about-covers__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  letter-spacing: 0.24em;
+}
+
+.about-covers__link:hover {
+  opacity: 0.6;
+}
+
+/* メッセージ欄：灰色の面をやめ、上下の線で区切る（白黒どちらでも） */
+.about-block--message {
+  background: none;
+  border-block: 1px solid var(--line);
+}
+
+/* BACK NUMBER の表紙：横1列に並べ、手で横に送って見る（自動では流さない） */
+.about-covers__flow {
+  overflow-x: auto;
+  scroll-padding-inline: var(--gutter); /* 止まる位置を余白の内側に（1冊目が端にくっつかないように） */
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  padding-bottom: 32px;
+}
+
+.about-covers__flow::-webkit-scrollbar {
+  display: none;
+}
+
+.about-covers__track {
+  display: flex;
+  width: max-content;
+  padding-inline: var(--gutter);
+}
+
+.about-covers__track > li {
+  flex: none;
+  width: clamp(110px, 10vw, 160px);
+  padding-right: clamp(12px, 1.4vw, 20px);
+  box-sizing: content-box;
+  scroll-snap-align: start;
+}
+
+/* 1冊おきに少し下げる */
+.about-covers__track > li:nth-child(even) {
+  margin-top: 32px;
+}
+
+.about-covers__track img {
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  object-fit: cover;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol.21 星のや富士 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2021/02/TOP-scaled.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ADVENTURE JAPAN</p>
+    <h1 class="post-hero__title">Vol.21 星のや富士</h1>
+    <p class="post-hero__sub">日本初のグランピングリゾート</p>
+    <p class="post-hero__date"><time datetime="2021-03-03">2021.03.03</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">河口湖のほど近く、富士を眼前に臨む日本初のグランピングリゾート、星のや富士。</p>
+<p class="post-lead">豊かな森に囲まれた自然とともにある宿泊施設だ。</p>
+<p class="post-lead">アウトドア初心者でも気軽に森遊びを楽しむことができるグランピングを通して、心身ともにリフレッシュして。</p>
+        <div class="post-meta">
+          <p class="post-credit">Photo, text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2021%2F03%2F03%2Fvol-21-%E6%98%9F%E3%81%AE%E3%82%84%E5%AF%8C%E5%A3%AB%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2021%2F03%2F03%2Fvol-21-%E6%98%9F%E3%81%AE%E3%82%84%E5%AF%8C%E5%A3%AB%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>高低差100mの斜面を有する広大な森の中にある星のや富士。</p>
+<p>ここにはアウトドアを楽しむ様々なアクティビティが用意されており、グランピングマスターと呼ばれるスタッフが準備から片付けまで全てサポートしてくれるため、アウトドアのハイライトだけを満喫できる、文字通り「グラマラスなキャンピング」が実現する。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/02/IMG_4419.jpg.avif" alt="" loading="lazy"></figure>
+<p>取材当日、しんしんと積もる雪とともに我々は到着した。</p>
+<p>河口湖畔にレセプションがあり、そこに自分たちの車を停めて、星のや富士専用のSUV車に乗り換える。</p>
+<p>雪で滑りそうな急斜面をもろともせずぐんぐん進む車に頼もしさを覚えるとともに、いよいよアウトドアの始まりかと期待が胸を高ぶらせた。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2021/03/IMG_4535.jpg.avif" alt="" loading="lazy"></figure>
+<p>スコープ状のユニークな形をしたキャビンは全室河口湖に面しており、どの部屋からも富士を望めるつくりになっている。</p>
+<p>客室面積の3分の1はテラスという開放感に満ちた空間。</p>
+<p>時の流れによって姿を変える富士を屋外で楽しもう。</p>
+<p>朝焼け、夕日はもちろん、夜にはテラスのファイヤープレイスに火がつくので、焚き火気分で満天の星空を眺めながらワインでほっと一息なんていう乙な過ごし方もあるだろう。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4531-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>室内はいたってシンプル。</p>
+<p>質のよいベッドとテラスに面したソファー、それにキャビネット。</p>
+<p>テラスに沿うように設えられたバスタブの窓からも富士山を見ることができる。</p>
+<p>自然が主役の客室設計になっているのだ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4426-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/MG_9937.jpg.avif" alt="" loading="lazy"></figure>
+<p>アウトドア好きでもなかなかハードルが高い燻製作り。</p>
+<p>一度はやってみたいと思っている人も多いのではないだろうか。</p>
+<p>ここでは、好みの香りのチップを選び簡単に燻製作りに挑戦することができる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4475.jpg.avif" alt="" loading="lazy"></figure>
+<p>グランピングマスターが全てリードしてくれるので我々は食材を網に載せるだけ。</p>
+<p>ものの15分ほどで燻製が出来上がった。</p>
+<p>燻されたチーズやナッツ、川魚の干物などに合わせるのはウイスキーのテイスティングセット。</p>
+<p>お互いの持つ香ばしさが絶妙な相性を醸し出す。</p>
+<p>正直ここまでウイスキーが美味しいと感じたことはなかったかもしれない。</p>
+<p>もう十分大人だと思っていたが、また新たな大人の扉が開かれた気がした。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4494-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>森の中にあるアウトドアダイニングでは、人数限定でダッチオーブンディナー「狩猟肉ディナー」を提供している。</p>
+<p>グランピングマスターと旬の狩猟肉や野菜を選んで創りあげるダッチオーブン料理を、コース仕立てで楽しむことができる。</p>
+<p>取材した2月初旬は「鹿肉」を燻製ハムやグラタン、炊き込みご飯など様々な味わいでいただいた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4508-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>氷点下近い屋外で、コタツ式のテーブルでぬくぬくといただくダッチオーブン料理ほど贅沢なことはない。</p>
+<p>もくもくと上がる蒸気を肴にペアリングのワインを一口。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4505.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここ山梨はワイン産地としても有名だ。</p>
+<p>地物のジビエと土地のワイン、相性が合わないはずはない。</p>
+<p>口の中で溶け合う旨味が舌と心を満足させる。</p>
+<p>見上げると星がキラキラと瞬いていた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4557.jpg.avif" alt="" loading="lazy"></figure>
+<p>昨日の雪とは打って変わって快晴の爽やかな朝。</p>
+<p>黄金色の朝焼けに感動したあとは、朝食前に一汗流そうか。</p>
+<p>7:00から「湖上の早朝カヌー」に参加した。</p>
+<p>鏡面状態の河口湖にカヌーでそろりと漕ぎ出す。</p>
+<p>波がないから進行もスムーズだ。</p>
+<p>湖面から眺める雪景色はまた一味違う。</p>
+<p>まだ夢の中にいるような不思議な気分になってくるんだ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4566-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>早朝のエクササイズは僕らに気持ち良い空腹をあたえてくれる。</p>
+<p>朝食はキャビンのテラスでいただける「モーニングBOX」をオーダーした。</p>
+<p>彩り豊かな野菜やホカホカのダッチオーブンブレッドやスープを富士山をみながらいただく……朝から幸せな気分になってくる。</p>
+<p>都心からわずか2時間半ほどなのに、まるで別世界に来たかのような静寂と雄大な自然に触れ合える場所、星のや富士。</p>
+<p>木々の甘くスパイシーな香り、落ち葉を踏みしめるふんわりとした感触、雪のやさしい冷たさ。</p>
+<p>そのどれもがとても新鮮で、心が静かに落ち着いていくのを感じた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4447.jpg.avif" alt="" loading="lazy"></figure>
+<p>せわしなく過ぎる日々、知らずしらず疲れが溜まっていたのかもしれない。</p>
+<p>星のや富士での滞在で、心身の滞りが一気に流れたような感触を味わった。</p>
+<p>たまには心の赴くままに過ごすことも大切なんだと、改めて気がつくいいキッカケとなった。</p>
+<p>星のや富士</p>
+<p>〒401-0305 山梨県南都留郡富士河口湖町大石1408</p>
+<p>宿泊予約：0570-073-066 (10:00〜18:00)</p>
+<p>hoshinoya.com/fuji</p>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2021/02/TOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2021/02/IMG_4533-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4531-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4426-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4475.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4494-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/MG_9937.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4508-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4566-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4557.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4447.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4419.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/TOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4533-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4531-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4426-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4475.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4494-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/MG_9937.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4508-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4566-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4557.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4447.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2021/02/IMG_4419.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#ADVENTURE JAPAN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20210209-vol-19.html"><span class="pager__dir">PREV</span><span class="pager__title">Vol.19 星のや軽井沢</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20210322-vol-22.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vol.22 星野リゾート　リゾナーレ八ヶ岳</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20210303-vol-21.html">A案</a>
+  <a href="../../b/posts/20210303-vol-21.html" aria-current="page">B案</a>
+  <a href="../../../2021/03/03/vol-21-星のや富士/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

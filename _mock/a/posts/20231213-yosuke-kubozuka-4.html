@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOSUKE KUBOZUKA | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2023/12/05e9598b893cceb070b999241b747a84.png.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">YOSUKE KUBOZUKA</h1>
+    <p class="post-hero__sub">窪塚洋介 ―則天去私の羅針盤―</p>
+    <p class="post-hero__date"><time datetime="2023-12-13">2023.12.13</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">いまも昔も、世界情勢はつねに荒波に晒されているが、</p>
+<p class="post-lead">コロナ禍以来、その動向の目まぐるしさは異様だと思えてならない。</p>
+<p class="post-lead">前後不覚になるほどの嵐のなかで唯一頼れるのは正確な“羅針盤”。</p>
+<p class="post-lead">どこか浮世離れしたような、それでいで渦のど真ん中にいるような…</p>
+<p class="post-lead">冒険野郎・窪塚洋介と対話すると、彼の中に確固たる羅針盤があるのを感じる。</p>
+<p class="post-lead">窪塚洋介に問う、人生の羅針盤。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview/ text: Makiko Yamamoto<br>Photo: Kenichi Muramatsu<br>Video: Hiro Mitsuzuka<br>Hair &amp; Make-Up: Shuji Sato</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2023%2F12%2F13%2Fyosuke-kubozuka-4%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2023%2F12%2F13%2Fyosuke-kubozuka-4%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">ADVENTURE KING 2023 WINTER 窪塚洋介インタビュー「人生の羅針盤」スペシャルムービー</h2>
+<h2 class="post-heading">反省はするけど後悔はしない</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>「人生の冒険」をテーマに創刊し、今年で12年目になるADVENTURE KINGですが、2018年以来の紙媒体復活ということで、初心に帰ったテーマでお話しを伺えればと思います。</p>
+<p>人生を一つの航海に例えると、その進路を定めるのに羅針盤は欠かせないアイテム。そこで洋介さんにとっての「人生の羅針盤」は何か、ズバリお聞かせいただけますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>一番正確な羅針盤とは何かと考えたとき、やっぱり”自分の心がわくわくするかどうか“ということに尽きると思ってて。</p>
+<p>わくわくしちゃえば楽しめるし、楽しんでたら、その結果がどうであれ、結果はおまけでしかないと思うから。やっているその“最中”が一番のオーガズムというか、一番いい瞬間。その上で、結果が評価されたり、我々だったら興業が良かったとか、物が売れたとか、そういうことに繋がってきたら、それはもうご褒美でしかない。</p>
+<p>例えば今日みたいな撮影だと“撮影している最中”が一番のご褒美のはずだから、そのためには自分が楽しんで、わくわくできることを選ぶことが一番大事だと思ってて。</p>
+<p>“コウカイ”で言うと、「反省はするけど後悔はしません」ってよく言ってて、“コウカイ”違いだけど(笑)。後悔しない人生を歩みたいなら、心の声に従って。一番聞きやすいところにいるんだけど、なかなか聞きづらいのが“自分の声”なのかなと思う。周囲の雑音にかき消されてしまいがちだけど、ふとしたときに―例えばそれが趣味の時間だったり、自然の中にいるときや寝る前だったり―どの瞬間でもいいけどその声を聞くっていうことはすごく大事だなと思ってる。</p>
+<p>そうしていれば、楽しんで感謝して歩んでいける。怪我してから、いまも含めてその後の人生は全部ギフトみたいなもんだから、どんなことも感謝しようと思ってて。しんどいこととか大変なことがあっても、「仮にあの時死んでたら、これも味わってないもんな」って思ったら、それにすら感謝できるというのもあるし、（いま起きていることは将来）絶対良くなるために、起こっているんだ、というのは強く思ってるてので。</p>
+<p>バスに乗り遅れたとか、重いことでいえば死にかけた、とかいろいろあるけど、“死ぬこと以外はかすり傷”って思えば、「あらゆることは良くなるために起こってる」と思えるはず。</p>
+<p>インビテーション…“より良くなるためのチケット”みたいな感じ。そういうふうに思えれば、この先、「もう本当訳わかんない時代になってきて」…って言い出してもう20年ぐらい経ってるけど(笑)、いまはさらに訳わかんないことになってきてるから。だからこそ、自分の子どもに対しても、この子が大きくなったときの未来でも幸せに生きていってもらうために、「いま、何を伝えたらいいんだろう」って考えたとき、あらゆることに感謝できるようなマインドセットを自分が生きて、その姿を(子どもに)見せていければいいんだって。言葉とかを超えて学び取ってくれることはたくさんあると思うし、自分の仲間やファンの方々、世の中にもメッセージできるんじゃないかなと、そう思ってます。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">誰のせいにもせずに“いま、この瞬間”を生きる</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>洋介さんの周りには、お仕事も家族も、たくさんの方々がいますよね。判断するときに、その方々のことまで配慮して本来の自分の意思ではない選択をすることはないんですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>なくはないと思うけど、でもそのときも別に誰かのせいになるわけでもなく、時代のせいになるわけでもない。どうしても何かのせいにしたいんだったら星のせいにするぐらいの感じで。結局、言うても全て自業自得だと思うから、良いことも悪いことも自分でまいた種だから良い種をまいてれば良い収穫があるし、悪い種をまいてればそれを自分で刈り取らなきゃいけない。</p>
+<p>そうやって誰のせいにもせずに“いま、この瞬間”を生きる。誰のせいにもしないってことは絶対に何かしらの成長の種や、喜びの種が自分自身にやってくると思うし、そういうふうにいたいなというか。</p>
+<p>矢印が全部自分に向いてる必要はないけど、少なくともその中の1本ぐらいは自分に向いてる矢印がないと。“自分らしく生きていく”ってことを考えたとき、好きなように生きてれば自分らしいのかっていうと、なんかそんな単純なことでもないのかなっていうか、俺はどこかでバランスだと思ってて。なんだかんだいって最後は絶対バランスだなって思う。自分自身を大切にすることと、自分以外の人やものを大切にすることのバランスで、自分らしさができていると思う。</p>
+<p>好き勝手やってるように見えるかもしんれないけど、そこには明らかに“自分のバランス感覚”がある。いろんなことやってるけぞど、全部want toでやっていることだから。我慢したり、至らなかったことやできなかったこともたくさんあるけど、そういうのもひっくるめて、それすらも楽しんでいられてるっていう気がしますね。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/12/1024_ad6426.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>最初にインタビューさせてもらった時に「ピンチはチャンス」って話してくれたのが印象的で。今もそう思っていますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>ピンチはチャンスから、いまは「ピンチはインビテーション」になってきてるっていうか。さっきの話と少し重複しちゃうけど、やばいこととか悪いことって、その度合いが大きければ大きいほど、ギフトとして返ってくるものが大きいから。そこで腐ったり諦めたりしなければ「喜びの種」として戻ってくると思うから、七転び八起きでいいんじゃないかなと思う。大失敗したやつは大成功するけど、失敗してないやつは成功もしにくいって、実際そうだと思うから。</p>
+<p>(山本)KIDくんがよく言ってたんだけど、彼は負けた試合ばっかり観るんだって。勝った試合は勝利の理由がわかっているけど、負けた試合は負けた理由があって、それを知れば次にもっと強い自分になるっていう意味で。</p>
+<p>そう考えても失敗は成功の母だし、NO RAIN, NO RAINBOWだから。そう思えれば、何かトライすることも怖くないし、しかも結果を求めなければ、トライできてること自体がギフトなんだって自分のマインドセットができればいいんじゃないかなと思ってる。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ということはゴールを目指して生きるというよりも、“楽しいの積み重ね”で生きるってことですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>俺はあんまり目標すら設定しないでここまで来てるから、いつゴールが来るかすらわからない。今日が最後の日っていう感覚で。でも遊び尽くすとかじゃなくて、人生何があるかわからないから、今日が最後になるかもしれないじゃんってこと。だからそのつもりで生きてればいいんじゃないかなと思います。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2023/12/1024_ad6534-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>人生の中で、大小含めて様々な選択をしてきたと思うんですけど、その基準も自分と周りが良い環境になるために、というところが拠り所なのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>うん。</p>
+<p>でも、本当は大きい扉とかなくて、ちっちゃい扉が集まって大きい扉って感じることはあっても、1枚の大きい扉ってあったのかなって思うと、どうなのかなっていう気がしてる。そこに至るまでのちっちゃい扉はあらゆる瞬間にあって、それを自分らしく開けてきた結果、いま真紀子ちゃんが言ったような“大きい扉”を開けたように人からは見えるかもしれないけど、そこに至るまでに小さな扉は無数に開けてきてるだけなんじゃないっていう気もする。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">優劣つけるのではなく、みんなに敬意を払う。みんな同じ船の乗組員だから</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>私が洋介さんと対話していて感じることの一つに、洋介さんは周囲に対する礼儀をとても大事にされているなということがあるんですが、それは意識されているのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>こういう現場で言えば、アシスタントとかスタジオマンの方々も含めてみんな同じ船の乗組員で一緒に航海している。</p>
+<p>役割分担が違うだけであって、誰が偉いとか偉くないっていう価値観は無駄だしいらないことだと思うんですよ。写真を撮ってくれる人、写真を撮られる人、プロデュースしてる人っていう役割分担があるだけなのに、それを履き違えて役者が偉いってなるのは違う。</p>
+<p>例えば暑い日や雨の日に傘をさしてもらうのは、自分が偉いからだって思うのは勘違い。各々役割があって、スムーズに現場が行くためにそうしてもらってるだけで、汗をかいたら、拭く時間をみんなが待たなきゃいけないし、雨に濡れたら衣装が濡れてしまうからっていう理由なだけ。それを履き違えて人に優劣を付け出したりすると、なんていうかな…さっき言った“喜び”だったり、“成長の種”がすごく小さな弱いものになっていって、収穫できないことになるんだと思うから。</p>
+<p>それがもったいないから、みんなに敬意を払って、みんな同じ乗組員だっていう捉え方をしている。でも自分自身の幸せになりたいという“強欲”の裏返しで、ポーズとしてそうしているというわけでもなくて、本心からなんだけど。「誰かのために＝自分のために」ってなると思うし、実際なってるから。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">宇宙の理に身を委ねて生きていく</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>なるほど。さらに言うと、洋介さんは人だけじゃなくて神様や自然も大事にしているイメージがありますが、それも同じ理由でしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>最近、遠藤周作さんの『深い河』という本を読んでいて。美津子という主人公が学生時代に、大津という生まれたときからずっとキリスト教で、なぜ神様を信じているかすらわからなかった友人に信仰を捨てるように言った過去があるんだけど、何十年後かに大津と再会して「あんたまだ本当にいるかもわかんないようなものを信じてんの」って言ったときに、大津が「その僕をここに導く“神様”っていうのはいないけれども、この世の中の働き自体が、神様なんだと思う」ということを言っていたのが印象的で。本には「それを神様と呼ぶ必要はなくて、玉ねぎって呼んでもいい」みたいな描写があるんだけど。</p>
+<p>別に神様のことをうんこって呼んでもいいし、宇宙って言ってもいいんだけど、圧倒的に我々を支配していいる…法則というか宇宙の理（ことわり）、真理みたいなものっていうのが「それ」なんだって、俺も昔から思ってることで。</p>
+<p>「それ」は何教でもよくって、石を崇める人もいれば、両親を神のように思う人もいたり、キリストやブッダを神と思う人もいる。つまり、神とかもう何でもよくて、結局みんなハッピーになりたいから、何かを信じたり、すがったり、恨んだりするわけじゃん。</p>
+<p>登ってる山は一緒で、富士登山でいえば吉田口から登ろうが、須走口から登ろうが、てっぺんにはたどり着くわけだから。要はそこへの行き方のが違うだけで。そう考えたら、みんな同じものを求めてるんだなって。</p>
+<p>宇宙の理、ルールはやっぱりあるわけで、そこから逸脱できる人っていうのはいないと思うんだよ。もはや、みんな「それ」のルールの中に生まれたときからもう組み込まれてる。ここからはどうしても脱出できないっていうのが、いわゆる神の働きだと思うんで、まぁ「それ」を何て呼んでもいいんだけど。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>天命みたいなことでも言い表せるかもしれないですけど、「それ」に抗おうとすると、結構窮屈になってくるなっていう実感があって、反対に「それ」に身を任せてると不思議と色々とスムーズにいく感じがあったり。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>うん。かといって踏ん張らなくていいのかっていうとそういうわけじゃないかもしれないけど、さっき真紀子ちゃんが言ったように、身を委ねてるっていうのはすごいあるよね。流れのままにっていうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>航海で言うと、「それ」を読んで帆を張って進んでいくみたいな。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>例えば、この間まで決まってた台湾での撮影がある事がきっかけでなくなっちゃったんだけど、「そうなんだ、やらない方が良かったんだ」って思えるというか。20代の頃はそういうことがあったら結構引きずってたけど、意識的に全部ポジティブなこととして捉える癖をつけていったら、瞬発的に無意識のうちにポジティブに判断できるようになってきてて。考え方はトレーニングできるなって思った。</p>
+<p>電車に乗り遅れても、「そうか乗り遅れるべきだったんだ」って。それで遅刻して「遅れるべきだったんですよ」って開き直るわけじゃなく、もちろん相手にちゃんと謝る。でも謝ってでも、「自分にとってそっちの方が良かったんだ。世界はそういうふうに完璧にできてるんだ」って捉えてる。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2023/12/1024_ad6502.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうすると余計なストレスもなくなりそうですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>一見、駄目なことも、自分の中で完結してなくても、もっと大きい目線で見たら、それで完璧なんですよっていうね。そう思えれば、失敗しようが、結果が出なかろうが、どうでもいいっていうか。結果が出たらもちろん嬉しいけど、でも結果にとらわれなくなる。出たサイコロの目がベストの賽の目っていつも思ってるから。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>全てには意味があるということですね。さっき台湾の話が出ましたけど、洋介さんは仕事も含め、海外でも大航海されていますよね。海外で学ぶことってやっぱり多いですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうですね。ただそこで生まれ育っているわけじゃないからその国の真髄みたいなものはわかってないとは思う。</p>
+<p>例えばアメリカ人はアメリカ人のカルチャーがあるし、逆に向こうから見たら神を持たない日本人とか、ノーと言えない日本人みたいな日本人の見え方っていうのがあったりするし。</p>
+<p>でも改めて、やっぱりこの国で生まれ育ってる人たちって成熟してる人たちは多いと思う。</p>
+<p>気遣いだったりとか、それこそ「気」っていうものを漢字で表してきた人たちだから。天気、元気、陰気、陽気、人気とか。目に見えないものをシンボルの一文字にとして捉えてきたのが日本人。見えないものを見て形にしているというか。</p>
+<p>そういう意味で、日本人は成熟してる魂を持ってると思ってる。ここから先、ますます世界が混迷を迎えて、天変地異だったり戦争だったり、疫病だったり、悲惨な“コト”はたくさんあるかもしれないけど、でもそうなったときこそ、我々（日本人）の力が世界の人たちを導く―って言うと偉そうだけど―メッセージできるアティチュードはたくさんあると思う。</p>
+<p>そのために、いま、準備をしてる…っていうと大げさだけど、「この瞬間をしっかり暮らしてる」って実感できたら、より良い自分とより良い世界にんなるんじゃないかなっていうのは思いますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>最後に窪塚さんがこれから挑戦したい航海をきかせてください。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2023/12/1024_ad6471webicon.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>実はいま色々控えていて。お酒を出すのと、また書籍を出すのと…あと海外で撮った作品が来年配信になったり。それら一つひとつを丁寧に楽しみながら世の中に出していけたらなと思います。</p>
+  </div>
+</div>
+</div>
+<p>「いまの人生はギフト」「失敗は次へのインビテーション」</p>
+<p>彼はサラッと口にするが、常に意識して生きていくのは容易ではない。</p>
+<p>日々学んで、考えて、自分を磨き続けている人が言える言葉なんだと思う。</p>
+<p>もっともっと気持ちよく生きるためには、心を研ぎ澄まして、大きなエネルギーの流れに敏感なって…そうすれば、どんな荒波だってふわりと乗りこなせるくらいに柔軟におおらかになれるはず。</p>
+<p>窮すると視野が狭くなりがちだが、窮したときこそ、いま生きていることに感謝して、大きな視野をもつこと。</p>
+<p>自分の羅針盤を信じること。</p>
+<p>今回も大切なことに気がつかされた。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2023/12/batch_1024_ad6471.jpg.avif" alt="" loading="lazy"></figure>
+<p>窪塚 洋介 (Yosuke Kubozuka)</p>
+<p>1979年5月7日生まれ。神奈川県横須賀市出身。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20231209-mototaka-ikawa.html"><span class="pager__dir">PREV</span><span class="pager__title">Mototaka Ikawa</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250322-verbal-2.html"><span class="pager__dir">NEXT</span><span class="pager__title">VERBAL</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20231213-yosuke-kubozuka-4.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20231213-yosuke-kubozuka-4.html">B案</a>
+  <a href="../../../2023/12/13/yosuke-kubozuka-4/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

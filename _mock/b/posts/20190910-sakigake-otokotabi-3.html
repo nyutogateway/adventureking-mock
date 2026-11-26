@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol.3 旅先で現地の人と仲良くなるには!? | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2019/09/190909_pc3.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">COLUMN</p>
+    <h1 class="post-hero__title">Vol.3 旅先で現地の人と仲良くなるには!?</h1>
+    <p class="post-hero__sub">魁!!! 男旅〜ギンギンに旅する大人たち〜</p>
+    <p class="post-hero__date"><time datetime="2019-09-10">2019.09.10</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2019%2F09%2F10%2Fsakigake-otokotabi-3%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2019%2F09%2F10%2Fsakigake-otokotabi-3%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>旅の醍醐味の一つは“現地の人たちとのコミュニケーション”。</p>
+<p>まさに馬ッ鹿パッカースのお得意分野である本テーマでチャットを展開した。</p>
+<p>人とひとをつなぐのは、テキーラかハートか！？</p>
+<p>……いや両方だ！！</p>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>前回のチャット形式が好評だったため、引き続きこのスタイルで展開することになりました！</p>
+<p>今回は「旅先で現地の方々と仲良くなる方法」なのですが、みなさん大得意な分野だと思います。</p>
+<p>実際どうやってコミュニケーションを取られているんですか？</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>狙って仲良くなるというか、気づいたら勝手に仲良くなっています笑</p>
+<p>馬ッ鹿パッカーズでただ楽しく暴走してるだけで周りが寄ってくる感じ？！</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_1.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">カメラを構えれば道ばたの人たちも笑顔で入り込んでくる！</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>基本的にそこにいるやつ全員巻きこみたくなるんです</p>
+<p>だって、僕らがクレイジーに楽しんでたら場の熱気がやばくなるじゃないですか</p>
+<p>あと海外の人たちって、こちらがオープンでいたら、積極的に声をかけてきてくれるんですよね</p>
+<p>「楽しい＋クレイジー＋ヤバい！＝関りたい!!」みたいな</p>
+<p>それと、頼まれてもいないのにテキーラを配る！（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>気軽に声をかけられて、テキーラあげちゃう感じ</p>
+<p>声をかけてきた勇気に一杯 （笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>あと、俺らがお酒を買うときは基本的にジャンケンで勝ったやつが奢るっていうのがルール。</p>
+<p>ただ、人数分なんてださいこと言わせないルールが存在しているんです。</p>
+<p>「誰が一番狂気か」ということも大事なので（笑）。</p>
+<p>結果、お盆一杯のテキーラショットを一度に買ってしまうんです</p>
+<p>要するに、その場の絵が重要（笑）</p>
+<p>旅とバイブスは、残す絵が大事ってことですね（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>テキーラが世界を繋ぐ、と！</p>
+<p>お酒の場以外でも仲良くなれますか？</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_2.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>なりますよ！</p>
+<p>店にいる人ともなるし、そこら辺にいる人に面白いとこないかとか普通に情報収集したりとかもやるし</p>
+<p>あと、Uberのドライバーとも、最後には個人タクシー的な感じで旅中にUber抜きでプライベートできてもらったり（笑）</p>
+<p>今はもう長く旅をしているし、海外で仕事もしてるから、世界中にいる知り合いにコンタクトとって、知り合いを紹介してもらったりとかで、輪が勝手に広がるんですよ</p>
+<p>だから、最高です。家族が世界中にいるみたいな感じなので</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>でも最低限の英語力はみんな備えてますね</p>
+<p>僕らがどんなにオモロイ軍団でも、会話ができないと輪が広がらない</p>
+<p>僕らはジョークもかまします。日本人の「シャイで謙虚で筋肉ゼロ」というイメージと正反対の軍団、みんな寄ってきちゃいます</p>
+<p>そして、”酔って”きちゃいます</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>（笑）</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190912_12.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">旅先で道を尋ねるのもコミュニケーションの一つ</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>具体的に、この国でこんな人と仲良くなったよ！というような面白いエピソードがあったら教えてください</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>北京で大暴走してたら、エジプトの武器商人と友達になって、なんでも武器売ってくれるって……（笑）</p>
+<p>もちろん断りました（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>いたなあ、そんな人（笑）</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_3.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190909_4.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">夜はもちろん、昼間も全力で楽しむのが馬ッ鹿パッカーズ</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>ギリシャのミコノス島のARGOホテルの店員さんは毎回行くたびに、テキーラ1本サービスしてくれたな！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>スウェーデンのクラブでの僕らの盛り上がりが芸術的で、翌日そのクラブのオフィシャルサイトのトップ画像に使われていたりしたよな</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>確かにこんなルックスの皆さんがいたら注目集まりますよね〜</p>
+<p>テキーラがボトルでサービスされるなんて聞いたことないです（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>テキーラのボトルって、バーで頼むと100ユーロ（約12,000円）くらいするんですよね</p>
+<p>それを、ウエルカムドリンクの如くサービスしてくれる。</p>
+<p>バーテンダーは知ってるんですよ</p>
+<p>そうすることで、私達がバーをぶち上げてくれること、そして、その100ユーロの投資が、1500ユーロとなって返ってくることを……（笑）</p>
+<p>ジャンケンEVERY NIGHT!!</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_5.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">男気ジャンケンの翌日はきっとこんな感じ……</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>勝った人が支払いをする「男気ジャンケン」ですね</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>勝つ日はたくさん勝ちます。</p>
+<p>僕、クレジットカードが上限まで行ってバーテンダーに「これ、使えないよ」って言われたことがあります</p>
+<p>後ろで嘘泣きしてるジャンケン負けたやつらは出費ゼロ（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>読者の皆さんもテキーラを飲む訓練してから旅に出た方がいいかな！（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>#飲みニケーション</p>
+<p>あと、英会話と筋トレも必要ですね</p>
+<p>日本人のユーモアって、英語でしっかり話せれば伝わるし、めちゃくちゃ笑い取れますよ！意外かもしれませんが、私達は結構ハイセンスな人種なんです</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>「日本人＝飲めない、ノレない、鍛えてない」 が基本的な海外の人たちからの目線。</p>
+<p>だから僕らは全てその逆を行って戦う。</p>
+<p>すると海外の人たちは「あれ？ なんで？」と不意をつかれるんです。</p>
+<p>そこで、僕らみんなで「なぜなら日本人だからさ！」と高らかに叫ぶだけで笑いがとれるし、一気に距離が縮まるんです</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>なるほど、敢えて逆をいくことでインパクトが生まれるんですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう、そして笑いが取れたら即、オテキ（テキーラ）を投入。</p>
+<p>すると、もうファミリーになっているんです</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>色々試行錯誤された上での作戦勝ちという感じがします</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>元々、日本人に対するリスペクトや、信頼性は高い。</p>
+<p>でも、唯一日本人が苦手なエンターテインメントという欠点を、僕たちは利用していると言えると思います</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_6.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">レストランにこんな集団がいたら、誰だって気になるはず！</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>なるほど、この視点は新しいし、読者のみなさんもマネが出来るかもしれないですね。「一度殻を破ってみようよ」という</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうすると“人類にモテる”んです。</p>
+<p>性別、人種なんて関係ないですよ。</p>
+<p>僕なんて、アフリカで生活していたんですが、到着して一週間で黒人のグループに、 “you are my yellow nigga” って呼ばれてファミリーにされましたからね（笑）</p>
+<p>黒人にniggaと認められた東洋人（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ケンジさんさすがです！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>タクヤとタイは、各国で即興ラップをやってフロアをジャックしてますよ</p>
+<p>誰も日本語わからないのに（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>馬ッ鹿パッカーズさんたちには言葉や国境は関係ないですね</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>国境って誰が作ったんだって思いません？</p>
+<p>国の違いなどの”壁”意識って、深く考えたら大概自分が作ってしまっているのかもなって思うんです</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>人種とか国の線引きって、すごく曖昧。本当はみんなどこかで繋がってる地球人だし。</p>
+<p>目にするものや情報が我々の潜在意識に働きかけて”壁”を作っているのかも知れない</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_7.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう、偏見というのはメディアなど外的要因からくるんです。</p>
+<p>でもこれって生き方にも通じると僕は思うんですよね。</p>
+<p>偏見だけでなく自分の可能性に関しても同じ。</p>
+<p>やりもしないで自分を過小評価してる人たくさんいますよね</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>分かります。</p>
+<p>“箱”、“枠”を決めているのは自分</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>自分は何ものだ、とか○○だから出来ないとか、理由づけしてるのは自分ですよね。</p>
+<p>でも、アイデンティティ=自分なんです。</p>
+<p>一人ひとり違う人間なんだから、相対的に誰かと比べたりする必要はないんですよ。</p>
+<p>人種や性別、国境などの分類は“箱”なんです。そんな箱はいらないですよね</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>深い……。同感です。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>そんな深い話をしているときに横からなんなんですが……</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/bakka_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">一同</p>
+  </div>
+  <div class="chat__bubble">
+<p>どうした！？</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>今回のテーマである現地の人と仲良くなる方法について、タクヤの意見を受け取ったので共有します。</p>
+<p>↓↓</p>
+<p>まず、ルックスを極めておくこと。</p>
+<p>興味を湧かせるにはイケてる事が大切。そうすれば自然と声を掛けられる。</p>
+<p>そして常にフレンドリーを心がけること。</p>
+<p>道を教えてくれた人、店員さん、気さくに話しかけてくれる全ての人に。その流れで連絡先を交換することもしばしば。その夜一緒に飲みにいくことだってある。</p>
+<p>飲み屋では、まずバーテンダーに敬意を示す。</p>
+<p>『僕らはただ、楽しくお酒が飲みたい観光客であり、この場を盛り上げることを保証します』そういった思いを込めて、お酒を頼む際はバーテンダーの分ももちろん追加。</p>
+<p>基本バーテンダーはお酒が好きなので、ほとんどの場合喜んでくれる。</p>
+<p>そしてより親しくなって、現地の人しか知らないパーティの穴場へ招待してくれることも多い</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190909_8.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/bakka_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">一同</p>
+  </div>
+  <div class="chat__bubble">
+<p>代理でGakuが発表するんや！笑</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>“ありがとう”とか”こんにちは”などの日本語の挨拶は、世界中だいたいどこに行っても理解されるから、会話のフックとして使えますよ！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_sela.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Sela</p>
+  </div>
+  <div class="chat__bubble">
+<p>ちょっと間をあけ過ぎて上の方にみんなが何を書いてるか読めてないですけど僕なりの現地の人と仲良くなる方法は</p>
+<p>（1）基礎英語を身につけておく</p>
+<p>（2）日本国外の人との会話に恥ずかしがらない</p>
+<p>（3）その場で楽しければ 滅茶苦茶に楽しむ。 楽しそうじゃない人に繋がろうとする人はまずいないのでは？ハッピーに楽しんでいれば繋がりやすいし、自然と繋がる</p>
+<p>（4）礼儀は忘れないKenji が言うように ありがとう、こんにちはなどはいつでもどこでも。</p>
+<p>Thank you, Helloもよく使いますが ストレートに ArigatoU、Konnichiwaもいいですね。 なぜか外国人が喜ぶ（笑）</p>
+<p>日本語は海外で不思議な笑いのパワーがある、kawaiiとかもいいと思います（笑）</p>
+<p>（5）vodka shotとか 甘いショットは 頼まない。甘いのを周りに配ると拒否られることが多いです。その点テキーラは皆「うわーーーーー」とか言いつつも手にとって乾杯してくれます。</p>
+<p>乾杯の時に「Kanpaaaai」と言うともっと人が寄ってきてくれます (不思議な日本語パワー)</p>
+<p>最後に……</p>
+<p>（6）Tequila Connects People!!!</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_9.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>笑笑!!</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/09/190909_icon_hayato.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Hayato</p>
+  </div>
+  <div class="chat__bubble">
+<p>遅れてすいません！ 最低限、現地の言語で「ありがとう、美味しい、おはよう」などを言えるように予習しておくことが大事かと。現地の言語で挨拶をすると、相手の方にリスペクトを伝えることができる！ 後はセラの言う（3）（6）は同意です！</p>
+<p>Drink Vodka do some push up, we’ll become Superman!!</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_10.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">現在アムステルダムのラーメン屋さんで頑張っているHayato</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kaiki.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kaiki</p>
+  </div>
+  <div class="chat__bubble">
+<p>僕の場合はまず”目がキーワード”かなと思います。</p>
+<p>多くの日本の方は恥ずかしさなどから、目が合うとすぐそらしてしまいがちですが、目があって会話が始まることも多いです。</p>
+<p>また他のメンバーも既に言ってますが簡単な現地の言葉をいくつか覚えておくのがいいですね！</p>
+<p>特に“乾杯”は必ず覚えておきたい単語です！</p>
+<p>分からない時は現地の人に「乾杯って何て言うの？」って聞きますね！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>目がキーワードって（笑）</p>
+<p>Kaikiちっちゃくて見えんし（笑）</p>
+<p>お前見たら　吹いてしまうわ（笑）</p>
+<p>てか俺ら、酒飲んで、各々訳分からん“イケてる”ダンスするから、周りもそれに混ざりたがってくれるよね（笑）</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_11.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">サングラスの下で煌めく“つぶらな瞳”をご想像ください</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kaiki.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kaiki</p>
+  </div>
+  <div class="chat__bubble">
+<p>”つぶらな瞳に吸い込まれる”の間違いじゃないかな？（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>はは（笑）</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kaiki.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kaiki</p>
+  </div>
+  <div class="chat__bubble">
+<p>ダンス？</p>
+<p>確かに、変な動きしてて、いつのまにか周りに人がいっぱいいるのは確かだね</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうそう（笑）</p>
+<p>お前踊ってたらみんな逃げるけどな（笑）</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">Kenjiのキレキレダンス</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_g.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Gaku</p>
+  </div>
+  <div class="chat__bubble">
+<p>これ、旅先でダンスするKenji。</p>
+<p>現地人ともダンスマッチするよな？</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_kj.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Kenji</p>
+  </div>
+  <div class="chat__bubble">
+<p>まあだいたいどこの国でもダンスバトル</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>キレキレですね！</p>
+<p>これは周りに人が集まるはず！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/190826_icon_tk.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Takuya</p>
+  </div>
+  <div class="chat__bubble">
+<p>前回もお話しましたけど、「馬ッ鹿パッカーズ」はダンスもしかり、遊びも旅も仕事も“桁違い”を目指してるんです。</p>
+<p>中途半端な奴らの、中途半端なパーティー軍団って思われたくない、それが僕らのプライドです!!</p>
+  </div>
+</div>
+</div>
+<p>本気で旅に向き合い、肉体に向き合い、友に向き合う……それは“全力で人生全うしている”とも言える。</p>
+<p>旅先で彼らの周りに人が集まるのは、馬ッ鹿パッカーズのそんな“心意気”が言葉を超えて伝わるからだと思えてならない。</p>
+<p>To be continued……</p>
+<h2 class="post-heading">——「馬ッ鹿パッカーズ」All Members’ Profiles——</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190729-IMG_2382-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Kenji</p>
+<p>職業：エンターテイナー</p>
+<p>出身：大阪</p>
+<p>現在地：東京</p>
+<p>年齢：34</p>
+<p>人種：日本×韓国×コロンビア大阪出身。</p>
+<p>ダンサーを経て、モデルのキャリアをスタート。東京をベースキャンプに、果ては南アフリカまで”世界は庭”をテーマにborderless に戦うファッションモデル。テキーラと音楽があれば、何処でも自分の庭に変えてしまう屈強なソウルの持ち主。</p>
+<p>#トルソー呉山</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190909_prof_g.jpg.avif" alt="" loading="lazy"></figure>
+<p>Gaku</p>
+<p>拠点：東京、ソウル</p>
+<p>仕事：経営者</p>
+<p>年齢：29</p>
+<p>人種：日本&amp;台湾</p>
+<p>4ヶ国語を適当に操り、強烈なハッピースマイルで誰をも魅了する。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image12-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Tai</p>
+<p>拠点：Okinawa</p>
+<p>仕事：パーソナルジムオーナー</p>
+<p>年齢：29</p>
+<p>人種：Canadian Japanese mix</p>
+<p>幼いころは新潟で育ち、中学、高校はカナダで過ごす。19歳で東京に、そこでパーソナルトレーナーの仕事に惚れ、雪国育ちとのこともあり海と太陽が魅力的な憧れの沖縄で今はパーソナルジムを経営している。旅好き、海好き、太陽好き</p>
+<p>#sunshineboy</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_20190321_074016_963-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Takuya</p>
+<p>拠点：現在香港</p>
+<p>仕事：モデル</p>
+<p>年齢：29</p>
+<p>人種：日本</p>
+<p>アジアとヨーロッパを飛び回り活動するファッションモデル。あくまで自重のみにこだわるトレーニング、”ストリートワークアウト”を極めつつ、ヨガや格闘技を嗜む生物兵器</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-5A12483A-ECA4-4D4D-A70F-A8239F2BD7671-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Sela</p>
+<p>拠点：フィンランド</p>
+<p>仕事：？？</p>
+<p>年齢：32</p>
+<p>人種：Eurasian 日本人(半分イギリス)</p>
+<p>育ちは京都、 日本での高校卒業後 国外を放浪、2014年にフィンランドに惚れ込み 現在北欧ライフを家族と一緒に満喫している。旅好き、コーヒー好き。コーヒーは夏でもつねにhotしか飲まない。</p>
+<p>#BlackCoffeeOnly</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_7788-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Setsu</p>
+<p>拠点：Osaka</p>
+<p>仕事：会社員</p>
+<p>年齢：35</p>
+<p>人種：Eurasian- 日本人(半分イギリス)</p>
+<p>育ちは京都、Sela の兄、陸上自衛隊、寿司chef, model 活動を経て、現在大阪に在住、ヨガを勉強中。そしてヨガを広める活動をしている。休暇を利用しては旅に出るフローター</p>
+<p>#mondaytosunday</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image13-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Kaiki</p>
+<p>拠点：横浜</p>
+<p>仕事：アパレル</p>
+<p>年齢：29</p>
+<p>人種：人間と魚のハーフ</p>
+<p>横浜で産まれ、西海岸に憧れ18歳で渡米。帰国後、ファッションブランドにて多様なライフスタイルを提供中。サーフィン好き。休日はスローなビーチライフを送る。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2406-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Yukihide</p>
+<p>拠点：東京、香川</p>
+<p>仕事：八百屋、ファッションモデル</p>
+<p>年齢：27</p>
+<p>人種：日本人</p>
+<p>香川県観音寺市生まれうどん育ち。高卒後上京し、ファッションモデルとして国内外のコレクションをウロウロする。2018年より家業の八百屋業も並行して勉強中。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_hayato.jpg.avif" alt="" loading="lazy"></figure>
+<p>Hayato</p>
+<p>拠点:アムステルダム</p>
+<p>仕事:ラーメン屋さん</p>
+<p>年齢:30歳</p>
+<p>人種:日本人</p>
+<p>東京で5年間バリスタをした後、アムステルダムに移住。</p>
+<p>現在はアムステルダムの人気のラーメン屋さん</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_footer.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/09/190909_title.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190909_1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_3.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_4.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_5.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_6.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_7.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_8.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_9.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_footer.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190912_12.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_title.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_3.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_4.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_5.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_6.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_7.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_8.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_9.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190909_footer.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/09/190912_12.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../column.html">#COLUMN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20190828-sakigake-otokotabi-2.html"><span class="pager__dir">PREV</span><span class="pager__title">Vol.2　俺たちが旅に出る理由</span></a>
+  <a class="pager__back" href="../column.html">COLUMN 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20190920-sakigake-otokotabi-4.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vol.4 旅の必需品</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20200703-life-is-a-journey-22.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/20200623_03_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-03">2020.07.03</time></p><h3 class="piece__title">LIFE IS A JOURNEY #022</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200702-life-is-a-journey-21.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_02_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-02">2020.07.02</time></p><h3 class="piece__title">LIFE IS A JOURNEY #021</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200701-life-is-a-journey-020.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-01">2020.07.01</time></p><h3 class="piece__title">LIFE IS A JOURNEY #020</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20190910-sakigake-otokotabi-3.html">A案</a>
+  <a href="../../b/posts/20190910-sakigake-otokotabi-3.html" aria-current="page">B案</a>
+  <a href="../../../2019/09/10/sakigake-otokotabi-3/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

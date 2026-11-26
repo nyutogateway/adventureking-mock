@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TELA-C | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2017/06/INFINITY-16-TELA-C.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">TELA-C</h1>
+    <p class="post-hero__sub">INFINITY 16</p>
+    <p class="post-hero__date"><time datetime="2017-06-09">2017.06.09</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2017%2F06%2F09%2Finfinity-16-tela-c%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2017%2F06%2F09%2Finfinity-16-tela-c%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q昨年から今年にかけて、たくさんの変化がありましたよね。まずは昨年４月の会社設立、秋にはNYとジャマイカでの楽曲製作、そしてその集大成がこのアルバム「16 BANG BANG」といったところでしょうか。</p>
+<p>Aそうかも知れないですね。これはレゲエ独特の「ワン・ウェイ」というスタイルで、同じトラック、同じリズムで違うアーティストが歌っていくものなんです。アーティストが違うからもちろん歌詞もメロディーもノリも異なっていて、それぞれの曲に音のアレンジを加えているので、違う曲に聴こえたりもするんです。そういう面白味をみなさんに味わえていただけたらと思っています。CDの発売はこれから（発売日は5月3日。インタビューは5月1日に敢行した）なんですけど3月31日に配信して、iTunesのレゲエチャートで1位をとることができてまずは一安心です。</p>
+<p>QHAN-KUNやSHOCK EYEさんなど、フィーチャリングも豪華ですよね。</p>
+<p>Aそうですね。自身の会社設立後の初めてのアルバムということで“全て自分たちで創った”という意味で非常に感慨深いものがあります。今まではメジャーの事務所に所属していたので、音づくりだけに専念していればよかったのですが、今回は音源だけじゃなくて、PhotoshopやIllustratorも勉強し、デザインも自分でやりました。この1年はCDがどうやって作られて、どうやって流通されてるのかという事をより理解し、経験値として身に積むことができましたね。</p>
+<p>Qデザインも音楽も…クリエイティブって全部繋がりますからね。</p>
+<p>Aそうなんですよね。音だけじゃなくデザインもメッセージを伝える上で大事なので、ちゃんと自分の手でやりました。自分の会社だからこそ、たくさん試行錯誤できるし、好き放題やれますからね。（笑）</p>
+<p>Qダメだったらダメで自分で責任とるし、良かったら良かったで「ほらね！」ってなるし。</p>
+<p>Aそうなんですよ。人に任せて失敗するほど嫌なことはないから。人に任せて後悔するくらいなら自分でやったほうがいいなと思って。</p>
+<p>Qそれで一位を獲得されて、さすがです。</p>
+<p>A有難うございます。これはARTISTはもちろん、まわりのSTAFFがとても優秀なのでいい結果を残せました。まだまだスタート地点ですが、最初から最後まで自分たちで動いて獲得したという達成感が今までとは一味違いました。もちろん今までも結果を出した時は嬉しかったんですが、自分の会社でやれたのが本当に嬉しかったですね。もうスタッフとかにもすごい勢いでメシとか奢っちゃって（笑）。</p>
+<p>Qまさに自分と仲間で掴み取った一位ですもんね。</p>
+<p>A間違いないです。前はメジャーの事務所に任せていた部分が多かったので、宣伝などに大きな力がありました。なので、自分の会社でやる事自体がチャレンジでした。自分でやるリスクを負いながら、その中でどれだけ結果を残せるか。そこが一番ドキドキしていたところだったんです。</p>
+<p>Q今年のチャレンジというか、次の冒険は。</p>
+<p>Aまた武道館を目指します。前はメジャーで武道館まで行き、大きな達成感を得ました。そして自分の会社を持ち、次は今の仲間と武道館に行きたいですね。それが達成された時は、前回以上の達成感があると思うのでそこを味わいたい。スタッフもファンも含め、「お前らと一緒にここまできたんだぜ」ってね。</p>
+<p>Qテラさんが音楽活動とか、創作活動を通して人に伝えたいことはなんですか。</p>
+<p>A夢のある人の力になるような、なかなか踏み出せない人が一歩踏み出せるような、そんな音を残して行きたいですね。あと、今まで自分が大変だった時に助けてくれたり、支えてくれた人達の事をよく覚えてて、その恩を返していきたいです。十代の頃、お金がない時に先輩に牛丼を奢ってもらった事がありました。自分が苦労してる時に助けてもらった事って今でも覚えてるんですよね。自分がしてもらった分、音楽でそれを返したいです。自分の周りにレゲエはもちろん、音楽で頑張ってる若い奴が多いんです。そいつらに牛丼奢って恩きせようとかそういうのじゃんないんだけど。（笑）自分が昔そうだったからですかね。あと、月並みですが親への恩返しですかね。生きてるうちにではなく、元気なうちに何かを返せたらいいなって思いますね。</p>
+<p>Q今テラさんの周りはすごくいいエネルギーがいっぱいある感じがしますね。純粋に面白いことをやっていきたいっていう気持ちに集まってくれた仲間なので、今は無敵な気持ちですね。</p>
+<p>Aだから毎日がとても充実してるんですよね。そして、全ての事を全力でやっているから、失敗しても悔いはない。明日何があるか分からない、いつ死んでもいいという気持ちで、身の回りの物事をポジティブに捉えて、全力でやっていくのみ。そういう気持ちが以前よりも強くなりました。</p>
+<p>2017.5.3 Release!!!</p>
+<p>「無限十六 -16 BANG BANG-」</p>
+<p>01. Anthem (feat. TELA-C) / INFINITY16</p>
+<p>02. Raggamuffin Pt.2 (feat. HAN-KUN from 湘南乃風) / INFINITY16</p>
+<p>03. Dead In Ya!!! (feat. SHOCK EYE from 湘南乃風) / INFINITY16</p>
+<p>04. 人生双六 (feat. THE SPEAKERS) / INFINITY16</p>
+<p>05. ワンモアタイム (feat. MUNEHIRO) / INFINITY16</p>
+<p>06. 直角ガンフィンガー (feat. CHOP STICK) / INFINITY16</p>
+<p>07. Eyes On Me (feat. MIKO) / INFINITY16</p>
+<p>08. Bang! Bang! Bang! (feat. MICKY RICH) / INFINITY16</p>
+<p>09. オレラガヤラネバ！！ (feat. KENTY GROSS) / INFINITY16</p>
+<p>10. どんなんなん？！ (feat. TOMY BORDER) / INFINITY16</p>
+<p>11. ポンコツマシーン (feat. 貫太郎) / INFINITY16</p>
+<p>12. 邪魔以下 (feat. SILVER BUCK) / INFINITY16</p>
+<p>13. BULLET BANG BANG VERSION / INFINITY16</p>
+<p>14. MIX BANG BANG</p>
+<p>ダウンロード、ストリーミングは下記のサイトで絶賛配信中！！</p>
+<p>《ダウンロード》</p>
+<p>・iTunes</p>
+<p>・REGGAEZION</p>
+<p>・Google Play Music</p>
+<p>・レコチョク</p>
+<p>《ストリーミング》</p>
+<p>・Apple Music</p>
+<p>・Google Play Music</p>
+<p>・レコチョク</p>
+<p>・LINE MUSIC</p>
+<p>・KKBOX</p>
+<p>・Spotify</p>
+<p>・AWA</p>
+<p>INFINITY16がプロデュースする”無限十六”シリーズ。</p>
+<p>このシリーズ最新作”16 BANG BANG”が、音楽革命を起こすべく立ち上がったBUDY BYE RECORDSより先行配信が決定！</p>
+<p>REGGAE界のみならずJ-POP界の革命児“INFINITY16”。</p>
+<p>本作品は、古き良き時代のREGGAEを現代風にアレンジし、</p>
+<p>新しいものに生まれ変わったBRAND NEW REGGAEを楽しめるCOMPILATON ALBUMとなっている。</p>
+<p>さらに “BANG BANG” という言葉をキーワードに、INFINITY16の元に集結した豪華ARTIST達が歌をのせ、</p>
+<p>全曲とも個性あるものに仕上がっている。</p>
+<p>さらに、VERSION（INSTRUMENTAL) も収録され、自作の曲制作やREMIXなど、その行き先は無限大の可能性を秘めている。</p>
+<p>新たなMOVEMENTを起こすべく、INFINITY16が世に放つ無限十六シリーズ。</p>
+<p>NEXT LEVELに向かうINFINITY16の動きには要注目！！！</p>
+<p>MUGEN JUROKU is a series of various artists compilation albums released by BUDY BYE RECORDS.</p>
+<p>Each volume of the series features tracks from multiple artists recorded over one or two reggae or dancehall riddims produced by INFINITY16.</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20170609-yamato.html"><span class="pager__dir">PREV</span><span class="pager__title">YAMATO</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20170703-kohki-hasei.html"><span class="pager__dir">NEXT</span><span class="pager__title">-KOHKI HASEI-</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20170609-infinity-16-tela-c.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20170609-infinity-16-tela-c.html">B案</a>
+  <a href="../../../2017/06/09/infinity-16-tela-c/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feel Its Energy of Malta | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2020/03/20200303_header.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">TRAVEL</p>
+    <h1 class="post-hero__title">Feel Its Energy of Malta</h1>
+    <p class="post-hero__sub">～俳優・窪塚洋介、マルタを感じる旅～</p>
+    <p class="post-hero__date"><time datetime="2020-03-12">2020.03.12</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2020%2F03%2F12%2Fmalta-2%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2020%2F03%2F12%2Fmalta-2%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Starring: Yosuke Kubozuka</p>
+<p>Text: Makiko Yamamoto</p>
+<p>Video: Yuki Tanzawa</p>
+<p>Photo: Takeshi Hirabayashi</p>
+<p>Cooperation: Malta Tourism Authority, Qatar Airways</p>
+<h2 class="post-heading">Feel Its Energy of Malta ～俳優・窪塚洋介、マルタを感じる旅～</h2>
+<p>地中海のおよそ中心、イタリア・シチリアの南に浮かぶ島国、マルタ。</p>
+<p>その地理的要因から、アフリカとヨーロッパの中継地点として、共和制ローマ時代には地中海貿易で栄えた。また戦略的、経済的要因から16世紀にはオスマン帝国に18世紀にはナポレオン率いるフランスの占領下に、さらに19世紀には英国領となりイギリスに統治されるという独特な歴史背景をもっている。</p>
+<p>1964年英国連邦国家に一国としてイギリスから独立、共和制を導入し、現在のマルタ共和国になったのは今からおよそ50年弱前の1974年。</p>
+<p>経済圏としての独立したマルタの歴史は浅いといえるが、ここマルタには、遺跡編でも記述したように超古代文明の遺跡が遺されている他、中世以降のヨーロッパの歴史を感じる建造物や、唯一無二の美しい自然など様々な魅力が凝縮されているのだ。</p>
+<p>一度訪れるとまた足を運びたくなる国、マルタの冒険をいざ始めよう。</p>
+<h2 class="post-heading">Valletta</h2>
+<h2 class="post-heading">首都ヴァレッタ</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200306_01.jpg.avif" alt="" loading="lazy"></figure>
+<p>街全体が世界遺産であり、マルタの首都ヴァレッタ。街が要塞としての機能を持つこの街は、オスマントルコ軍との戦いを踏まえ、難攻不落の都市になるよう緻密な計画のもとに作られた。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_02.jpg.avif" alt="" loading="lazy"></figure>
+<p>1565年にオスマン帝国からの防衛に成功した聖ヨハネ騎士団(のちのマルタ騎士団)の総長、ジャン・パリゾ・ド・ラ・ヴァレットの名を冠したこの街は、度重なる世界大戦の傷痕は多々あるものの、当時の絢爛さを思わせるバロック様式の美しい建物や騎士たちが住んでいた邸宅なども数多くのこっており、ふらり街を彷徨えば、ちょっとしたタイムトラベル気分に包まれる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_03.jpg.avif" alt="" loading="lazy"></figure>
+<p>首都というだけあり、煌めきと賑わいに満ちているヴァレッタは、かつてのイギリス首相ベンジャミン・ディズレーリが「紳士によって紳士のために造られた町」と表したように、気品と誇りが漂う上品な街並みで旅人たちを迎え入れる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_04.jpg.avif" alt="" loading="lazy"></figure>
+<p>目抜き通りからたくさんの路地が走るヴァレッタの街。時間の許す限り自分の足で歩いて土地を感じたい。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_05.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタで良く見かけるもの、そして現在マルタを訪れた人が必ず写真を撮るスポット、電話ボックス。公衆電話自体懐かしいが…</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_06.jpg.avif" alt="" loading="lazy"></figure>
+<p>実はこちら、昔懐かしいイギリス風のキュートな電話ボックス。現在もイギリス連邦に加盟しているマルタでは、街の至るところでイギリスの風が感じられる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_07.jpg.avif" alt="" loading="lazy"></figure>
+<p>一通り街を散策した後は、ヴァレッタで最も神聖な土地の一つ、聖ヨハネ大聖堂へ。</p>
+<h2 class="post-heading">St John’s Co-Cathedral</h2>
+<h2 class="post-heading">聖ヨハネ大聖堂</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_09.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ建築に欠かせない蜂蜜色のライムストーンで作られた聖ヨハネ大聖堂。一歩足を踏み入れれば、黄金色に輝く豪華絢爛な空間が旅人を包み込む。まさにヴァレッタのハイライトといえよう。</p>
+<p>会堂下には今もマルタ騎士たちの遺骨が眠っており、床にある大理石でできた墓石には彼らの似姿とともにその紋章が彫られている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_10.jpg.avif" alt="" loading="lazy"></figure>
+<p>両サイドに4つずつ設けられた礼拝堂は、騎士団を構成した8つの地域の騎士館となっており、8つの言語でそれぞれの守護聖人に献堂されているという。</p>
+<p>当時、マルタ騎士団がどれだけこのマルタで重要視されていたか……この聖ヨハネ大聖堂の豪華さをみてお分かりいただけるだろう。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_11.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここに来たら必ずみておきたい芸術品がある。</p>
+<p>16世紀〜17世紀にかけて活躍した画家、カラヴァッジョの絵画だ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_12.jpg.avif" alt="" loading="lazy"></figure>
+<p>イタリア・ミラノ生まれの彼は“光と陰の明暗”を描く天才画家としてイタリアで成功してたのだが、同時に彼の人生も“光と陰”に支配されていたことも付け加えておこう。</p>
+<p>直情的な性格が災いし、喧嘩や口論に明け暮れる日々を送っていたが、ある日ローマで乱闘を起こし、若者を殺害。ローマを追われた彼はマルタ騎士団を頼りマルタに来島し「聖ヨハネの斬首」を仕上げ、騎士団の身分になるが、同僚の騎士と争い、地下牢に幽閉されてしまうのだ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_13.jpg.avif" alt="" loading="lazy"></figure>
+<p>後に彼はマルタを脱出し、再びローマを目指すが旅の途中で病にかかり39歳という短い一生を終えた。</p>
+<h2 class="post-heading">Silent City Mdina</h2>
+<h2 class="post-heading">古都イムディーナ</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_14.jpg.avif" alt="" loading="lazy"></figure>
+<p>ヴァレッタが首都になる以前、ここイムディーナがマルタの首都として栄え、貴族や職人をはじめ多くの人々がこの街で生活をしていたが、首都の移動に伴い、賑わいが去ったこの街は、 “Silent City(静かな街)”と呼ばれるようになる。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_15.jpg.avif" alt="" loading="lazy"></figure>
+<p>アラビア語で「城壁の町」を意味するイムディーナはその名の通り淡い色のライムストーンでできた外壁によってぐるりと囲まれており、3カ所ある門からのみ通行が可能。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_16.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_17.jpg.avif" alt="" loading="lazy"></figure>
+<p>中世の繁栄の跡を色濃く残すイムディーナの悠久の美を求めて、世界中から観光客が訪れ、現在マルタの観光では欠かせない場所となっている。</p>
+<p>イムディーナで必ず訪れたい場所、それは聖パウロ大聖堂。シンプルな外観とは趣を異にする荘厳な内装に格式の高さを感じずにはいられない。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_18.jpg.avif" alt="" loading="lazy"></figure>
+<p>イムディーナで必ず訪れたい場所、それは聖パウロ大聖堂。シンプルな外観とは趣を異にする荘厳な内装に格式の高さを感じずにはいられない。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_19.jpg.avif" alt="" loading="lazy"></figure>
+<p>この教会は4世紀頃に司祭聖パブリウスの家の跡地に建てられた小さな聖堂が原型であり、現在の建物は大地震によって倒壊した後の18世紀初頭に再建されたものだという。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_20.jpg.avif" alt="" loading="lazy"></figure>
+<p>この床下にも騎士や貴族、聖職者たちが眠っており、教会の床にはその墓石がずらりと並んでいる。訪れた際はぜひ彼らにも敬意を表したいものである。</p>
+<p>古都を後にし、港町マルサシュロックへ。</p>
+<h2 class="post-heading">Marsaxlokk</h2>
+<h2 class="post-heading">マルサシュロック</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_21.jpg.avif" alt="" loading="lazy"></figure>
+<p>車を走らせマルタ島南東部へ。幹線から脇道に入り、石垣に囲まれた畦道を埃を立てて駆け抜ける。窓から吹き込む乾いた空気に潮の薫りが混ざりはじめた……海が近い。</p>
+<p>「車はここまで」ドライバーに促され駐車場からつづく細い道を抜けると、目の前に港町が広がった。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_22.jpg.avif" alt="" loading="lazy"></figure>
+<p>広い空とエメラルドに輝く地中海ブルーの海、カラフルな漁船が視界を埋め尽くす。</p>
+<p>マルタ語で、マルサは「港」、シュロックは「南」という意味をもつマルタ最大の漁村・マルサシュロック。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_28.jpg.avif" alt="" loading="lazy"></figure>
+<p>この晴れ晴れとした深い入り江を誇るマルサシュロックはマルタの歴史上数々の重要なドラマの舞台となってきた。</p>
+<p>大包囲戦初戦、オスマントルコ軍の侵略はマルサシュロックから始まり、また18世紀にナポレオン率いるフランス軍がエジプトを攻略する際マルタに上陸した港の一つだった。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_02.jpg.avif" alt="" loading="lazy"></figure>
+<p>かと思えば、近年ではジョージ・ブッシュ大統領とゴルバチョフ書記長が冷戦の終結を宣言した「マルタ会談」が行われたのもこの港町沿岸だったりする。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_27.jpg.avif" alt="" loading="lazy"></figure>
+<p>そんな重苦しい歴史的背景を感じさせない、穏やかな潮風と燦々と照りつける太陽。</p>
+<p>開放感を全身で味わう。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_29.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルサシュロックには地中海の海の幸を求めてたくさんの人々が訪れる。海を臨む通り沿いにはずらりとレストランが立ち並び、客はテラス席で太陽を浴びながらシーフードに舌鼓を打つのが常だ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_30_2.jpg.avif" alt="" loading="lazy"></figure>
+<p>日曜になると海沿いにマーケットが開かれ、採れたての魚介類はもちろん、地元の農家たちが手作りしたジャムや民芸品を販売する。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_31.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_32.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">Beautiful Landscape in Gozo</h2>
+<h2 class="post-heading">ゴゾ島の絶景</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_33.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ島からフェリーで30分、カスティーリャ語(スペイン語の一つ)で“喜び”を意味する小さな島、ゴゾ島に到着する。</p>
+<p>この島の魅力は古き良きマルタの魅力が数多く残っていることではないだろうか。</p>
+<p>ここ、ドウェイラ湾の壮大な景観もその一つ。</p>
+<p>長年の風と波により、表層の柔らかい部分が削り取られ、このように美しい地形が姿を表わしたのだ。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_34.jpg.avif" alt="" loading="lazy"></figure>
+<p>空の色を反射してグリーンやブルーへと色を変える宝石のような水面とユニークな地形……地球の神秘に触れたような気持ちになる。</p>
+<p>足元に視線を落とすと、岩に埋まった化石のようなものが目についた。</p>
+<p>訊けばこれは、遠い昔マルタが海の底にあった時代のウニの化石だという。</p>
+<p>そう、マルタは人類の歴史が始まる遥か昔は海の底にあった。それが地球の大規模な地殻変動により、アフリカ大陸に押し上げられるようにして現在のマルタ島がひょっこり顔を出したというわけだ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_03.jpg.avif" alt="" loading="lazy"></figure>
+<p>太古の生物とこんな場所で出会うことができるなんて！</p>
+<p>海底だった頃の大地を想像する……。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_04.jpg.avif" alt="" loading="lazy"></figure>
+<p>“絶景”だけならインターネットですぐに手に入る。</p>
+<p>でもこうして土地を訪れ、触れて踏みしめて、手がかりを探す。</p>
+<p>それが「旅」ってものなんだと、旅を重ねれば重ねるほど、自然と気がついてくるんだ。</p>
+<p>神の采配か、はたまた宇宙の法則か。</p>
+<p>45億歳の“奇跡の地球”は数々の大きな変動を経て今の僕らを抱えている。</p>
+<p>桁は違えど、まるで人の一生みたいだ。</p>
+<p>どんな困難があっても、生き続けることできっと光は見えてくるはず。</p>
+<p>そんなことを考えながら、次なる奇跡を求めて旅を進めよう。</p>
+<h2 class="post-heading">Mosta Dome</h2>
+<h2 class="post-heading">奇跡のドーム</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_36.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ島の中心部の街、モスタ。アラビア語で「真ん中」を意味する「ムスタ」が語源と言われている。</p>
+<p>この地域には熱心なキリスト教徒が多く、16世紀半ばにはおよそ116世帯に対し12もの礼拝堂が建っていたほど。19世紀にマルタ人建築家によって建てられたモスタドームは、支柱のないドーム型の教会としてはヴァティカンのサンピエトロ大聖堂、ロンドンのセントポール大聖堂について3番目の大きさを誇る。</p>
+<p>さて、なぜ「奇跡のドーム」と言われるのか。</p>
+<p>マルタは第二次大戦時3000回以上もの爆撃を受け、それはここモスタも例外ではなかった。</p>
+<p>1942年4月9日、ドイツ軍によって落とされた爆弾がモスタドームに直撃、当時ちょうどミサの最中だったが、爆弾は天井を突き破り建物内へ、不発に終わったのだ。</p>
+<p>その場にいた300人全員が無傷だったことから、人はこれを「モスタの奇跡」と呼ぶようになったのだという。</p>
+<p>マルタにはもう一つ、奇跡の教会がある。</p>
+<p>そこでは磁場の関係か、数々の奇跡が生まれているのだとか。</p>
+<p>フェリーに乗ってゴゾ島へ。</p>
+<h2 class="post-heading">Ta’ Pinu Sanctuary</h2>
+<h2 class="post-heading">タ・ピーヌ教会</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_37.jpg.avif" alt="" loading="lazy"></figure>
+<p>広大な畑地帯にポツンと建つ教会、タピーヌ教会。1833年、教会の近くを通った農婦が聖母の声を聞いたことにより建てられ、ここにお祈りに来る人々の病気を治したことから「奇跡の教会」、マルタのパワースポットとして知られるようになった。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_38.jpg.avif" alt="" loading="lazy"></figure>
+<p>教会の中にはたくさんの感謝の手紙が展示されており、今も奇跡を求めてたくさんの人が祈りを捧げに訪れる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_39.jpg.avif" alt="" loading="lazy"></figure>
+<p>ところが、地元のガイドの話によると、奇跡はそれだけではないようだ。</p>
+<p>ここに住んでいた貧しい農夫もまた特別な力を持っていたようで、病気の治癒や予知などにおいて地元の人々を助けていたそうだ。</p>
+<p>彼は十数年前にこの世を去ったが、タピーヌ教会前の広場には彼の銅像があり、彼に実際に治してもらった人たちがお礼参りにくるのだという。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_40.jpg.avif" alt="" loading="lazy"></figure>
+<p>数々の奇跡を生み出す土地……それはもはやこの教会というより、ここの磁場、エネルギーがそうさせていると思えてならない。</p>
+<h2 class="post-heading">The Citadel</h2>
+<h2 class="post-heading">チタデル</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_41.jpg.avif" alt="" loading="lazy"></figure>
+<p>ゴゾ島の中心部、島を見渡す高台に建っている大要塞・チタデル。</p>
+<p>地中海の要衝という立地から、1551年、多くの島民が奴隷として海賊に連れ去られるなど、ゴゾ島は度重なる海賊被害に遭ってきた。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200306_05.jpg.avif" alt="" loading="lazy"></figure>
+<p>島を360度見渡すことができるチタデルは、海賊に襲われた際の避難、攻防の場所としての役割を果たしていたという。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_06.jpg.avif" alt="" loading="lazy"></figure>
+<p>要塞の中にはゴゾ大聖堂が聳える。赤とゴールドの煌びやかな装飾が美しく、また天井がドーム状に見えるように騙し絵が施されていることでも有名だ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_07.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">MALTA the Great Tresure of Europe</h2>
+<h2 class="post-heading">ヨーロッパの至宝、マルタ</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_45_2.jpg.avif" alt="" loading="lazy"></figure>
+<p>美しい自然、超古代文明、騎士の誇り、中世の芸術、豊かな食文化、被統治の歴史……あらゆる側面が内包された奥深い国、マルタ。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200303_46_2.jpg.avif" alt="" loading="lazy"></figure>
+<p>その地理的条件故、様々な文化が交差し溶け合ってきた希有な国だ。</p>
+<p>市街から一歩足を踏み出せば、青々とした草原や、ゴツゴツした岩場や、乾燥した平野が僕らを迎え入れる。</p>
+<p>昔の人々と同じ光景を目前にしている……そう感じる瞬間に度々出会う。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_47_2.jpg.avif" alt="" loading="lazy"></figure>
+<p>流れる時の中で、マルタは、時代ごとのゆらめきをおおらかに受け容れ、今に遺している。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_48.jpg.avif" alt="" loading="lazy"></figure>
+<p>そんなマルタの寛容さが、地中海屈指の観光地でありながら、どこか静寂さを偲ばせる理由の一つなのではないだろうか。</p>
+<p>時代を超えて、訪れる者を魅了しつづけるマルタ。ヨーロッパの至宝という名にふさわしい場所だといえよう。</p>
+<p>MALTA 観光編 ～完～</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_49.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/03/20200303_header.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/03/20200306_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_09.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_12.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_13.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_14.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_15.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_16.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_17.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_18.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_19.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_20.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_21.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_22.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_28.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_27.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_29.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_30_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_31.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_32.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_33.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_34.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_36.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_37.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_38.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_39.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_40.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_41.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_45_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_46_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_47_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_48.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_49.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_header.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_09.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_12.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_13.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_14.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_15.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_16.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_17.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_18.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_19.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_20.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_21.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_22.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_28.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_27.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_29.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_30_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_31.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_32.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_33.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_34.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_36.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_37.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_38.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_39.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_40.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_41.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200306_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_45_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_46_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_47_2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_48.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/03/20200303_49.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#TRAVEL</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20200303-malta.html"><span class="pager__dir">PREV</span><span class="pager__title">Super Ancient Civilization of Malta</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20200714-adventure-japan-01.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vol.１ </span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20200312-malta-2.html">A案</a>
+  <a href="../../b/posts/20200312-malta-2.html" aria-current="page">B案</a>
+  <a href="../../../2020/03/12/malta-2/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

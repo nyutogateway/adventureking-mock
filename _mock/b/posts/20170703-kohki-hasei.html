@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>-KOHKI HASEI- | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2017/07/2b1479a31d9b44a3fc76a2c181fb8e54-1.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">-KOHKI HASEI-</h1>
+    <p class="post-hero__sub">虚静恬淡な冒険野郎</p>
+    <p class="post-hero__date"><time datetime="2017-07-03">2017.07.03</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2017%2F07%2F03%2F%E8%99%9A%E9%9D%99%E6%81%AC%E6%B7%A1%E3%81%AA%E5%86%92%E9%99%BA%E9%87%8E%E9%83%8E-kohki-hasei%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2017%2F07%2F03%2F%E8%99%9A%E9%9D%99%E6%81%AC%E6%B7%A1%E3%81%AA%E5%86%92%E9%99%BA%E9%87%8E%E9%83%8E-kohki-hasei%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q映画『ブランカとギター弾き』はフィリピンのスラムを舞台とした映画ですよね。拝見しましたが感動して最後ウルッとしてしまいました。スラムという場所にも関わらずとても美しいなと…心の清らかさが画面を通してにじみ出ているというか。</p>
+<p>Aそうですね。主人公の少女とおじいさん以外は全て現地でキャスティングしたので、あそこに出てくるキャストは本当にスラムの子どもたちなんですよ。でも僕の脚本と同じ背景を持っている子がいたりと、今回の作品には偶然がたくさん重なりました。主人公のおじいさんの本当の人生も脚本とすごく似ていて。奇跡的ですよね。書いた事とピーターさんの人生が似てたというか。彼は今回が演技が初めてで演技のワークショップをやっていたときに、話す機会があって。そこで彼の人生を聞いたとき、僕の脚本と一致している部分が多かったんです。書いたことが実話になっちゃったというか。</p>
+<p>Q偶然、必然というか。</p>
+<p>A結構そういうことってあるんです。前の短編の時もそうだったんですけど、そういうことが結構ある。</p>
+<p>脚本を紙に起こして、それを映画化するとき、映画って複数の人が集まってやるんですよね。照明だったりカメラマンだったり、それぞれの“現在進行形のライフ”たちが、脚本という“想像の物語”を作っていくわけで、それが時折クロスするんですよね。だからこそ面白いし、気をつけなきゃなって。</p>
+<p>映画館ってスクリーンが光を反射して物を映し出すんですけど、その構造って僕らの目に近いんです。</p>
+<p>Qというと？</p>
+<p>Aコンピューターとかテレビって発光なんですよね。でも人間の目は、光の反射を見てモノを捉えているんです。映画館はそれと同じような構造。だから現実に近いというか。その分、映画を製作している途中にあった“何か”が観ている人の中にひゅっと入りやすいんですよね。それを分かった上で僕は映画を作っていきたいなと。</p>
+<p>Qなるほど！そういう視点で物事を考えたことがなかったので、非常に興味深いです。興味深いといえば、長谷井さんは海外の経験が長いですよね。セルビアにもいらしたとか。冒険お好きなんですね。</p>
+<p>Aよく言っていただけるとそうかな。悪く言うとフラフラしてるというか(笑)。</p>
+<p>Q独自の道を切り拓かれていますよね。ときに、不安を感じることはありますか。</p>
+<p>A不安…。良い意味で不安は使う時はあるし、悪い意味で不安が来ることもあるけれど、そういう時は落ち着くようにしていますね。</p>
+<p>ずっとテレビを持たない生活だったんですけど、1年くらい前にテレビを持ち始めて、そこでテレビや、インターネットのニュースのなかに不安要素をいっぱいみつけてしまいますよね。購買させるために“不安にさせる”宣伝もいっぱいあるだろうし、そういうものとかはなるべく自分に入れないようにしてるかな。</p>
+<p>Q大半の人が気がつかないそういう部分に“気がつく”というのは、やはり旅をいっぱいしてるからこそ、自分の判断基準があるというか、そんな感じがしますね。</p>
+<p>Aそれはいっぱいあると思う。旅で視点が広がるというか。一つだけで解決しようとしていたことが「いや、こっちからもいけるじゃん」って多角的に見えるようになるし、色んな考え方ができるようになりましたよね。</p>
+<p>Q分かります。その方がもっと生きやすくなると思いますね。</p>
+<p>Aそうだよね。楽になる。楽という言葉が正しいかはわからないけどね。僕の映画の題材って「貧困」なんです。「路上で生活している子供はなんて可哀想なんだろう」という切り口の人の見方に疑問を呈したい。</p>
+<p>そういう人たちは「自分は可哀想じゃない」ということを前提に置いて「あの子たちは可哀想ね」と思っているんです。でもどうして“自分を可哀想”だと思わないのか。それは、「自分は満ち足りた世界にいるから」なのだろうか。</p>
+<p>では一体“満ち足りた世界”とはなにか…。</p>
+<p>物に溢れた世界って、つまり消費経済の渦にどっぷり巻き込まれているっていうことなんです。でもその現実から目を背けて、「私達は満たされた場所にいる」と思い込む。そして、何も持っていない人たちを“可哀想”ってジャッジしちゃう。</p>
+<p>僕はその考え方は絶対違うと思っているんです。一般的に貧困と言われる“可哀想な彼ら”の世界に入って初めて見える世界があってそれは決して“可哀想”ではないんです。</p>
+<p>その事実を政治や社会が無視してしまっている。それは自分たちにとってその世界を見る必要性はないわけで、「誰が困っていようと自分がハッピーだったら良い」そういう考え方になってしまっているんですね。</p>
+<p>遡れば、そんな“社会”も最初は“男と女”で始まり、そこに子供が産まれて家族になって、家族の集まりが町内会や町になって、それが市になって区になって、国という集まりになって、それが集まったのが世界になって地球になる。元を辿ればそこなんですよね。 　僕がスラムで見たものは、その過程というか“元”みたいなものを大事にしている姿だったんです。「それってとても大事なことじゃないかな」って疑問を呈したくて、シンプルなストーリーの裏にそれを潜ませたんです。なるべくシンプルにみんなに入ってきてもらって、その本質を感じて欲しかった。暖かい力と前向きな人と人とのつながりが一番大事なんだよねっていう。</p>
+<p>社会が発足してから経年につれ、どんどん人のつながりのない社会になってきていますよね。それは同時に、魂のつながりを感じないから平気で人を傷つけることができる社会にもなっていくんだと思う。</p>
+<p>例えば、戦争の映像などを観ていても、最近は爆弾なんかを遠隔操作をしてバーンってやっちゃう。でも、昔は人間同士が刀を合わせてっていう戦いだったでしょう。「人対人」の空気感がなくなってきている社会は、ほんとに残酷だしとても冷たく感じますね。</p>
+<p>Q本当に。恐ろしいです。</p>
+<p>Aそう。自分が映画を通してやれることって、こういう社会に対して一つずつ「大事なものってなんだっけ」と提案していくことだったりするんです。だから今回はストリートの子供たちの視点を借りて、小さな映画だけど表現させてもらいました。</p>
+<p>Q日々忙殺されていると、何が大事なのか、幸せとは何か…そういう基準が分からなくなってくる。お金も物も持って、友達も一見多いように見えるから幸せというわけじゃないですよね。それよりも、本当に信頼と愛情を持って思い合える人がたった一人でもいる方が余程幸せなんじゃないかと。</p>
+<p>Aそうですね。でも結局自分たちは何のために生きてるかって話だと思うんですけどね。</p>
+<p>Q何のためだと思いますか。</p>
+<p>“今を感じ合う”ということだと思いますけどね。</p>
+<p>Aどうなんだろう。でも、日本の政治家たちは、こういう貧困の世界に足を踏み入れて、ストリートの立場から世界を見たことがあるのかなって。貧困を目の当たりにしたとき、彼らはこの世界をどう思うだろうとか、疑問はありますよね。</p>
+<p>少し言い方は悪いけど、二世の政治家たちなんか特に、今まで良い暮らししかしてきてない人たちが国を動かしていると思うと怖い。政治家の人たちにはぜひ末端の人々の場所に立って社会を見て欲しいなってすごく思う。</p>
+<p>Qそしたらこういう政治にはなっていないでしょうね。</p>
+<p>A僕は意外と物を持っている人たちの方が不安そうな顔をしてるなってすごく感じる。</p>
+<p>Q分かります。</p>
+<p>A何も持っていない人たちって、そこに安心とか、信頼とか、人しかないから…でもそれが一番大事。「そこが一番大事じゃない？」って映画を通して伝えたかった。</p>
+<p>Q私、ジャマイカへ行った時にすごく感じたんですけど、みんな仕事もしないで、道に座ってレゲエを聴いておしゃべりして、お腹が空いたらそこにあるマンゴーを食べて…それがすごく幸せそうで。いつか住みたいと思いました。</p>
+<p>A僕もこの前ジャマイカに行ってましたよ。いいところだよね、カリブ海綺麗だしね。音楽は溢れてるしさ。</p>
+<p>Q貨幣制度がなくなったらいいなって。物々交換で生きていけるわけだし。</p>
+<p>Aいけると思う。必要のないものを作り続ける意味がどこにあるのかって思うんですよね。「もう新製品の炊飯ジャーいらなくない？」ってさっきもジョークで話していたんですよ。炊飯ジャーって性能が今もうマックスにきている（笑）。そこに新たな炊飯ジャーっているのかなって(笑)。でも企業は作り続ける。製品として成熟してしまっているものは、生産を止めて環境に優しくなった方がいいと思いますけどね。</p>
+<p>Q地球と調和しないとバランスがくずれますよね。</p>
+<p>Aそんな気がする。差別に関してもそう。フィリピンでも僕が撮っていた場所はすごく差別される場所だったんです。でもフィリピン自体、一時期日本のおじさん達が女の人を買いに行ってた時代もあったので、フィリピンの人達も差別されがちな時代もあった。でも、日本人もアメリカに行ったら、差別される。差別はキリが無いというか。</p>
+<p>Qキリがないですね。</p>
+<p>Aイギリス人はアメリカ人を差別するし。 　グルグルと蛇が自分の尻尾を追いかけてるみたいな感じで、白人黒人とかも未だにそういうのもあるわけだし。</p>
+<p>Q差別が高じると戦争の一端にもなりかねない。そういう差別意識を植え付けることで利益を得ている人もいる気がしますよね。</p>
+<p>Aいると思う。人種以外にも、男と女、既婚者とシングルとか、そういう分かりやすい区別があったほうが認識する側も楽なんだと思う。そこで分けてしまうことで、「それ以上深く追求する必要はないからオッケー」ってなっちゃうんじゃないかな。情報を自分なりに咀嚼する前に、そういった一般的な枠組みでの分類で認識してしまっている…今、あらゆることがそうなっている気がするんだ。もう少し丁寧に考えたら違う気づきがあるはずなんでしょうけれど。</p>
+<p>Q確かに。目の前の事象を既知とせず、常に新たな心で受け止めていきたいですね。そういうのを面倒くさがったら人生が灰色になりますね…。最後にADVENTURE KINGの読者にメッセージをお願いします。</p>
+<p>A色んな人がいるから、あんまりきついことも言えないけど、「波に乗ってください」と言いたいですね。人生にはいろんな波がくると思うからそれを上手く捉えていってほしい。常にいろんなことが起きるし、いろんな問題が起きて、いちいち悩む時間が良くなかったりする。一つ波を見つけたらそれにどんどん乗っていくことで違う何かが見えてくるはず。そこでやりたいと思える気持ちがあるなら、その波に乗ったほうがいいと思う。そうすればまた違う波がくるし、そしたらまた乗ればいい。その波がどういう波かは人それぞれ違うと思うけど、周りの人を大切にして、自分を大切にして…ね。</p>
+<p>Profile : 長谷井 宏紀　　 岡山県出身　映画監督・写真家。セルゲイ・ボドロフ監督「MONGOL」（ドイツ・カザフスタン・ロシア・モンゴル合作・米アカデミー賞外国語映画賞ノミネート作品）では映画スチール写真を担当し、2009年、フィリピンのストリートチルドレンとの出会いから生まれた短編映画「GODOG」では、エミール・クストリッツァ監督が主催するセルビアKustendorf International Film and Music Festival にてグランプリ（金の卵賞）を受賞。その後活動の拠点を旧ユーゴスラビア、セルビアに移し、ヨーロッパとフィリピンを中心に活動。フランス映画「Alice su payss‘e’merveille」ではエミール・クストリッツア監督と共演。2012年、短編映画「LUHA SADESYERTO（砂漠の涙）」（伊・独合作）をオールフィリピンロケにて完成させた。2015年、『ブランカとギター弾き』で長編監督デビューを果たす。現在は東京を拠点に活動中。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20170609-infinity-16-tela-c.html"><span class="pager__dir">PREV</span><span class="pager__title">TELA-C</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20190714-adventure-king-reboosed.html"><span class="pager__dir">NEXT</span><span class="pager__title">ADVENTURE KING IS REBOOTED</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20170703-kohki-hasei.html">A案</a>
+  <a href="../../b/posts/20170703-kohki-hasei.html" aria-current="page">B案</a>
+  <a href="../../../2017/07/03/虚静恬淡な冒険野郎-kohki-hasei/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

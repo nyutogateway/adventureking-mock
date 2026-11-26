@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高材疾足な味の匠 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/04/5d227270534d37d6f347f017147a2a89-scaled.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">高材疾足な味の匠</h1>
+    <p class="post-hero__sub">Hisashi Udatsu</p>
+    <p class="post-hero__date"><time datetime="2025-04-27">2025.04.27</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">日本の誇り、『鮨』の可能性に挑戦し続ける江戸前鮨の匠、宇田津 久。世界で唯一の『鮨×プレミアムテキーラ クラセアスール』というペアリングを見事に至高の体験へと昇華させた素晴らしき表現者、宇田津氏が語る最高の鮨体験とは。</p>
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F04%2F27%2Fhisashi-udatsu%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F04%2F27%2Fhisashi-udatsu%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">高材疾足な味の匠</h2>
+<h2 class="post-heading">Hisashi Udatsu</h2>
+<h2 class="post-heading">日本の誇り、『鮨』の可能性に挑戦し続ける江戸前鮨の匠、宇田津 久。世界で唯一の『鮨×プレミアムテキーラ クラセアスール』というペアリングを見事に至高の体験へと昇華させた素晴らしき表現者、宇田津氏が語る最高の鮨体験とは。</h2>
+<p>空間づくりも『鮨体験』の一つ</p>
+<h2 class="post-heading">ADVENTURE KING (以下：AK)</h2>
+<p>『宇田津 鮨』さんといえば、「アート×お鮨」という印象があります。そのきっかけを教えてください。</p>
+<h2 class="post-heading">宇田津 久（以下：宇田津）</h2>
+<p>そうですね。僕はあまり口数が多い方ではなく、お客様には美味しいお寿司を食べていただきたい、それが一番願っていることです。ただ、せっかく足を運んできていただくのであれば、特別な空間もご用意したい。他にはないような、ここでしか体験できないことを考えたときに、アートを飾ることで目でも楽しんでいただいたり、音楽はジャズを流して、心地よい空間づくりを心がけています。目で見ても楽しい、食べても楽しいし、音もまた楽しみの一つという。また、お鮨って音がないように思うかもしれませんが、目の前に座っていただくと包丁を使う音やシャリを握る音など微細な音もあるんです。ぜひカウンターではそういう耳の楽しさも味わってもらえたらなと思っています。</p>
+<h2 class="post-heading">AK</h2>
+<p>まさに五感が満足するお鮨ということですね。</p>
+<p>さらにユニークなのが、プレミアムテキーラブランド『クラセアスール』とのペアリングを提案されていますよね。世界で唯一だと思うのですが、お鮨との相性はいかがでしょうか。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>テキーラペアリングメニューをご覧になったお客様は大体驚かれますね。しかもクラセアスールのテキーラということで余計にインパクトが強い。味わいのバリエーションがあるクラセアスールだからこそできるペアリングだと思います。</p>
+<p>野菜を使った料理には熟成なしの透き通った味わいが特徴のプラタを、8ヶ月熟成のレポサドは割と何にでも合わせやすく、特に雲丹とレポサドのマリアージュは素晴らしい。穴子など味のしっかりした品にはアニェホ、小肌など酸味があるものにはゴールドを。テキーラ愛好家のお客様には玉子とウルトラを合わせてご提供することもあります。</p>
+<p>とはいえ、我々もまだペアリングの可能性を試行錯誤中なので、お客様の反応を見ながらこれからも色々と試していく予定です。</p>
+<h2 class="post-heading">AK</h2>
+<p>全ラインナップを通して、知的でエレガントな味わいの『クラセアスール』だからこそ、なんでしょうね。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>そうですね、『クラセアスール』と出会う前は鮨とテキーラのペアリングなんて考えもしませんでした。今他のテキーラを飲んでみてもやっぱり『クラセアスール』だからこそ、改めて実感しますね。味わい、香り、舌触り…全然違いますよね。料理と一緒で、作ることに対してのこだわりの深さが『クラセアスール』からは伝わってくるんですよね。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/04/5997b26b4ee32a897ac851068cc26298.png.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">AK</h2>
+<p>ご自身ではどういう召し上がり方が一番お好きですか？</p>
+<h2 class="post-heading">宇田津</h2>
+<p>やっぱり雲丹とレポサドが一番好きですね。うちが仕入れている雲丹との相性がいいというのもあるのですが、さらにうちでは雲丹とシャリの間に素揚げした海苔を挟んでいるんです。油分と相性のいい雲丹にレポサドが入ってくるので、よりクリーミーさが伝わるなと思っています。僕自身お酒は強くないのですが、仮にお客さんとして来て、店主がこういう提案をしてくれたら迷わず頼むと思います。それくらい相性がいい。</p>
+<h2 class="post-heading">AK</h2>
+<p>味の組み合わせは奥が深いですよね。宇田津さんはアメリカ、香港と海外展開をされていますが、日本の代名詞『鮨』という看板を背負っての海外挑戦、いかがでしょうか。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>まだスタートして一年も経っていないのですが、一番感じているのは味覚が全く違うなということです。日本で美味しいと言われているものが、向こうでは全く受け入れられないことも多く、現地の方がどういったものを好まれるのかをリサーチした上でメニューを構成するようにしています。もちろん『宇田津 鮨』を現地でもしっかり表現するというのはベースにありつつ、ですけれど。</p>
+<h2 class="post-heading">AK</h2>
+<p>香港とニューヨークでも好みが違うものなんですね。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>そうですね。香港の方が日本人と味覚が近いかなという印象があります。ニューヨークはもっとはっきりした味が好きですね。アメリカで受けたもの日本に取り入れようとすると「海外の人に向けた鮨だね」って思われちゃう、不思議というか面白いですよね。</p>
+<h2 class="post-heading">AK</h2>
+<p>考えてみたら海外の『宇田津 鮨』でしか食べられないメニューがあるってことですよね。『宇田津 鮨』きっかけで海外旅行をする、なんて人も出てくるかもしれないですね。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>逆にいえばそういうことですね。例えばアメリカだと脂の乗った魚の炙り系や揚げ物が人気です。揚げ物は自家製タルタルソースとともに提供しています。香港ではお出汁を好まれる方が多く、今はキンキだけでとった出汁を使ってお椀仕立てにしたりなど、現地に合わせたメニューをだしていますね。ですから、ぜひ海外店舗へも足を運んでいただき、味の違いを体感していただきたいですね。</p>
+<h2 class="post-heading">AK</h2>
+<p>最後に、宇田津さんご自身にとっての今後の冒険を教えていただけますか。</p>
+<h2 class="post-heading">宇田津</h2>
+<p>冒険と言えるのかどうかはわかりませんが、さまざまな食のジャンルがある中で、私はお鮨ひとつに対する工夫をもっと追求していきたいと思っています。例えば、雲丹には食感を加えるとか、エビは温かいものと冷たいものの温度差で変化を出したり、そういうひとつひとつのお鮨に一手間を加えていきたい。お鮨ってたくさん数が出ますが、きっちり全てに対して真摯に向き合っていきたいなと思っています。</p>
+<p>鮨の伝統を大切にしつつ、斬新さとさらなる感動を加えて日本と世界に提案しつづける『宇田津 鮨』のこれからがますます楽しみでならない。</p>
+<p>プロフィール</p>
+<p>宇田津　久</p>
+<p>東京都国立市出身。高校卒業後、神田の鮨屋、銀座の鮨屋、西麻布の鮨屋で修業し、16年目の2019年に『宇田津 鮨』をオープン。2023年ミシュラン一つ星獲得。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20250322-verbal-2.html"><span class="pager__dir">PREV</span><span class="pager__title">VERBAL</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250506-mirrorlior.html"><span class="pager__dir">NEXT</span><span class="pager__title">気宇壮大な映画プロジェクト</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250427-hisashi-udatsu.html">A案</a>
+  <a href="../../b/posts/20250427-hisashi-udatsu.html" aria-current="page">B案</a>
+  <a href="../../../2025/04/27/hisashi-udatsu/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>界 ポロト | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2022/01/IMG_5920PCTOP-scaled.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ADVENTURE JAPAN</p>
+    <h1 class="post-hero__title">界 ポロト</h1>
+    <p class="post-hero__sub">アイヌ民族の知恵と文化に触れる場所</p>
+    <p class="post-hero__date"><time datetime="2022-02-06">2022.02.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">自然とともに生きるアイヌ民族の歴史と文化を肌で感じる滞在</p>
+        <div class="post-meta">
+          <p class="post-credit">Photo, text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2022%2F02%2F06%2F%E7%95%8C-%E3%83%9B%E3%82%9A%E3%83%AD%E3%83%88%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2022%2F02%2F06%2F%E7%95%8C-%E3%83%9B%E3%82%9A%E3%83%AD%E3%83%88%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>北海道白老町のポロト湖畔に佇む星野リゾートの温泉宿「界 ポロト」。</p>
+<p>ポロトとはアイヌ語で「大きな湖」を指す。</p>
+<p>自然には神(カムイ)が宿るとするアイヌ文化を存分に体験できる、全室レイクビューの界 ポロトで雄大な自然に心癒される滞在を。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5981.jpg.avif" alt="" loading="lazy"></figure>
+<p>冬の季節、ポロト湖には凍った湖面に穴を開けワカサギ釣りに興じる人々を度々目にする。</p>
+<p>また、白鷺などの野鳥が飛来し羽を休める光景も風物詩となっている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5931-1.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">アイヌ民族との共生〜趣を凝らした建築〜</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5942-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>施設のどこにいてもポロト湖を身近に感じることができるよう、湖を敷地内に大胆に引き込んだつくりが特徴的な界 ポロト。</p>
+<p>設計は建築家 中村 拓志(なかむら ひろし)氏が手掛けた。</p>
+<p>アイヌ文化伝承の地として維持されてきたポロトコタン(集落)から着想を得、湖面にはアイヌ文化の建築特徴であり、丸太組みの三脚構造である「ケトゥンニ(伝統的なアイヌ文化の家屋における屋根を支える構造のひとつである三脚構造)」を基本構造とした湯小屋が佇む。</p>
+<p>白樺を配したエントランス、アイヌ文様から着想を得たデザインがちりばめられたレセプションなど、館内の至るところで先住民の息吹を感じることができる。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5909.jpg.avif" alt="" loading="lazy"></figure>
+<p>アイヌ民族の集落では火を囲んで人々が集う習慣がある。</p>
+<p>ロビーの吹き抜け部分にある暖炉からポロト湖を眺めながら、旅の思い出に話も弾んで。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/01/IMG_5869.jpg.avif" alt="" loading="lazy"></figure>
+<p>ロビーでは、ご当地楽「イケマと花香の魔除けづくり」を体験したい。</p>
+<p>アイヌ民族が悪いものを遠ざけるとして身に着けてきた植物「イケマ」。</p>
+<p>ウッディな香りのイケマと北海道の数種類のハーブを組み合わせたオリジナルの魔除けで、旅の安全を祈願しよう。</p>
+<h2 class="post-heading">ご当地部屋</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5997.jpg.avif" alt="" loading="lazy"></figure>
+<p>室内には白樺の丸太を配し、雄大な自然に溶け込んでしまうような感覚に包まれる。</p>
+<p>壁紙やクッションなど、室内のいたるところにアイヌ文化から着想を得たデザインが用いられた安らぎの空間を満喫しよう。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5989-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>何をするでもなく、ただ移ろいゆく時に身を任せ、何を見つめるでもなく窓の外に視線を向ける。</p>
+<p>それだけで日々の重圧から開放され、心がニュートラルな場所に落ち着いていくのを感じることができるんだ。</p>
+<h2 class="post-heading">△湯・◯湯</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5872.jpg.avif" alt="" loading="lazy"></figure>
+<p>アイヌ民族の建築から着想を得た、象徴的なとんがり湯小屋の「△湯(さんかくのゆ)」とドーム型の「〇湯(まるのゆ)」で、植物由来の有機質を含むモール温泉に癒やされるひととき。</p>
+<p>とろみのある弱アルカリ単純温泉は、冷え切った体を素早く温めてくれるほか、古い角質を落とし、肌の新陳代謝を高めることで湯上がり美肌が叶うとあって女性に人気を博している。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5928.jpg.avif" alt="" loading="lazy"></figure>
+<p>△湯の湯上がり処からもポロト湖を臨んで。</p>
+<p>三角形の窓が額縁となり、四季折々の自然をまるで絵画のように映し出す様に、しばし時を忘れてまどろんでしまう。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/01/IMG_5849-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>見上げれば、アイヌ文化の建築特徴「ケトゥンニ」を基本構造とした美しい木組みをみることができる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/01/IMG_5946.jpg.avif" alt="" loading="lazy"></figure>
+<p>「○湯」は「△湯」と異なる趣を感じることができるもうひとつの大浴場。</p>
+<p>ドーム状の天井から差し込む優しい光と静かな空間……神の存在さえ感じる瞑想空間と言えよう。</p>
+<h2 class="post-heading">特別会席「毛蟹と帆立貝の醍醐鍋会席」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5878.jpg.avif" alt="" loading="lazy"></figure>
+<p>地元の陶芸家による可愛らしい熊のプレゼンテーションで始まる特別会席。</p>
+<p>北海道の旬の味覚と、冬の時期ならではの帆立貝と毛蟹を存分に堪能できる味わいづくしのコース料理だ。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5885.jpg.avif" alt="" loading="lazy"></figure>
+<p>アイヌ民族伝統の木舟を模した台座に並ぶ海の幸。</p>
+<p>北海道の日本酒を選りすぐった飲み比べセットを頼んで、時間をかけて味わいたい。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/01/IMG_5899.jpg.avif" alt="" loading="lazy"></figure>
+<p>北海道が日本一の水揚げ量を誇る毛蟹。濃厚な甘みが特徴で、北海道では一年を通して各地で水揚げされ、祝いの席に欠かせないご馳走として愛されてきた。ブイヤベース仕立ての醍醐鍋を味わったあとは、旨味が凝縮したスープにシメのご飯とチーズを加え、リゾットにして残さずいただこう。</p>
+<h2 class="post-heading">湖畔の朝</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/01/IMG_5959.jpg.avif" alt="" loading="lazy"></figure>
+<p>起き抜けに体を温めようと△湯へ。</p>
+<p>ポロト湖を間近に見渡す露天風呂からはるか遠くに見えるのは、ワカサギ釣りのテントだ。</p>
+<p>分厚い氷に穴を開けワカサギを一本釣りするのだが、達人になると100匹以上釣るのだとか。</p>
+<p>ぼんやり空を眺め、雲の流れや風のゆらぎを感じる、そんな時間は何よりの贅沢だ。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/01/IMG_5934.jpg.avif" alt="" loading="lazy"></figure>
+<p>温泉宿での楽しみの一つといえば朝食。</p>
+<p>広い北海道が育む豊かな食材をふんだんに摂り入れた滋味あふれる献立は、温泉でほぐれた身体にぐんぐん吸収されていく。</p>
+<p>じゃがいもの擦り流しに白味噌を合わせた鍋が、朝の胃を温め、一日の活力を与えてくれるのを感じた。</p>
+<p>真っ白に雪化粧されたポロト湖の美しさ。</p>
+<p>そこに光が反射したときの神々しさ。</p>
+<p>極寒の中で温泉に浸かる幸福感。</p>
+<p>土地のものを味わう満足感。</p>
+<p>都会では見出すことが難しい、そんな人間らしい歓びに、魂までも温かい気持ちになれた、そんな滞在だった。</p>
+<p>次は花々が咲き乱れる季節にまた訪れよう、そう心に決めた。</p>
+<p>界 ポロト</p>
+<p>〒059-0902 北海道白老郡白老町若草町1-1018-94</p>
+<p>宿泊予約：0570-073-011 (9:30AM〜6:00PM)</p>
+<p>https://hoshinoresorts.com/ja/hotels/kaiporoto/</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/01/IMG_6311.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#ADVENTURE JAPAN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20210810-vol-25.html"><span class="pager__dir">PREV</span><span class="pager__title">Vol.25 星のや沖縄 ~前編~</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20230327-flowerislandresort.html"><span class="pager__dir">NEXT</span><span class="pager__title">The best hideaway - Flower Island Resort</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20220206-post.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20220206-post.html">B案</a>
+  <a href="../../../2022/02/06/界-ポロト/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

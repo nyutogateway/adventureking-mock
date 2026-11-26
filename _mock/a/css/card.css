@@ -1,0 +1,167 @@
+/* ==========================================================
+   A案 card.css — 記事カード
+   写真の上に文字、リード文なし。文字の下にグラデーションを敷く
+   ========================================================== */
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--media-bg);
+  color: var(--on-photo); /* 写真の上の文字 */
+  isolation: isolate;
+}
+
+.card__media {
+  aspect-ratio: 16 / 10;
+}
+
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease), filter 0.6s var(--ease);
+}
+
+.card:hover .card__media img {
+  transform: scale(1.04);
+}
+
+/* 文字を読みやすくするグラデーション */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.55) 40%, rgba(0, 0, 0, 0) 72%);
+  pointer-events: none;
+}
+
+.card__body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: clamp(20px, 2.4vw, 32px);
+}
+
+.card__label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+}
+
+.card__label time {
+  color: var(--fg-muted);
+  letter-spacing: 0.12em;
+}
+
+/* 号の表記（例：WINTER 2023 COVER STORY）を目立たせる */
+.card__label--issue {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--accent);
+}
+
+.card__title {
+  margin-top: 10px;
+  font-family: var(--font-title);
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.card__sub {
+  margin-top: 8px;
+  font-family: var(--font-ja);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: rgba(243, 240, 234, 0.85);
+}
+
+/* ---------- バリエーション ---------- */
+
+/* 大きく見せる1枚 */
+.card--feature .card__title {
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+}
+
+.card--feature .card__sub {
+  font-size: 1.0625rem;
+}
+
+/* 人物が主役の縦長カード */
+.card--portrait .card__media {
+  aspect-ratio: 3 / 4;
+}
+
+.card--portrait .card__title {
+  font-size: clamp(1.625rem, 2.4vw, 2.25rem);
+}
+
+/* 幅いっぱいのパノラマ */
+.card--panorama {
+  margin-bottom: clamp(16px, 2vw, 32px);
+}
+
+.card--panorama .card__media {
+  aspect-ratio: 21 / 9;
+  min-height: 420px;
+}
+
+.card--panorama .card__body {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-bottom: clamp(32px, 5vw, 72px);
+}
+
+.card--panorama .card__title {
+  font-size: clamp(2.25rem, 5.5vw, 5rem);
+  line-height: 1.05;
+}
+
+.card--panorama .card__sub {
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+}
+
+/* 枠線を内側に入れたカード（コラム用） */
+.card--framed::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  z-index: 2;
+  border: 1px solid rgba(243, 240, 234, 0.55);
+  pointer-events: none;
+  transition: inset 0.5s var(--ease);
+}
+
+.card--framed:hover::before {
+  inset: 18px;
+}
+
+.card--framed .card__body {
+  padding: 32px;
+}
+
+.card--framed .card__media {
+  aspect-ratio: 4 / 5;
+}
+
+.card--framed .card__media img {
+  filter: grayscale(0.4);
+}
+
+.card--framed:hover .card__media img {
+  filter: grayscale(0);
+}
+
+/* 人物の位置に合わせた切り抜き位置（左からの%） */
+.obj-22 { object-position: 22% 50%; }
+.obj-48 { object-position: 48% 50%; }
+.obj-60 { object-position: 60% 50%; }
+.obj-62 { object-position: 62% 50%; }

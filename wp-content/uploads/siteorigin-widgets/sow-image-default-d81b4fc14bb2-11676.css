@@ -1,0 +1,28 @@
+.so-widget-sow-image-default-d81b4fc14bb2-11676 .sow-image-container {
+  display: flex;
+  align-items: flex-start;
+}
+.so-widget-sow-image-default-d81b4fc14bb2-11676 .sow-image-container > a {
+  display: inline-block;
+  
+  max-width: 100%;
+}
+@media screen and (-ms-high-contrast: active), screen and (-ms-high-contrast: none) {
+  .so-widget-sow-image-default-d81b4fc14bb2-11676 .sow-image-container > a {
+    display: flex;
+  }
+}
+.so-widget-sow-image-default-d81b4fc14bb2-11676 .sow-image-container .so-widget-image {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  
+  -webkit-mask-image: url('../../plugins/so-widgets-bundle/base/inc/shapes/images/circle.svg');
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-image: url('../../plugins/so-widgets-bundle/base/inc/shapes/images/circle.svg');
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}

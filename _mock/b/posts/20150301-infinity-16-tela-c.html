@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本物を体現する現代の侍 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2015/03/23615b1433fefb0bd724b24b9ff84178.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">本物を体現する現代の侍</h1>
+    <p class="post-hero__sub">INFINITY 16 TELA-C</p>
+    <p class="post-hero__date"><time datetime="2015-03-01">2015.03.01</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2015%2F03%2F01%2F%E6%9C%AC%E7%89%A9%E3%82%92%E4%BD%93%E7%8F%BE%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E3%81%AE%E4%BE%8D-infinity-16-tela-c%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2015%2F03%2F01%2F%E6%9C%AC%E7%89%A9%E3%82%92%E4%BD%93%E7%8F%BE%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E3%81%AE%E4%BE%8D-infinity-16-tela-c%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Qクルーズの旅、お疲れさまでした。どうでした？</p>
+<p>Aこんな旅は初めてだったので、自分が初めてジャマイカ行ったときのような気持ちを思い出しました。船の中でも外でも、刺激に満ちあふれていて。</p>
+<p>特に船のなかってあんなに快適なんだなってビックリしましたね。24時間食べ物がでるし、心配だった船酔いも全くなくて。カジノやディスコもあって、あの中に住めるんじゃないかなって思うほどでしたね。</p>
+<p>Q船上のDJは圧巻でした。</p>
+<p>Aあれは本当に面白かったです。普段とは全然客層も違いますし、かける曲も違ってくるし。勉強になりました。</p>
+<p>Q世界各国の老若男女がいましたからね！　難しくなかったですか？</p>
+<p>Aいや、逆にどんな感じか想像がつかなかったから「もうやりきろう」って思って。ある程度知っている場所なら「ああしようこうしよう」とか計算もできるけど、あのときは事前情報も一切ない完全アウェーだったから、「これをやろう！」ってやりきった感じ。そういった意味では楽しかったし、難しいことはなかったですよ。</p>
+<p>Qある程度きめていたんですか？</p>
+<p>A決めてましたね。それといつも船上で回しているブラジル人DJにちょろっときいて、直前でまとめてって感じで。でも日本の曲はかけようと思っていてMISIAを最後に回しましたけ。NYで最初に挑戦したときの気持ちを思い出しましたね。</p>
+<p>Qなるほど。船の上ではドレスアップナイトもありましたね。タキシードを着たテラさんは最高にCOOLでした。</p>
+<p>A普段まったく経験することのないようなフォーマルな夜もよかったですね。「ここにいていいのかな」なんておもいつつ、スーツをぱりっと着こなしてみたり。船の中では英語だけじゃなくてイタリア語やドイツ語も飛び交っていたり。そういうのを聴いているだけでも自分が外国にきたって感じをバンバン感じて。毎日ドキドキでしたね。エレベーター乗ってもイタリア語でちょいちょい飛び交うと「何いってんのかな。エロイ話でもしてんのかな」ってワクワクしてみたり（笑）。</p>
+<p>Q（笑）。今回行った国（トルコ、クロアチア、イタリア、ギリシャ）は全部初めての国ですか？</p>
+<p>Aはい、ヨーロッパ自体初めてでした。クロアチアの城壁は特に印象的でしたね。『世界の車窓から』って番組を彷彿とさせるようなまさにヨーロッパって感じの国で。「本当にこんなところがあるんだな〜」って思いましたね。</p>
+<p>狭い路地とか古い建物とか、不思議な感じでした。ギリシャの遺跡もイタリアも。こんなの見たことないって場所がたくさんあって。曲になりそうな、いい経験になりましたね。</p>
+<p>トルコもよかったです。外国の匂いを凄く感じた。人種もヨーロッパと中東が混在していて。</p>
+<p>すごい不思議な感じがしましたもんね。</p>
+<p>Q食べ物はどうでした？</p>
+<p>A美味しかったですよね。でもやっぱりみそ汁と白米が最後のほうに欲しくなっちゃいましたけどね。</p>
+<p>今回の船旅って危険な場所もないし安全だし。船の中で24時間なにかしらやってるじゃないですか。イベントも食事も。夜ふわっと起きて「あっピザ食べたい」って食べにいける（笑）。晩ご飯のドレスコードが楽しかったですよね。フォーマルを着てディナー食べるっていうのがないから、スーツきて食べるっていうのが楽しかった。ヨーロッパの人たちに混ざって、セレブな気分を味わえましたし。</p>
+<p>Qいまテラさんはどんなアドベンチャーしてますか？</p>
+<p>Aやっぱり音楽ばっかりな毎日で。レゲエっていう音楽をどれだけ知らない人に伝えるか。伝えるためにどうするかって。そういう意味では脳みそ使いますね。</p>
+<p>Q日本のレゲエ人口って増えてるんですか？</p>
+<p>Aどうなんですかね、聴く人は増えてるんじゃないですかね。でも将来的にはCDじゃなくてダウンロードになるから。聴いている全体数はそんなに変わらないんだろうけど、商売にはならない感じで。増えているとは思います。</p>
+<p>Q私自身、ジャマイカでレゲエを聴いたときショッキングだったんです。日本のレゲエと全然違って。日本のレゲエって特殊ですよね。その点で言えばテラさんのレゲエはジャマイカっぽいというか。</p>
+<p>A確かに日本のレゲエとジャマイカのレゲエは違いますね。やっぱり日本語っていう言葉の違いが大きいのかなって。ジャマイカも英語圏で、世界の半分くらいが英語圏な訳で。そもそもレゲエってその中で成り立っている音楽だから。だから日本語という言葉だけで雰囲気も違うし。違うのは当然だなぁって。それにそれぞれの国ではそれぞれの国のことを歌うので、その内容の違いもあるんだと思います。物騒な話ですが、例えば国が違えば犯罪も違いますよね。以前ジャマイカ人と話していて「日本では子どもが母親を殺してその死体を車につんでいる事件がおきた」って話したらみんなビックリしてて。「日本ではお母さんを殺すのか！」って。ジャマイカではどんなに不良でもお母さんをすごく尊敬しているんですよね。歌でも「サンキューママ」みたいなフレーズがあったりとか。でもこっちで「ありがとうお母さん」っていうと「こいつマザコンか」ってなりますよね。</p>
+<p>そういうのもあるから。国によって色んな環境が違うし、音も違ってくるんですよね。</p>
+<p>日本ではみんなに受け入れられる音って、やっぱり和風な、J-POP風な感じがあるから。さらに商売として考えると、どうしてもそっちに寄っちゃうし依らざるを得ない。いかに自分のやりたいことで勝負するかって、それは永遠のテーマなんですけどね。だから日本のレゲエとジャマイカのレゲエを聴き比べるとまったく別物になってしまうのはしょうがないかなと。</p>
+<p>でもレゲエだ、レゲエじゃないってとこから入るより、「これいいな」って入るほうが一般的だとおもうからあまりそんな何が本当でっていうのもないと思うんですけどね。</p>
+<p>僕もJ-POPは大好きですよ。特にリリックやトピックやそういうのが気になってますけどね。</p>
+<p>Qそういえばクロアチアとトルコで買ったレゲエCDどうでした？</p>
+<p>A聴きましたよ〜！全然レゲエじゃなかった（笑）。ところどころレゲエリズムを感じたりしますけどトータルで聴くとEDM的でした（笑）。レコード屋の人には最初レゲエはないって言われたんですよ。その中でも「これが一番有名でレゲエっぽいかも」って渡されたのはEDMに現地の管楽器が入ってて（笑）。日本でいうとEDMに尺八が合わさってる、みたいな（笑）。</p>
+<p>Qわぁ、それはエキゾティック!</p>
+<p>Aエキゾティックですよ！　EDMでしかも歌っている歌も現地の言葉でラップみたいな（笑）。しかも全て繋がってるのかな。1曲目からずーっと続いてて(笑）。</p>
+<p>Q面白い！　ぜひ聴いてみたい！</p>
+<p>Aはは。レゲエではないけれど自分の曲づくりのヒントというか気になる点があったので良かったですね。聴いたことない音色だしメロディラインがフォークロアというか。日本の民謡的な感じなのかな。</p>
+<p>Qテラさんは今後海外進出は考えてるんですか？</p>
+<p>Aもちろん、視野に入れて動いています。どうしても今ジャマイカ人とのやり取りが多いのもあるし向うにいけるチャンスもあるのでやりたいとは思っています。ただ日本の活動をゼロにして、っていうのは考えてなくて、半分半分でやっていければなって。来年はたぶんNYやジャマイカにいることが多くなるんじゃないかなって思ってますね。</p>
+<p>Q次に海外いくならどこに行きたいですか？</p>
+<p>Aもう一回ヨーロッパに行きたいですね。今度は音楽シーンに入って行きたいなって。イタリアはレゲエもあるし友だちもいるからそこでやってみたいっていうのもあるし、逆にクロアチアはレゲエがないって言っていたから、いきなりレゲエもっていって「なんだコイツ」って思われながらやっていくのもいいし（笑）。MSCの中でも軽く「何だコイツ」みたいな感じはあったんですけど（笑）、でもあれこそが第一人者の感激だと思うし、それを突き抜けていかないと広まんないしそういう処にいかないと行けないと思うんです。それは結構冒険なんだろうなって思いますね。</p>
+<p>自分が今まで海外でやってきたことを考えても、やっぱりチャレンジしていかないと変わらないし、試していかないとプレイヤーとしてダメだなと。日本で自分のフィールドでやっていると、お客さんは自分のことを知ってて、曲も知ってて、盛り上がり方も知ってて・・・そういう中での気持ち良さは当然あるんだけど、それはラクですよね。今まで通りやればいいから。</p>
+<p>みんなが自分を知らないところでやるってことは、自己紹介からしなきゃいけないから。それはすごく緊張感もあるし、やり終わったあとの気持ちも違いますよね。盛り上がったらそれは一番嬉しいけど、例え失敗したとしてもそれはそれで次に活かせる糧を手に入れることができる。どちらに転んでも成長できるっていうのかな。自信にも繋がるし、すぐに立ち直れる。全てプラスになるしポジティブになれる。</p>
+<p>そういう挑戦をし続けたいですね。</p>
+<p>Profile</p>
+<p>テラシー（レゲエDJ）</p>
+<p>TELA-Cが初めて”REGGAEのSOUND”というものを知ったのは、中学生の時に同級生から借りた1本のカセットテープがきっかけだった。当時、”REGGAEといえばBOB MARLEY”という認識の中、レコードを回しMCを入れて盛り上げる”REGGAEのSOUND”というものをそのテープで知り、大きな衝撃を受けた。それからREGGAEだけが流れるクラブやイベントに遊びに行くようなると、遊びに行くだけじゃ物足りなくなり、ターンテーブルとミキサーを手に入れ、レコード屋に通いだすようになる。そして自分で回して遊ぶ事にハマり、今度は自分がクラブやイベントでREGGAEを流すようになっていった。人前でやる事が多くなっていくと、本格的に名前を決めて自分でSOUNDをやろうと決心し、1994年に横浜で”INFINITY16”を結成する。それと同時に、あの時カセットで聞いた本場のJAMAICAのSOUNDを生で感じたいと思い、同年に単身JAMAICAへ初めて渡る。そして音楽や文化、沢山の人々と交流し、本物の”JAMAICA”、そして”SOUND”を実際に肌で感じ大きな影響を受ける。初めて”DUB PLATE”を手に入れたのもこの時だった。１ヶ月の滞在を経て、そこで得た経験を持ち帰り、日本での活動を再開する。それからまた日本とJAMAICAを往復するうち、もっと長い時間JAMAICAで滞在を求め、その準備を始める。そして1998年、JAMAICAへ旅立つ。JAMAICAでしばらく滞在し、さらにはNEW YORKにあるREGGAEシーンにも興味を持ち、JAMAICAとNEW YORKを行き来しながら、約４年間の滞在を経て、2002年に日本に帰国する。日本での活動を本格的に再開すると、今までの経験と知識が実を結び、活躍の場が多くなっていった。この時期、INFINITY16が著しく大きくなった。さらに当時のINFINITY16のメンバーが、大きくなるスピードを加速させていった。そのメンバーが現在ARTISTとして活躍している”GOKI”と”湘南乃風”である。彼らはINFINITY16を結成する前から仲間であり、音楽活動以外でも色んな事を一緒に経験して来た”十代からのツレ”という事が何より深い絆を結んでいる。TELA-Cの帰国直後、自身が主宰するEVENTをやり始め、さらに国内で盛んに行われているBIG DANCEやSOUND CLASH、海外ARTIST達との共演や夏の野外フェスティバルにも多数呼ばれ、そのアグレッシブなSTYLEの練度を増していく。そして2004年の12月には川崎CLUB CITTA’で『10TH ANNIVERSARY』を開催し、さらに同年、国内SOUND CLASHでのNO.1を獲得する。2005年にはSOUND SYSTEMを運び、全国21ヶ所に及ぶTOUR『REAL WARRIORS TOUR』を敢行。2006年12月には『12TH ANNIVERSARY』を敢行し、川崎CLUB CITTA’史上最高動員数を記録し大成功を遂げた。そして2007年3月、NEW YORKで行われた世界NO.1を決めるSOUND CLASH『GARRISON SHOWDOWN』に日本代表として出場し、AWAYであるにも関わらず見事優勝を果たし、遂に世界に名を知らしめる事になる。同年4月に国内で、UNIVERSAL MUSICと契約を結び、INFINITY16の初プロデュース・シングル「DREAM LOVER」をリリース。湘南乃風、MINMI、MOOMINといった、REGGAEシーンのみならず日本の音楽シーンでも重要な位置を占める豪華ARTIST達が集結し、REGGAE SOUNDとしてORICON WEEKLY CHARTで第10位を獲得する。REGGAE SOUNDのデビュー作が、初登場TOP10入りという史上初の快挙を成し遂げ、SOUNDの新たな可能性を生み出す事に成功した。そして、同年12月に新しいSOUND SYSTEMを完成させ、音へのこだわりは止まる事を知らず、進化し続けている。常に高みを目指すその独創力は、REGGAEの可能性をさらに大きなモノへと押し広げるだろう。普通の物差しでは計れない、我々の想像を遥かに超えるINFINITY16は正に無限大の可能性を秘めている。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <span class="pager__item pager__item--prev is-empty"></span>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20160406-2-199.html"><span class="pager__dir">NEXT</span><span class="pager__title">降谷建志</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20150301-infinity-16-tela-c.html">A案</a>
+  <a href="../../b/posts/20150301-infinity-16-tela-c.html" aria-current="page">B案</a>
+  <a href="../../../2015/03/01/本物を体現する現代の侍-infinity-16-tela-c/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRAVEL（カテゴリ） | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../shared/js/fonts.js"></script>
+<script src="../shared/js/theme.js"></script>
+<script src="../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../shared/css/reset.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/card.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/media.css">
+<link rel="stylesheet" href="css/cover.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/parts.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="../shared/css/print.css">
+<link rel="stylesheet" href="../shared/css/modal.css">
+<link rel="stylesheet" href="css/list.css">
+<link rel="stylesheet" href="../shared/css/mockbar.css">
+</head>
+<body class="page-travel">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="index.html">
+      <img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="list.html">INTERVIEW</a></li>
+        <li><a href="travel.html">TRAVEL</a></li>
+        <li><a href="column.html">COLUMN</a></li>
+        <li><a href="video.html">VIDEO</a></li>
+        <li><a href="index.html#voice">VOICE</a></li>
+        <li><a href="backnumber.html">COVER</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="list.html">INTERVIEW</a></dt>
+        <dd><a href="list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="travel.html">TRAVEL</a></dt>
+        <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="travel.html">DOMESTIC</a></dd>
+        <dd><a href="travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="column.html">COLUMN</a></dt>
+        <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="column.html">魁!!!男旅</a></dd>
+        <dd><a href="column.html">Man In The Mirror</a></dd>
+        <dd><a href="column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="index.html#media">MEDIA</a></dt>
+        <dd><a href="video.html">VIDEO</a></dd>
+        <dd><a href="index.html#voice">VOICE</a></dd>
+        <dd><a href="backnumber.html">COVER</a></dd>
+        <dd><a href="about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <section class="list-head">
+    <div class="container">
+      <div class="list-head__opener">
+        <figure class="list-head__media"><img src="../shared/img/w800/2025/11/pc-3.jpg.avif" alt=""></figure>
+        <div class="list-head__text">
+          <h1 class="list-head__title">TRAVEL</h1>
+        </div>
+      </div>
+      <div class="list-head__bar">
+        <ol class="breadcrumb"><li><a href="index.html">HOME</a></li><li>TRAVEL</li></ol>
+      <ul class="list-head__tabs" data-filter-group aria-label="絞り込み">
+        <li><button type="button" data-filter="all" aria-pressed="true">ALL</button></li>
+        <li><button type="button" data-filter="adventure-japan" aria-pressed="false">Adventure Japan</button></li>
+        <li><button type="button" data-filter="domestic" aria-pressed="false">Domestic</button></li>
+        <li><button type="button" data-filter="overseas" aria-pressed="false">Overseas</button></li>
+      </ul>
+      </div>
+    </div>
+  </section>
+  <section class="list-body">
+    <div class="container">
+      <div class="rhythm" data-filter-list>
+<a class="piece rhythm__item piece--overlay" href="posts/20260110-gastronomy-in-madrid-vol-3.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20260110-gastronomy-in-madrid-vol-4.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20260110-gastronomy-in-madrid-vol-5.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20260109-gastronomy-in-madrid-vol-1.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-09">2026.01.09</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.1</h3><p class="piece__sub">市場という名の美食空間</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20260109-gastronomy-in-madrid-vol-2.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/pc1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-09">2026.01.09</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.2</h3><p class="piece__sub">都市と大地が紡ぐワインの物語</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20251118-laurent-perrier-tales-of-grand-siecle.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2025/11/pc-3.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Laurent-Perrier</h3><p class="piece__sub">Tales of Grand Siècle</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="article.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2023/12/IMG_5708.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2023-12-25">2023.12.25</time></p><h3 class="piece__title">星のや京都</h3><p class="piece__sub">平安貴族の“みやび”に包まれる場所</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20230416-hidden-gems-of-negros.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2023/04/08bea59d6c0314eee93d1cc95f9f168c.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2023-04-16">2023.04.16</time></p><h3 class="piece__title">Hidden Gems of Negros</h3><p class="piece__sub">An Introduction to Filipino Food Culture </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20230327-flowerislandresort.html" data-cat="overseas">
+  <figure class="piece__media"><img src="../shared/img/w800/2023/03/f5c45cbfe652d3843f264dc8300c0e4c.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2023-03-27">2023.03.27</time></p><h3 class="piece__title">The best hideaway - Flower Island Resort</h3><p class="piece__sub">地図にない楽園を求めて</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20220206-post.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2022/01/IMG_5920PCTOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2022-02-06">2022.02.06</time></p><h3 class="piece__title">界 ポロト</h3><p class="piece__sub">アイヌ民族の知恵と文化に触れる場所</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210810-vol-25.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/07/PCTOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-08-10">2021.08.10</time></p><h3 class="piece__title">Vol.25 星のや沖縄 ~前編~</h3><p class="piece__sub">現実と切り離された「島時間」に浸る場所</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210701-vol-24.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/06/0f4fff7813320ec375d9f4e06b73fd5e.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-07-01">2021.07.01</time></p><h3 class="piece__title">Vol.24 界 霧島</h3><p class="piece__sub">鹿児島が誇る雄大な自然を見渡す温泉宿</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210615-vol-23.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/06/2b225850b1019849c6e4c5a548e617b6.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-06-15">2021.06.15</time></p><h3 class="piece__title">Vol.23 界 阿蘇</h3><p class="piece__sub">阿蘇、雄大な自然の恩恵に浸る場所</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210322-vol-22.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/03/IMG_4664PC-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-03-22">2021.03.22</time></p><h3 class="piece__title">Vol.22 星野リゾート　リゾナーレ八ヶ岳</h3><p class="piece__sub">ワインづくしの優雅な滞在</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210303-vol-21.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/02/TOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-03-03">2021.03.03</time></p><h3 class="piece__title">Vol.21 星のや富士</h3><p class="piece__sub">日本初のグランピングリゾート</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210209-vol-19.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/01/IMG_3733PC-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-02-09">2021.02.09</time></p><h3 class="piece__title">Vol.19 星のや軽井沢</h3><p class="piece__sub">心身ともに安らげる場所</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210209-vol-20-beb5.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/02/IMG_3611.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-02-09">2021.02.09</time></p><h3 class="piece__title">Vol.20 BEB5軽井沢</h3></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20210127-vol-18.html" data-cat="adventure-japan">
+  <figure class="piece__media"><img src="../shared/img/w800/2021/01/IMG_3538-2PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Adventure Japan</span><time datetime="2021-01-27">2021.01.27</time></p><h3 class="piece__title">Vol.18 星野リゾート 軽井沢ホテルブレストンコート</h3><p class="piece__sub">静けさと森林に癒されて…軽井沢で叶う大人の滞在</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200227-airlineking-vol1.html" data-cat="domestic">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/02/200224_header.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Domestic</span><time datetime="2020-02-27">2020.02.27</time></p><h3 class="piece__title">FLY with ASIANA AIRLINES</h3><p class="piece__sub">〜次世代航空機A350の魅力に迫る〜</p></div>
+</a>
+      </div>
+      <button class="load-more" type="button">MORE STORIES<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="index.html"><img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="travel.html">DOMESTIC</a></dd>
+      <dd><a href="travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="column.html">魁!!!男旅</a></dd>
+      <dd><a href="column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../index.html">MOCK</a>
+  <a href="../a/travel.html">A案</a>
+  <a href="../b/travel.html" aria-current="page">B案</a>
+  <a href="../../category/travel/index.html">現行</a>
+</nav>
+
+<script src="../shared/js/nav.js"></script>
+<script src="../shared/js/slider.js"></script>
+<script src="../shared/js/media.js"></script>
+<script src="../shared/js/filter.js"></script>
+<script src="../shared/js/gallery.js"></script>
+<script src="../shared/js/carousel.js"></script>
+<script src="../shared/js/video-modal.js"></script>
+<script src="../shared/js/stack.js"></script>
+<script src="../shared/js/pin-scroll.js"></script>
+<script src="../shared/js/split-scroll.js"></script>
+<script src="../shared/js/latest-slide.js"></script>
+<script src="../shared/js/notice.js"></script>
+<script src="../shared/js/motion.js"></script>
+</body>
+</html>

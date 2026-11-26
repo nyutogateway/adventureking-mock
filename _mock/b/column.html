@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COLUMN（カテゴリ） | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../shared/js/fonts.js"></script>
+<script src="../shared/js/theme.js"></script>
+<script src="../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../shared/css/reset.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/card.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/media.css">
+<link rel="stylesheet" href="css/cover.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/parts.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="../shared/css/print.css">
+<link rel="stylesheet" href="../shared/css/modal.css">
+<link rel="stylesheet" href="css/list.css">
+<link rel="stylesheet" href="../shared/css/mockbar.css">
+</head>
+<body class="page-column">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="index.html">
+      <img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="list.html">INTERVIEW</a></li>
+        <li><a href="travel.html">TRAVEL</a></li>
+        <li><a href="column.html">COLUMN</a></li>
+        <li><a href="video.html">VIDEO</a></li>
+        <li><a href="index.html#voice">VOICE</a></li>
+        <li><a href="backnumber.html">COVER</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="list.html">INTERVIEW</a></dt>
+        <dd><a href="list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="travel.html">TRAVEL</a></dt>
+        <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="travel.html">DOMESTIC</a></dd>
+        <dd><a href="travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="column.html">COLUMN</a></dt>
+        <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="column.html">魁!!!男旅</a></dd>
+        <dd><a href="column.html">Man In The Mirror</a></dd>
+        <dd><a href="column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="index.html#media">MEDIA</a></dt>
+        <dd><a href="video.html">VIDEO</a></dd>
+        <dd><a href="index.html#voice">VOICE</a></dd>
+        <dd><a href="backnumber.html">COVER</a></dd>
+        <dd><a href="about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <section class="list-head">
+    <div class="container">
+      <div class="list-head__opener">
+        <figure class="list-head__media"><img src="../shared/img/w800/2020/06/200622_pc.jpg.avif" alt=""></figure>
+        <div class="list-head__text">
+          <h1 class="list-head__title">COLUMN</h1>
+        </div>
+      </div>
+      <div class="list-head__bar">
+        <ol class="breadcrumb"><li><a href="index.html">HOME</a></li><li>COLUMN</li></ol>
+      <ul class="list-head__tabs" data-filter-group aria-label="絞り込み">
+        <li><button type="button" data-filter="all" aria-pressed="true">ALL</button></li>
+        <li><button type="button" data-filter="life" aria-pressed="false">Life is a Journey</button></li>
+        <li><button type="button" data-filter="otokotabi" aria-pressed="false">魁!!!男旅</button></li>
+        <li><button type="button" data-filter="mirror" aria-pressed="false">Man in the Mirror</button></li>
+        <li><button type="button" data-filter="physique" aria-pressed="false">King&#x27;s Physique</button></li>
+      </ul>
+      </div>
+    </div>
+  </section>
+  <section class="list-body">
+    <div class="container">
+      <div class="rhythm" data-filter-list>
+<a class="piece rhythm__item piece--overlay" href="posts/20200703-life-is-a-journey-22.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200623_03_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-07-03">2020.07.03</time></p><h3 class="piece__title">LIFE IS A JOURNEY #022</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200702-life-is-a-journey-21.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/200623_02_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-07-02">2020.07.02</time></p><h3 class="piece__title">LIFE IS A JOURNEY #021</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200701-life-is-a-journey-020.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/200623_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-07-01">2020.07.01</time></p><h3 class="piece__title">LIFE IS A JOURNEY #020</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200625-life-is-a-journey-19.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200616_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-25">2020.06.25</time></p><h3 class="piece__title">LIFE IS A JOURNEY #019</h3><p class="piece__sub">Actress/ Model </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200624-life-is-a-journey-18.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/200622_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-24">2020.06.24</time></p><h3 class="piece__title">LIFE IS A JOURNEY ♯018</h3><p class="piece__sub">Musician </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200618-life-is-a-journey-17.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/pc_top20200614.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-18">2020.06.18</time></p><h3 class="piece__title">LIFE IS A JOURNEY #017</h3><p class="piece__sub">Actor/ Photographer </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200609-life-is-a-journey-16.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200605_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-09">2020.06.09</time></p><h3 class="piece__title">LIFE IS A JOURNEY #016</h3><p class="piece__sub">Reggae DeeJay </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200605-life-is-a-journey-15.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200603_pc_2.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-05">2020.06.05</time></p><h3 class="piece__title">LIFE IS A JOURNEY #015</h3><p class="piece__sub">Model/ TV personality </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200604-life-is-a-journey-14.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200603_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-04">2020.06.04</time></p><h3 class="piece__title">LIFE IS A JOURNEY #014</h3><p class="piece__sub">Actor/ Artist </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200603-life-is-a-journey-13.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200601_pc_2.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-03">2020.06.03</time></p><h3 class="piece__title">LIFE IS A JOURNEY #013</h3><p class="piece__sub">Actor/ Artist </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200602-life-is-a-journey-12.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/06/20200601_pc_1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-02">2020.06.02</time></p><h3 class="piece__title">LIFE IS A JOURNEY #012</h3><p class="piece__sub">Kensaku Kakimoto</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200601-life-is-a-journey-11.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200529_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-06-01">2020.06.01</time></p><h3 class="piece__title">LIFE IS A JOURNEY #011</h3><p class="piece__sub">Momoko Fukuchi</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200530-life-is-a-journey-10.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200529_pc_2.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-30">2020.05.30</time></p><h3 class="piece__title">LIFE IS A JOURNEY #010</h3><p class="piece__sub">Shogen</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200525-life-is-a-journey-9.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200525_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-25">2020.05.25</time></p><h3 class="piece__title">LIFE IS A JOURNEY #009</h3><p class="piece__sub">DOZAN11</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200523-life-is-a-journey-8.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200522_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-23">2020.05.23</time></p><h3 class="piece__title">LIFE IS A JOURNEY #008</h3><p class="piece__sub">Junpei Mizobata</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200522-life-is-a-journey-7.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200520_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-22">2020.05.22</time></p><h3 class="piece__title">LIFE IS A JOURNEY #007</h3><p class="piece__sub">Hiroyuki Ikeuchi</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200520-life-is-a-journey-6.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200519_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-20">2020.05.20</time></p><h3 class="piece__title">LIFE IS A JOURNEY #006</h3><p class="piece__sub">Kaito Yoshimura</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20200516-life-is-a-journey-5.html" data-cat="life">
+  <figure class="piece__media"><img src="../shared/img/w800/2020/05/20200514_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Life is a Journey</span><time datetime="2020-05-16">2020.05.16</time></p><h3 class="piece__title">LIFE IS A JOURNEY #005</h3><p class="piece__sub">Yuya Yagira</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20191217-sakigake-otokotabi-introduction.html" data-cat="otokotabi">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/12/191214_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>魁!!!男旅</span><time datetime="2019-12-17">2019.12.17</time></p><h3 class="piece__title">Bakkapakker&#x27;s Introduction</h3><p class="piece__sub">魁!!! 男旅〜ギンギンに旅する大人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20191029-sakigake-otokotabi-ex.html" data-cat="otokotabi">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/10/191029_top.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>魁!!!男旅</span><time datetime="2019-10-29">2019.10.29</time></p><h3 class="piece__title">番外編 Tokyo Night Cruising</h3><p class="piece__sub">魁!!! 男旅〜ギンギンに旅する大人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20191018-sakigake-otokotabi-6.html" data-cat="otokotabi">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/10/191017_top.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>魁!!!男旅</span><time datetime="2019-10-18">2019.10.18</time></p><h3 class="piece__title">Vol.6 宿泊施設の選び方</h3><p class="piece__sub">魁!!! 男旅〜ギンギンに旅する大人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20190726-man-in-the-mirror-2.html" data-cat="mirror">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/07/mitm0724_main.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Man in the Mirror</span><time datetime="2019-07-26">2019.07.26</time></p><h3 class="piece__title">Man In The Mirror Vol.1</h3><p class="piece__sub">-Kaito Yoshimura-</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20190714-man-in-the-mirror.html" data-cat="mirror">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/07/Man-in-the-Mirror-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Man in the Mirror</span><time datetime="2019-07-14">2019.07.14</time></p><h3 class="piece__title">Man in the Mirror</h3></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20190806-kings-phisique-2.html" data-cat="physique">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/08/20190731_pctop.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>King&#x27;s Physique</span><time datetime="2019-08-06">2019.08.06</time></p><h3 class="piece__title">Ethan Schellin</h3><p class="piece__sub">King&#x27;s Physique</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20190714-kings-phisique.html" data-cat="physique">
+  <figure class="piece__media"><img src="../shared/img/w800/2019/07/Kings-Phisique-3.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>King&#x27;s Physique</span><time datetime="2019-07-14">2019.07.14</time></p><h3 class="piece__title">King&#x27;s Phisique</h3></div>
+</a>
+      </div>
+      <button class="load-more" type="button">MORE STORIES<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="index.html"><img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="travel.html">DOMESTIC</a></dd>
+      <dd><a href="travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="column.html">魁!!!男旅</a></dd>
+      <dd><a href="column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../index.html">MOCK</a>
+  <a href="../a/column.html">A案</a>
+  <a href="../b/column.html" aria-current="page">B案</a>
+  <a href="../../category/column/index.html">現行</a>
+</nav>
+
+<script src="../shared/js/nav.js"></script>
+<script src="../shared/js/slider.js"></script>
+<script src="../shared/js/media.js"></script>
+<script src="../shared/js/filter.js"></script>
+<script src="../shared/js/gallery.js"></script>
+<script src="../shared/js/carousel.js"></script>
+<script src="../shared/js/video-modal.js"></script>
+<script src="../shared/js/stack.js"></script>
+<script src="../shared/js/pin-scroll.js"></script>
+<script src="../shared/js/split-scroll.js"></script>
+<script src="../shared/js/latest-slide.js"></script>
+<script src="../shared/js/notice.js"></script>
+<script src="../shared/js/motion.js"></script>
+</body>
+</html>

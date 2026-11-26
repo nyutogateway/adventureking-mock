@@ -1,0 +1,114 @@
+/* ==========================================================
+   A案 section.css — 各段のレイアウト（LATEST / INTERVIEW / TRAVEL / COLUMN）
+   ========================================================== */
+
+/* ---------- LATEST：大1枚＋小2枚、その下に3枚 ---------- */
+.latest-grid {
+  display: grid;
+  gap: clamp(12px, 1.6vw, 24px);
+}
+
+@media (min-width: 768px) {
+  .latest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .latest-grid .card--feature {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .latest-grid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .latest-grid > .card {
+    grid-column: span 4;
+  }
+
+  .latest-grid .card--feature {
+    grid-column: 1 / span 8;
+    grid-row: span 2;
+  }
+
+  .latest-grid .card--feature .card__media {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+}
+
+/* ---------- スライダー（INTERVIEW / COVER 共通） ---------- */
+.slider__track {
+  display: grid;
+  grid-auto-flow: column;
+  gap: clamp(12px, 1.6vw, 24px);
+  padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  scrollbar-width: none;
+}
+
+.slider__track::-webkit-scrollbar {
+  display: none;
+}
+
+.slider__track > li {
+  scroll-snap-align: start;
+}
+
+.slider__controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.slider__button {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: border-color 0.3s, background 0.3s, color 0.3s;
+}
+
+.slider__button:hover:not(:disabled) {
+  opacity: 0.6;
+}
+
+.slider__button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* INTERVIEW：雑誌のページをめくるような縦長カード */
+.interview-track {
+  grid-auto-columns: 78vw;
+}
+
+@media (min-width: 768px) {
+  .interview-track {
+    grid-auto-columns: 42vw;
+  }
+}
+
+@media (min-width: 1200px) {
+  .interview-track {
+    grid-auto-columns: min(30vw, 440px);
+  }
+}
+
+/* ---------- TRAVEL / COLUMN：3枚並び ---------- */
+.trio {
+  display: grid;
+  gap: clamp(12px, 1.6vw, 24px);
+}
+
+@media (min-width: 768px) {
+  .trio {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

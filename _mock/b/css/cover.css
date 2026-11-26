@@ -1,0 +1,104 @@
+/* ==========================================================
+   B案 cover.css — バックナンバーの表紙スライド
+   ========================================================== */
+.cover-track {
+  grid-auto-columns: 40vw;
+}
+
+@media (min-width: 768px) {
+  .cover-track {
+    grid-auto-columns: 20vw;
+  }
+}
+
+@media (min-width: 1200px) {
+  .cover-track {
+    grid-auto-columns: min(11.5vw, 190px);
+  }
+}
+
+.cover-item {
+  display: block;
+  transition: transform 0.5s var(--ease);
+}
+
+.cover-item img {
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
+  transition: transform 0.4s var(--ease);
+}
+
+.cover-item:hover {
+  transform: translateY(-6px); /* 背と光沢ごと浮く */
+}
+
+/* ---------- トップ：表紙を自動で流し続ける ----------
+   同じ並びを2回並べ、ちょうど半分だけ動かしてループさせる。
+   すき間は gap ではなく各表紙の右側の余白でとる（半分の位置がずれないように） */
+.marquee {
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 140s linear infinite;
+}
+
+.marquee__track > li {
+  flex: none;
+  width: clamp(120px, 11vw, 170px);
+  padding-right: clamp(14px, 1.6vw, 24px);
+  box-sizing: content-box;
+}
+
+/* 1冊おきに少し下げる（40冊なので、ループのつなぎ目でもずれない） */
+.marquee__track > li:nth-child(even) {
+  margin-top: 40px;
+}
+
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* 動きを減らす設定では流さず、手で横にスクロールできるようにする */
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+  }
+
+  .marquee__track {
+    animation: none;
+  }
+
+  .marquee__track > li[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* BACK NUMBER（トップ）：自動では流さず、手で横に送って見る */
+.marquee {
+  overflow-x: auto;
+  scroll-padding-inline: var(--gutter); /* 止まる位置を余白の内側に（1冊目が端にくっつかないように） */
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.marquee::-webkit-scrollbar {
+  display: none;
+}
+
+.marquee__track {
+  animation: none;
+  padding-inline: var(--gutter);
+}
+
+.marquee__track > li {
+  scroll-snap-align: start;
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEAUTIFUL BRUSSELS | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2016/11/BEAUTIFUL-BRUSSELS.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">TRAVEL</p>
+    <h1 class="post-hero__title">BEAUTIFUL BRUSSELS</h1>
+    <p class="post-hero__sub"></p>
+    <p class="post-hero__date"><time datetime="2016-11-07">2016.11.07</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2016%2F11%2F07%2Fbeautiful-brussels%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2016%2F11%2F07%2Fbeautiful-brussels%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>ロワイヤル広場。ブリュッセル公園を中心に王宮、国会議事堂、図書館、美術館などが立ち並び、ひときわ優雅な雰囲気が漂う。</p>
+<p>ベルギーの首都でありEU本部がおかれているヨーロッパの心臓、ブリュッセル。世界遺産にも登録された美しい景観と歴史がおりなす数々の文化に育まれた輝ける街だ。</p>
+<p>ここで出会ったのは建築、食、デザインなど素晴らしい芸術の数々と、街の人たちの気さくで温かい笑顔。今回は旅をこよなく愛する森下悠里を迎え、ブリュッセルの魅力をお伝えしよう。</p>
+<p>Traveller: Yuuri Morishita Photo: Yusuke Kinaka/ Makiko Yamamoto Cooperation: Wallonie-Bruxelles Tourisme/ Turkish Airlines</p>
+<h2 class="post-heading">WALK AROUND BRUSSELS</h2>
+<h2 class="post-heading">ブリュッセルは街歩きが楽しい。</h2>
+<p>ブリュッセルは街歩きが楽しい。ブリュッセルの中心部、中世の面影を感じるグランプラス広場、ヨーロッパ最古の高級ショッピングアーケードであるガルリ・サンチュベール、掘り出し物がみつかるジュ・ド・バル広場の蚤の市なども徒歩圏内。至る所にお洒落なカフェやレストランがあるので疲れたときはベルギービールやスイーツでひと休みを。</p>
+<p>ゴシック建築が荘厳なサンミッシェル大聖堂</p>
+<p>ヨーロッパ最古のアーケード、ガルリ・サンチュベール。老舗チョコレートからベルギー王室御用達であり世界最古のラグジュアリーレザーグッズブランドDELBAUX（デルヴォー）まで、ベルギーならではの店が軒を連ねる。このアーケード、その昔は芸術家やジャーナリストのたまり場だったのだとか。</p>
+<p>グランプラス広場から広がる小径にはそれぞれ異なる趣をみつけることができる。</p>
+<p>アパレルストアやビンテージショップがが立ち並ぶシャルトルー通り。観光客というよりも地元のファッショニスタが多くあつまる場所だ。特集最後のファッションスナップもここで敢行。</p>
+<h2 class="post-heading">BRUSSELS MAKES US HUNGRY!!</h2>
+<h2 class="post-heading">ここにきたら胃袋はいくつあっても足らない!!</h2>
+<p>ブリュッセルは食の楽園。一般的にはチョコレートやワッフル、ビールがあまりにも有名だが、いやいやそれはほんの一部。我々が体験した食の驚きは「全て美味しい！」ということ。旅から帰ると必ず聞かれる「どれが一番美味しかった？」という問いに一言で答えるのは実に難しい。ムール貝に人生で一番美味しいと感じたフライドポテト（実はフレンチフライはベルギー発だったのはご存知だろうか）、骨付きの塊肉とろとろに煮込み、クレイフィッシュ、フォアグラソテー、フレッシュすぎて頬が幾度も落ちるオイスター、青空のもと豪快にかぶりつきたいライスタルト…何の変哲も無いパン一つでも食べ始めたらとまらない美味しさなのだから！</p>
+<p>デュルビュイに来たら必ず訪れたいレストランル・サングリエ・デ・ザルデンヌ （Le Sanglier Des Ardennes）。ここは４つ星の王室御用たちのホテル&amp;レストランで皇太子ご夫婦もいらっしゃった場所だ。世界の美食家があつまる当レストランでは何を食べても絶品の一言。</p>
+<p>1893年創業の老舗ムール貝専門レストラン「Chez LEON（シェ・レオン）」新鮮なオイスターやムール貝をベルギービールとともに。</p>
+<p>ブリュッセルの有名ショコラティエ「Laurent Gerbaud」ではチョコレートのテイスティングやオリジナルチョコレート作りを体験できる</p>
+<p>ベルギー南部のワロン地方にある世界一小さな街、デュルビュイは美食の街として知られる。</p>
+<p>プチシュークリームにベルギーチョコレートをたっぷりとかけた幸せな一皿</p>
+<p>ベルギーの伝統的なデザート、ライスプディングのタルト。ミルクの優しい風味にどこか懐かしい気持ちに。</p>
+<p>ベルギーと言えばビール。1200以上もの地ビールがあるこの国では土地によって味わいが異なるので飲み比べが実に楽しい。</p>
+<p>骨つき肉をとろとろになるまで煮込み旨味を凝縮した至極の一皿。</p>
+<h2 class="post-heading">THE BEAUTIFUL SCENERIES</h2>
+<h2 class="post-heading">言葉を失うほど美しい景色たち</h2>
+<p>楽器サックスが生まれた街、ディナンにてムーズ川と城砦を臨む。</p>
+<p>ワロン地方ナミュールにあるアンヌヴォワ城の庭園。重要文化財に指定されたこの庭は手入れが行き届いた28ヘクタールの土地に250年間絶え間なく流れ続ける水が四季折々の美しさを呈する。</p>
+<p>まるでおとぎ話の世界に迷い込んだかのような気持ちになるデュルビュイの街並。この世界で一番小さい街には美食家たちをうならせるレストランやカフェが立ち並ぶ。たんぽぽジャムなどを扱う食料品店やアンティークショップなど、お土産探しにもうってつけの街だ。</p>
+<h2 class="post-heading">THE MOST BEAUTIFUL CIRCUIT IN THE WORLD!</h2>
+<p>スパの語源となった美と癒しの水の町、Spa（スパ）。近郊のスパ・フランコルシャンのサーキットでは毎年9月にF1グランプリが開催され、今年はレッドブルレーシングが優勝した。豊かな森林の地形を活かしたなだらかな勾配が特徴の当サーキットはレーサーたちに「世界一美しいサーキット」と呼ばれ愛されてつづけている。</p>
+<h2 class="post-heading">BRUSSELS SOPHISTICATED FASHION CITY</h2>
+<h2 class="post-heading">洗練されたファッションに出会える街、ブリュッセル</h2>
+<p>ブリュッセルを歩いていて一番感じること、それは街の人々がみなお洒落だということだ。流行を追いかけるのではなく頑張りすぎず自分に似合う服を気持ちよく着こなす…ファッションの原点とも言えるこの考え方。ブリュッセルでは当たり前のようにそれぞれが「自分のスタイル」をもち、お洒落を楽しんでいる。最先端と伝統のミックス、目や髪の色に合った色のチョイス、オーセンティックなスタイルに自分らしさを表現するアクセント…センスが光る上品なスタイリングは一朝一夕では身に付かないのだろうなとふと思う。建築、そう、それらは食、街並…全てが芸術といえるブリュッセルの街に生きているからこそ育まれた美的感性なのだから。美しい街は、素晴らしいスタイルを生み出すのだ。</p>
+<h2 class="post-heading">ISABELLE BAJART</h2>
+<h2 class="post-heading">ハイブランドヴィンテージの宝庫</h2>
+<p>ファッションの街、ブリュッセルではヴィンテージショップ巡りは必須。ここイザベル ベジャールはヨーロッパのハイブランドを多数取り扱う。よい状態で保たれたルイ・ヴィトンやエルメス、サンローランなどが200ユーロほどで手に入るのだから！ それらアイテムはアンティークな店内にさりげなく陳列されているので時間をかけてじっくり宝探しを楽しもう。写真のスタッフは元々ハイブランドでヘッドウエアのデザイナーというファッション畑出身。当然デザイナーやブランドにも相当詳しいので（歴代のデザイナーや年代なんかも頭にインプットされていた！）、彼との会話も楽しみの一つ。</p>
+<p>Shop info: Adress:25 Rue des Chartreux Kartuizersstraat 25 1000 Brussels Open:Monday-Tuesday: 12.00-19.00. Wednesday-Saturday: 11.00-19.00. Closed on Sunday Web: www.isabellebajart.be</p>
+<h2 class="post-heading">STIJL</h2>
+<h2 class="post-heading">ダンサール通りの老舗セレクトショップ</h2>
+<p>ファッションに興味があるならはダンサール通り散策は外せない。中でも74番地にあるセレクトショップ「STIJL(スタイル)」は、この界隈にモードの風をいち早く吹き込んだパイオニア的な存在。ドリス•ヴァン•ノッテン、アン•ドゥムルメステール、クザビエ•デルクールといったベルギーの気鋭デザイナーの新作を豊富に扱っている。広く開放的な店内にはベルギー以外のブランドも多く取り揃えており、海外では入手困難なアイテムを見つけることができる可能性も高い。</p>
+<p>Shop info: Adress:Rue A. Dansaertstraat 74, 1000 Brussels Open:monday to saturday from 10:30 am till 6:30 pm Web: www.stijl.be</p>
+<h2 class="post-heading">BRUSSELS FASHION SNAP</h2>
+<p>Emma 学生</p>
+<p>スポーティーなスタイルで颯爽と街を歩く姿に目を奪われて思わず声をかけた。ブラック&amp;ホワイトにネイビーのロングカーディガンを合わせスポーティーなスタイルに気品を感じさせる。</p>
+<p>Lucas 家具デザイナー</p>
+<p>グレーのグラデーションコーディネイトをキャップとブーツのブラックで引き締めて。ジャストサイズのTシャツがシャープなボディラインをゴージャスに見せている。</p>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#TRAVEL</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20161001-adventure-japan-oirase-keiryu.html"><span class="pager__dir">PREV</span><span class="pager__title">ADVENTURE JAPAN -Oirase Keiryu-</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20170113-colors-in-macao.html"><span class="pager__dir">NEXT</span><span class="pager__title">COLORS IN MACAO</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20161107-beautiful-brussels.html">A案</a>
+  <a href="../../b/posts/20161107-beautiful-brussels.html" aria-current="page">B案</a>
+  <a href="../../../2016/11/07/beautiful-brussels/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星のや京都（記事） | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../shared/js/fonts.js"></script>
+<script src="../shared/js/theme.js"></script>
+<script src="../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../shared/css/reset.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/card.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/media.css">
+<link rel="stylesheet" href="css/cover.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/parts.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="../shared/css/print.css">
+<link rel="stylesheet" href="../shared/css/modal.css">
+<link rel="stylesheet" href="css/article.css">
+<link rel="stylesheet" href="../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="index.html">
+      <img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="list.html">INTERVIEW</a></li>
+        <li><a href="travel.html">TRAVEL</a></li>
+        <li><a href="column.html">COLUMN</a></li>
+        <li><a href="video.html">VIDEO</a></li>
+        <li><a href="index.html#voice">VOICE</a></li>
+        <li><a href="backnumber.html">COVER</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="list.html">INTERVIEW</a></dt>
+        <dd><a href="list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="travel.html">TRAVEL</a></dt>
+        <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="travel.html">DOMESTIC</a></dd>
+        <dd><a href="travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="column.html">COLUMN</a></dt>
+        <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="column.html">魁!!!男旅</a></dd>
+        <dd><a href="column.html">Man In The Mirror</a></dd>
+        <dd><a href="column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="index.html#media">MEDIA</a></dt>
+        <dd><a href="video.html">VIDEO</a></dd>
+        <dd><a href="index.html#voice">VOICE</a></dd>
+        <dd><a href="backnumber.html">COVER</a></dd>
+        <dd><a href="about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../shared/img/w1600/2023/12/IMG_5708.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ADVENTURE JAPAN</p>
+    <h1 class="post-hero__title">星のや京都</h1>
+    <p class="post-hero__sub">平安貴族の“みやび”に包まれる場所</p>
+    <p class="post-hero__date"><time datetime="2023-12-25">2023.12.25</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">“その瞬間の特等席へ。”をコンセプトに、各施設ごとの独創的なテーマで、圧倒的非日常を提供する星のやブランドは、現在国内に6施設、海外に2施設を展開している。</p>
+<p class="post-lead">今回訪れたのは、平安貴族が興じた嵐山にたたずむ”水辺の私邸”という表現が言い得て妙な「星のや京都」。</p>
+<p class="post-lead">樹齢400年のオオモミジの下、源氏物語に描かれる雅な舞と雅楽の幽玄の音色を楽しむ「星のや紅葉賀(もみじのが)」で古の貴族時代に想いを馳せて。</p>
+        <div class="post-meta">
+          <p class="post-credit">Photo/ text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2023%2F12%2F25%2F%E6%98%9F%E3%81%AE%E3%82%84%E4%BA%AC%E9%83%BD%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2023%2F12%2F25%2F%E6%98%9F%E3%81%AE%E3%82%84%E4%BA%AC%E9%83%BD%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">「星のや紅葉賀(もみじのが)」</h2>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2023/12/IMG_5935.jpg.avif" alt="" loading="lazy"></figure>
+<p>紫式部が著した日本最古の長編小説『源氏物語』。そこにはさまざまな人間模様もさることながら、四季折々の京の様子が美しい文章でしたためられている。</p>
+<p>『源氏物語』第７帖「紅葉賀」もそのひとつ。美しく色づく紅葉の下、光源氏が煌びやかな装束を身に纏い舞いあげる「青海波(せいがいは)」は、舞姿と装束ともに、雅楽の舞の中で最も優美華麗であるといわれているほど。</p>
+<p>星のや京都の奥の庭では、秋になると樹齢400年のオオモミジが深紅に色づき、その光景はまさに「紅葉賀」を思わせる。</p>
+<p>白河上皇が「大井川 ふるき流れを たづねきて 嵐の山の もみぢをぞ見る」と詠んだほどに、古くから紅葉の名所といわれてきた、ここ嵐山は、我々を『源氏物語』の世界にどっぷりと浸らせてくれることだろう。</p>
+<h2 class="post-heading">星のや京都で体感する「圧倒的非日常」</h2>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2023/12/IMG_5998.jpg.avif" alt="" loading="lazy"></figure>
+<p>「水辺の私邸で時を忘れる」をコンセプトに掲げる星のや京都。</p>
+<p>宿へのアプローチから圧倒的非日常な驚きで我々を迎えてくれる。</p>
+<p>渡月橋のほとりにある星のや京都舟待合にてチェックイン、そこからオリジナルの船で嵐山の名所・渡月橋の賑わいを背に、船で大堰川を溯ること約15分、渓谷に建つ星のや京都が眼前に現れる。</p>
+<p>全室リバービューの客室は25室。</p>
+<p>100年前の建築が残る和室の室礼や窓からの景色は、かつての日本人の生活そのままに正座の低い目線から最も美しく見えるよう作られており、大堰川や小倉山など四季折々の嵐峡の風景を楽しむことができる。</p>
+<figure class="post-photo post-photo--wide"><img src="../shared/img/w1600/2023/12/IMG_5989.jpg.avif" alt="" loading="lazy"></figure>
+<p>職人の伝統的な技と日本が誇る季節の移ろいの繊細な美しさを余すことなく味わえる、唯一無二の滞在を楽しんで。</p>
+<h2 class="post-heading">四季折々の“口福”</h2>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2023/12/IMG_5782-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<p>京都への旅でもっとも楽しみなのは、やはり食事だろう。</p>
+<p>星のや京都ダイニングでは自然の移ろいに触れ、身も心も悦ぶ会席料理「嵐峡の滋味」が提供される。</p>
+<p>見た目の美しさ、味のきめ細やかさはもちろん、そこに“季節”がふんだんに詰め込まれており目でも口でも“今の季節”を余すことなく堪能できるのが本当に素晴らしい。</p>
+<p>料理人のキビキビとした手捌きを眺めながら、芸術的な品々をいただけるカウンター席は、ぜひ体験してもらいたい。多忙なときをのぞけば、料理人自ら丁寧に料理や素材の説明をしてくださり、お陰でさらに口福が高まるというものだ。</p>
+<figure class="post-photo post-photo--wide"><img src="../shared/img/w1600/2023/12/IMG_5859.jpg.avif" alt="" loading="lazy"></figure>
+<p>旅館の朝食ほど日本人の心を満たしてくれるものはない。</p>
+<p>嵐峡の景色とともに客室で味わう朝食「朝鍋朝食」は、香り高い出汁とともに旬の野菜をたっぷりといただける健康的な朝ごはん。</p>
+<p>優雅な時間を遮ることなく、客室にていただけるのが本当に嬉しい。</p>
+<p>川のせせらぎや鳥の囀りをお供に、この上ない優雅な時間に身体も心も満たされて。</p>
+<h2 class="post-heading">平安文化になぞらえた彩り豊かなアクティビティ</h2>
+<p>四季折々の風光明媚な自然を愛でながら優雅な遊びに興じていた平安貴族たちになぞらえて。</p>
+<p>星のや京都では、日々の喧騒を忘れて平安貴族さながらに優雅な時間が過ごせるよう、京の文化や暦、奥嵐山の自然に触れるアクティビティが用意されている。</p>
+<figure class="post-photo post-photo--full"><img src="../shared/img/w1600/2023/12/IMG_5738.jpg.avif" alt="" loading="lazy"></figure>
+<p>毎日15:30〜17:30に「蔵」にて開催される『嵐峡のひととき』(無料)は、到着後のくつろぎのひとときとして利用したい。</p>
+<p>対岸に広がる小倉山にちなみ、小倉百人一首から季節ごとの歌を選定し、和菓子で表現。</p>
+<p>千年にわたり四季を彩る奥嵐山の情景を味わえるウェルカムスイーツだ。</p>
+<figure class="post-photo post-photo--wide"><img src="../shared/img/w1600/2023/12/IMG_5969.jpg.avif" alt="" loading="lazy"></figure>
+<p>『奥嵐山の源氏絵貝覆い』では、平安時代の貴族の遊びを体験できる。</p>
+<p>貝を合わせるだけではなく、貝に描かれた源氏物語の情景の説明も受けられるので、歴史好き、小説好きにはたまらないアクティビティだ。（¥2,420/ 前日20:00までに要予約）</p>
+<figure class="post-photo post-photo--column"><img src="../shared/img/w800/2023/12/IMG_5947.jpg.avif" alt="" loading="lazy"></figure>
+<p>毎朝ライブラリーラウンジで提供される『水辺のおめざ』は、平安貴族が愛した嵐山の景色を楽しみながら季節のおめざがいただける。</p>
+<p>今回は、平安貴族が紅葉狩りに行く前にお腹を満たしたという、乾飯を用いた餡菓子。ライブラリーラウンジの外にある『空中茶室』で、川を眺めていただくのもまたオツというもの。</p>
+<figure class="post-photo post-photo--column"><img src="../shared/img/w800/2023/12/IMG_5940.jpg.avif" alt="" loading="lazy"></figure>
+<p>星のや京都での滞在は、所作、言葉遣い、表現、味覚、建築、おもてなし…日本人が大切にしてきた繊細な感性をあらためて気が付かせてくれる。</p>
+<p>そして、京都を美しく彩る木々や花々を歌に詠んだ平安貴族たちのように、心豊かに生きていきたいと、ふと思うのだった。</p>
+        <aside class="info">
+          <p class="info__label">INFORMATION</p>
+          <h2 class="info__title">星のや京都</h2>
+          <dl class="info__list">
+            <div><dt>所在地</dt><dd>〒616-0007　京都府京都市西京区嵐山元録山町11-2</dd></div>
+<div><dt>電話</dt><dd>050-3134-8091（星のや総合予約）</dd></div>
+<div><dt>客室数</dt><dd>25室</dd></div>
+<div><dt>チェックイン</dt><dd>15:00～/チェックアウト：～12:00</dd></div>
+<div><dt>アクセス</dt><dd>阪急嵐山駅より徒歩約10分、京都南ICより車で約30分</dd></div>
+          </dl>
+        </aside>
+        <ul class="post-tags">
+          <li><a href="list.html">#星のや</a></li>
+          <li><a href="list.html">#京都</a></li>
+          <li><a href="list.html">#ADVENTURE JAPAN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="posts/20220206-post.html"><span class="pager__dir">PREV</span><span class="pager__title">界 ポロト</span></a>
+  <a class="pager__back" href="list.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="posts/20251118-laurent-perrier-tales-of-grand-siecle.html"><span class="pager__dir">NEXT</span><span class="pager__title">Laurent-Perrier</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="interview.html"><figure class="row__media"><img src="../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="posts/20260802-theinterview.html"><figure class="row__media"><img src="../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="posts/20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="posts/20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="posts/20251116-inoran-3.html"><figure class="row__media"><img src="../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="posts/20191228-steve-lilywhite.html"><figure class="row__media"><img src="../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="posts/20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="posts/20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="posts/20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+    <section class="post-gallery" data-gallery aria-roledescription="carousel" aria-labelledby="gallery-title">
+      <div class="container">
+        <p class="post-gallery__title" id="gallery-title">Gallery</p>
+        <div class="gallery">
+          <div class="gallery__stage" tabindex="0">
+            <ul class="gallery__slides">
+              <li class="gallery__slide is-active" aria-hidden="false"><img src="../shared/img/w1600/2023/12/IMG_5935.jpg.avif" alt="写真 1" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5998.jpg.avif" alt="写真 2" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5989.jpg.avif" alt="写真 3" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5782-scaled.jpg.avif" alt="写真 4" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5859.jpg.avif" alt="写真 5" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5738.jpg.avif" alt="写真 6" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5969.jpg.avif" alt="写真 7" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5947.jpg.avif" alt="写真 8" loading="lazy"></li>
+              <li class="gallery__slide" aria-hidden="true"><img src="../shared/img/w1600/2023/12/IMG_5940.jpg.avif" alt="写真 9" loading="lazy"></li>
+            </ul>
+            <button class="gallery__nav gallery__nav--prev" type="button" data-gallery-prev aria-label="前の写真"><svg width="22" height="22" aria-hidden="true"><use href="#i-prev"/></svg></button>
+            <button class="gallery__nav gallery__nav--next" type="button" data-gallery-next aria-label="次の写真"><svg width="22" height="22" aria-hidden="true"><use href="#i-next"/></svg></button>
+          </div>
+          <p class="gallery__count"><span data-gallery-current>01</span><span class="gallery__total"> / 09</span></p>
+          <ul class="gallery__thumbs">
+            <li><button type="button" data-gallery-thumb aria-label="写真 1" aria-current="true"><img src="../shared/img/w320/2023/12/IMG_5935.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 2" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5998.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 3" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5989.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 4" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5782-scaled.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 5" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5859.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 6" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5738.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 7" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5969.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 8" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5947.jpg.avif" alt="" loading="lazy"></button></li>
+            <li><button type="button" data-gallery-thumb aria-label="写真 9" aria-current="false"><img src="../shared/img/w1600/2023/12/IMG_5940.jpg.avif" alt="" loading="lazy"></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="posts/20230327-flowerislandresort.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2023/03/f5c45cbfe652d3843f264dc8300c0e4c.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Travel</span><time datetime="2023-03-27">2023.03.27</time></p><h3 class="piece__title">The best hideaway - Flower Island Resort</h3><p class="piece__sub">地図にない楽園を求めて</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20230416-hidden-gems-of-negros.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2023/04/08bea59d6c0314eee93d1cc95f9f168c.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Travel</span><time datetime="2023-04-16">2023.04.16</time></p><h3 class="piece__title">Hidden Gems of Negros</h3><p class="piece__sub">An Introduction to Filipino Food Culture </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="posts/20260109-gastronomy-in-madrid-vol-1.html">
+  <figure class="piece__media"><img src="../shared/img/w800/2026/01/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-09">2026.01.09</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.1</h3><p class="piece__sub">市場という名の美食空間</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="index.html"><img src="../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="travel.html">DOMESTIC</a></dd>
+      <dd><a href="travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="column.html">魁!!!男旅</a></dd>
+      <dd><a href="column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../index.html">MOCK</a>
+  <a href="../a/article.html">A案</a>
+  <a href="../b/article.html" aria-current="page">B案</a>
+  <a href="../../2023/12/25/星のや京都/index.html">現行</a>
+</nav>
+
+<script src="../shared/js/nav.js"></script>
+<script src="../shared/js/slider.js"></script>
+<script src="../shared/js/media.js"></script>
+<script src="../shared/js/filter.js"></script>
+<script src="../shared/js/gallery.js"></script>
+<script src="../shared/js/carousel.js"></script>
+<script src="../shared/js/video-modal.js"></script>
+<script src="../shared/js/stack.js"></script>
+<script src="../shared/js/pin-scroll.js"></script>
+<script src="../shared/js/split-scroll.js"></script>
+<script src="../shared/js/latest-slide.js"></script>
+<script src="../shared/js/notice.js"></script>
+<script src="../shared/js/motion.js"></script>
+</body>
+</html>

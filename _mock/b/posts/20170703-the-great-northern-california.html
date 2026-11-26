@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE GREAT NORTHERN CALIFORNIA | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2017/07/THE-GREAT-NORTHERN-CALIFORNIA.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">TRAVEL</p>
+    <h1 class="post-hero__title">THE GREAT NORTHERN CALIFORNIA</h1>
+    <p class="post-hero__sub"></p>
+    <p class="post-hero__date"><time datetime="2017-07-03">2017.07.03</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2017%2F07%2F03%2Fthe-great-northern-california%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2017%2F07%2F03%2Fthe-great-northern-california%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">北カリフォルニア、そこには気の遠くなるような昔からの大自然が今も生き続けている場所がある。</h2>
+<h2 class="post-heading">ネイティヴアメリカンたちが聖地としてあがめてきたエリアでは、表現に困るほどの不思議な体験をすることになった。</h2>
+<h2 class="post-heading">地球の偉大なエネルギーを感じる旅へ、いざ。</h2>
+<p>Photo, text: Makiko Yamamoto Cooperation: カリフォルニア観光局 / ユナイテッド航空</p>
+<p>聖山マウントシャスタの5合目にて。初夏であるにも関わらず深い残雪がみられるのは昨シーズンの豪雪のため。かすかに覗く黒い山肌が雄々しく我々を迎えてくれた。</p>
+<h2 class="post-heading">TRY TO TUNE UP MY MIND</h2>
+<h2 class="post-heading">本来の自分を取り戻す時間</h2>
+<p>①レッドウッド国立州立公園で出会ったオスのエルク。角は毎年生え変わるのだが、まだ初夏だったため角表面はベルベットのような質感なのだとか。</p>
+<p>北カリフォルニアにいくつかある国立、州立公園はそのスケールに圧倒される。数時間のトレイルの果てにもまだ全容を見いだすことのできないほど広大な敷地において、木々や滝が手つかずのようでちゃんと“保護”されているのだから素晴らしい。電波もあまり通じない、ましてや車の音さえも聴こえない…森に分け入るごとに少しずつ身体の毒が溶解し、息を吐くごとに毒素が流れ出ていくのを感じる。そして心は一切の雑念を排除し、ただ目の前の一歩を楽しんでいるのだ。余計な心配や不安と無縁だった子どもの頃のあの感覚、水や幹や葉や草の香りを嗅ぎ分けられたあの研ぎすまされた感覚が自分に蘇っているのを感じる。幸せとはモノや地位で得られるのではなく、“幸せだと気がつける心”を持っているかどうかなのではないだろうか。</p>
+<p>②McArthur-Burney Falls Memorial State Parkで出会った、先住民族が聖なる場所として大切にしてきたと言われる滝の一つ、バーニーフォールズ。</p>
+<p>③マウントシャスタにある「クリスタルガイザー」の源泉にて。誰がおいたのか、透明なクリスタルがぽつんと立っていた。</p>
+<p>④パシフィック・クレスト・トレイル（Pacific Crest Trail、略称PCT）はメキシコ国境からカナダ国境まで1600kmの長距離自然歩道。この全区間を歩ききるには4~6ヶ月を要するのだとか。この偉大な冒険にいつか挑戦してみたい。</p>
+<p>⑤レッドウッド国立州立公園では、レッドウッドの種子を発見。こんなに可愛いタネからあの巨木が育つのだ。</p>
+<h2 class="post-heading">CALIFORNIA DREAMING</h2>
+<h2 class="post-heading">夢か現(ルビ：うつつ)か幻か</h2>
+<p>カリフォルニアで最も好きな道路、PCH(Pacific Coast Highway)をゆったりとドライブ。最初にこの道を知ったのは、2014年、サンディエゴからサンフランシスコまでマスタングでロードトリップした時だった。往復10日程度のショートトリップだったものの、晴れたときは屋根を全開にして太陽と風を思いっきり楽しんだものだ。PCHは西海岸ぎりぎりに作られたtwisty &amp; trickyな道路であるが、その風光明媚さは世界中の旅人を魅了してやまない。さらにハイウェイの沿道に拓かれた町のピースな雰囲気とサーフカルチャーもこの道をトレンディに響かせている理由のひとつ。今回は北側からサンフランシスコへ南下したのだが、分厚い曇り空が美しく、えも言われぬ郷愁を添えていた。 ①砂上にそびえる橋がアイコンのフォートブラッグのビーチ。 ②フォートブラッグ南部のエルクにて。打ち寄せた波がまるでレースのような紋様を表わしていた。</p>
+<h2 class="post-heading">NOSTALGIA IN THE TWILIGHT</h2>
+<p>夕暮れのひとときをソノマカウンティのボデガベイの水辺で静かに過ごしてみる。ここはヒッチコックの映画『The Birds(鳥)』で一躍有名になった街であり、ソノマはワインカントリーとして世界的に名高い。沈みゆく太陽をみながら振り返る今回の旅。頭のシャッターで切り取られた場面が早くも懐かしさとともに脳内に広がる。切なさと感謝の気持ちを次の旅の原動力にしよう…胸の奥底がじわっとアツくなるのを感じた。</p>
+<p>①北カリフォルニアの小さな街、McCloudで出会った味のあるバス運転手さん</p>
+<p>②ソノマの醍醐味、ワインテイスティングはSonoma Coast Vineyardsで</p>
+<p>③Ricochet Ridge Ranchでは乗馬でビーチ散歩を楽しむことができる</p>
+<h2 class="post-heading">LIVE IN HARMONY WITH NATURE</h2>
+<p>北カリフォルニアの旅で私は終始心が揺さぶられつづけていた。マウントシャスタで体験したネイティヴアメリカンの儀式『スウェットロッジ』では自分の芯からの声を聞き、連日のトレッキングで1mgずつ心が軽く自由になるのを感じた。 見るもの触れるもの全てにこんなにも魂が呼応したのは初めてで、戸惑いと驚き、そして喜びと充実感など様々な感情が一気に押し寄せては消化されていくのだった。 目が冴えて眠れずにいたある夜、私はロッジを抜け出して森に入っていった。マウントシャスタの何者かに導かれるように、足取りは迷いなく、立ち止まりもせずにぐんぐん進んだ。人の光が一切届かない十分奥深い場所へたどり着いた私は、躊躇もなくその場に横になった。冷たいかと思った地面は、柔らかな冷ややかさで私の背中と接し、その優しさに安堵を覚えた。空を見上げると幾千もの星が瞬き、そして動き、違う生命体を眺めているかのようだった。 そのとき初めて“山鳴り”を聴いた。首都高速を上から覗いたときに聴こえるようなゴゴゴゴ、ビュービューという轟音が山全体をぐるぐると駆け巡っているのを聴いた。 ぼんやりと星を見ながらその巡回に耳を傾けていると、塊だったその音が次第に分解していった。何かが飛び回る飛行音、風が走り抜ける音、クリスタルボウルを指で撫でたときの超音波のような音、木々が揺れ、葉がこすれる音、動物たちの息づかい、それら一つひとつが明確に分かれて脳に届いてきた。 そう、実は色々な音が重なり合って“山鳴り”になっていた。 人間はこの大きな流れに生かされているのだと気がつき、そうしてこの雄大な自然の一連の流れに“溶け合いたい”と強く願った。「個がなくなってもいい、融合して溶けきりたい」 地球と会話すること、土地のパワーを感じることを初めて理解した。その先にあるまだ見ぬ世界を感じたいと思った。その時には“第3の目”でモノを見ることになるに違いない。その時までにもっと自分を研ぎすまさなくてはいけない。 横たわりながらそんなことを考えていたら、とてつもない眠気に襲われ、現実に引き戻された。それまで感じていた“宇宙”に名残惜しくさよならを告げ、私は夢見心地でロッジへと戻るのだった。</p>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#TRAVEL</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20170609-new-caledonia-stairway-to-heaven.html"><span class="pager__dir">PREV</span><span class="pager__title">NEW CALEDONIA, STAIRWAY TO HEAVEN 2</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20190913-yuya-yagira-in-the-philippines.html"><span class="pager__dir">NEXT</span><span class="pager__title">Yuya Yagira in the Philippines</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20170703-the-great-northern-california.html">A案</a>
+  <a href="../../b/posts/20170703-the-great-northern-california.html" aria-current="page">B案</a>
+  <a href="../../../2017/07/03/the-great-northern-california/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

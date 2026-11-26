@@ -1,0 +1,419 @@
+/* ==========================================================
+   A案 motion.css — アニメーション
+   ゆっくり、大きめに。写真は少し寄った状態から引いていく
+   （.has-motion は motion.js が付ける。JS が動かないときは何も隠さない）
+   ========================================================== */
+:root {
+  --motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- スクロールで出す ---------- */
+.has-motion .reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.9s var(--motion-ease) var(--reveal-delay, 0ms),
+    transform 1.2s var(--motion-ease) var(--reveal-delay, 0ms);
+}
+
+.has-motion .reveal.is-inview {
+  opacity: 1;
+  transform: none;
+}
+
+/* カードの写真：寄った状態から、ゆっくり引く */
+.has-motion .card.reveal .card__media img {
+  transition: transform 1.8s var(--motion-ease) var(--reveal-delay, 0ms), filter 0.6s var(--ease);
+}
+
+.has-motion .card.reveal:not(.is-inview) .card__media img {
+  transform: scale(1.1);
+}
+
+/* 英字の見出し：字間が締まりながら出る */
+.has-motion .sec-head.reveal .sec-head__en {
+  transition: letter-spacing 1.8s var(--motion-ease) var(--reveal-delay, 0ms);
+}
+
+.has-motion .sec-head.reveal:not(.is-inview) .sec-head__en {
+  letter-spacing: 0.24em;
+}
+
+/* 見出しの下線：左から伸びる */
+.has-motion .sec-head.reveal {
+  border-bottom-color: transparent;
+  background: linear-gradient(var(--line), var(--line)) no-repeat left bottom / 0% 1px;
+  transition:
+    opacity 0.9s var(--motion-ease) var(--reveal-delay, 0ms),
+    transform 1.2s var(--motion-ease) var(--reveal-delay, 0ms),
+    background-size 1.6s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 200ms);
+}
+
+.has-motion .sec-head.reveal.is-inview {
+  background-size: 100% 1px;
+}
+
+/* 記事の写真：少し暗い状態から明るく */
+.has-motion .post-photo.reveal img {
+  transition: filter 1.1s var(--motion-ease);
+}
+
+.has-motion .post-photo.reveal:not(.is-inview) img {
+  filter: brightness(0.6);
+}
+
+/* ---------- ファーストビュー（読み込み時） ---------- */
+/* トップ：重なった表紙が下から順に積まれ、右の文字が出る */
+.has-motion .stack {
+  transition: opacity 1.2s var(--motion-ease), transform 1.6s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .stack {
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+.has-motion .cover-hero__text {
+  transition: opacity 1.4s var(--motion-ease) 0.6s, transform 1.6s var(--motion-ease) 0.6s;
+}
+
+.has-motion:not(.is-loaded) .cover-hero__text {
+  opacity: 0;
+  transform: translateX(32px);
+}
+
+.has-motion .post-hero__text > * {
+  transition: opacity 1.4s var(--motion-ease), transform 1.6s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .post-hero__text > * {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.post-hero__text > :nth-child(1) { transition-delay: 0.5s; }
+.post-hero__text > :nth-child(2) { transition-delay: 0.62s; }
+.post-hero__text > :nth-child(3) { transition-delay: 0.74s; }
+.post-hero__text > :nth-child(4) { transition-delay: 0.86s; }
+
+/* 記事の冒頭：写真がゆっくり引いていく */
+.has-motion .post-hero__media img {
+  transition: transform 4s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .post-hero__media img {
+  transform: scale(1.12);
+}
+
+/* ABOUT の冒頭 */
+.has-motion .about-hero .container > * {
+  transition: opacity 1.6s var(--motion-ease), transform 1.8s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .about-hero .container > * {
+  opacity: 0;
+  transform: translateY(32px);
+}
+
+.about-hero .container > :nth-child(2) { transition-delay: 0.25s; }
+.about-hero .container > :nth-child(3) { transition-delay: 0.6s; }
+
+/* ---------- 視差（motion.js が --parallax を入れる） ---------- */
+.has-motion .post-hero__media,
+.has-motion .card--panorama .card__media,
+.has-motion .post-photo--full,
+.has-motion .feature__media {
+  overflow: hidden;
+}
+
+.has-motion .post-hero__media img,
+.has-motion .card--panorama .card__media img,
+.has-motion .post-photo--full img,
+.has-motion .feature__media img {
+  scale: 1.1;
+  translate: 0 var(--parallax, 0px);
+}
+
+/* ---------- 小さな動き ---------- */
+/* リンクの矢印が少し進む */
+.sec-head__more svg,
+.btn-line svg,
+.about-covers__link svg,
+.load-more svg {
+  transition: transform 0.4s var(--motion-ease);
+}
+
+.sec-head__more:hover svg,
+.btn-line:hover svg,
+.about-covers__link:hover svg,
+.load-more:hover svg {
+  transform: translateX(6px);
+}
+
+/* ---------- トップの新しい部品 ---------- */
+/* 見出し：イタリックの英字が左からすべり込む */
+.has-motion .ed-head.reveal .ed-head__title {
+  transition: transform 1.6s var(--motion-ease) var(--reveal-delay, 0ms);
+}
+
+.has-motion .ed-head.reveal:not(.is-inview) .ed-head__title {
+  transform: translateX(-64px);
+}
+
+/* 写真：寄った状態からゆっくり引く */
+.has-motion .piece.reveal .piece__media img {
+  transition: transform 1.8s var(--motion-ease) var(--reveal-delay, 0ms);
+}
+
+.has-motion .piece.reveal:not(.is-inview) .piece__media img {
+  transform: scale(1.1);
+}
+
+/* 人物のキャッチ（縦書き）は、写真が出たあとに上から降りてくる */
+.has-motion .piece--person.reveal .piece__catch {
+  transition: opacity 1.2s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 500ms), transform 1.4s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 500ms);
+}
+
+.has-motion .piece--person.reveal:not(.is-inview) .piece__catch {
+  opacity: 0;
+  transform: translateY(-24px);
+}
+
+/* VOICE のコピー：1行ずつ現れる */
+.has-motion .voice-head.reveal .voice-head__copy span {
+  transition: opacity 1.2s var(--motion-ease), transform 1.4s var(--motion-ease), clip-path 1.4s var(--motion-ease);
+  clip-path: inset(0 0 0 0);
+}
+
+.has-motion .voice-head.reveal:not(.is-inview) .voice-head__copy span {
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+}
+
+.voice-head__copy span:first-child { transition-delay: 0.3s; }
+.voice-head__copy span:last-child { transition-delay: 0.65s; }
+
+/* ==========================================================
+   hover — A案：ゆっくり溶けるように（長め・減速の強い曲線）
+   ========================================================== */
+:root {
+  --hover-ease: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* 文字のリンク・ボタン：薄くなるのを 0.7 秒かけて */
+:where(a, button) {
+  transition: opacity 0.7s var(--hover-ease), color 0.7s var(--hover-ease);
+}
+
+.sec-head__more,
+.chips a,
+.text-link,
+.follow__list a,
+.site-footer__nav a,
+.list-head__tabs a,
+.list-head__tabs button,
+.about-covers__link,
+.voice__list button,
+.video-filter button,
+.sublinks a,
+.carousel__button,
+.post-tags a,
+.pager__back,
+.gallery__nav,
+.gallery__thumbs button,
+.theme-toggle,
+.video-modal__link {
+  transition:
+    opacity 0.7s var(--hover-ease),
+    color 0.7s var(--hover-ease),
+    border-color 0.7s var(--hover-ease);
+}
+
+.btn-line,
+.load-more,
+.voice__toggle,
+.share a,
+.slider__button {
+  transition:
+    opacity 0.7s var(--hover-ease),
+    color 0.6s var(--hover-ease),
+    background-color 0.6s var(--hover-ease),
+    border-color 0.6s var(--hover-ease);
+}
+
+/* 「View all」：下線が右へ引いていき、離すと右から戻る */
+.ed-head__more,
+.page-top .text-link {
+  border-bottom: 0;
+  background: linear-gradient(currentColor, currentColor) no-repeat right bottom / 100% 1px;
+  transition: background-size 0.9s var(--hover-ease), opacity 0.7s var(--hover-ease);
+}
+
+.ed-head__more:hover,
+.page-top .text-link:hover {
+  opacity: 1;
+  background-size: 0% 1px;
+}
+
+/* 縦書きのレール型は線を左に引いているので、そのまま薄くする */
+@media (min-width: 900px) {
+  .ed-section .ed-head--rail .ed-head__more,
+  .related .ed-head--rail .ed-head__more {
+    background: none;
+  }
+
+  .ed-section .ed-head--rail .ed-head__more:hover,
+  .related .ed-head--rail .ed-head__more:hover {
+    opacity: 0.55;
+  }
+}
+
+/* 写真の寄り：ゆっくり寄って、ゆっくり戻る */
+.card__media img,
+.piece__media img,
+.video-card__media img,
+.voice-guest__photo img {
+  transition: transform 1.6s var(--motion-ease), filter 0.9s var(--hover-ease);
+}
+
+/* 出し終わったカードは、出すときの長い動きから hover 用の動きに切り替える（motion.js が .is-done を付ける） */
+.has-motion .card.reveal.is-done .card__media img,
+.has-motion .piece.reveal.is-done .piece__media img {
+  transition: transform 1.6s var(--motion-ease), filter 0.9s var(--hover-ease);
+}
+
+/* 表紙の浮き上がり */
+.issue-cover,
+.cover-item,
+.cover-item img {
+  transition: transform 0.9s var(--motion-ease);
+}
+
+
+/* ---------- トップの画面いっぱいの写真（読み込み時）：暗がりから、ゆっくり浮かび上がる ---------- */
+.has-motion .screen-hero__stage {
+  transition: opacity 1.6s var(--motion-ease), transform 2.4s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .screen-hero__stage {
+  opacity: 0;
+  transform: scale(1.04);
+}
+
+.has-motion .screen-hero__issue-label,
+.has-motion .screen-hero__cover,
+.has-motion .screen-hero__issue-more,
+.has-motion .screen-hero__nav {
+  transition: opacity 1.2s var(--motion-ease) 1s, transform 1.4s var(--motion-ease) 1s;
+}
+
+.has-motion:not(.is-loaded) .screen-hero__issue-label,
+.has-motion:not(.is-loaded) .screen-hero__cover,
+.has-motion:not(.is-loaded) .screen-hero__issue-more,
+.has-motion:not(.is-loaded) .screen-hero__nav {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.has-motion:not(.is-loaded) .screen-hero__text.is-active > span {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+
+/* ---------- 上へスクロールして戻るとき：上から下へ出す（motion.js が .from-above を付ける） ---------- */
+.has-motion .reveal.from-above:not(.is-inview) {
+  transform: translateY(-32px);
+}
+
+/* ==========================================================
+   画面遷移 — A案：暗転（ゆっくり溶けて、次のページが浮かび上がる）
+   （page-transition.js が .pt-out / .pt-in / .pt-in-go を付ける）
+   ========================================================== */
+:root {
+  --pt-out: 700ms; /* 幕が下りきるまで。この時間のあとに移動する */
+}
+
+html::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--bg);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+html.pt-in::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+html.pt-in-go::after {
+  visibility: visible;
+  opacity: 0;
+  transition: opacity 1.1s var(--motion-ease) 0.1s;
+}
+
+html.pt-out::after {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* 去るときは、本文が少し上へ流れてぼける */
+main {
+  transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1), filter 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+html.pt-out main {
+  transform: translateY(-24px);
+  filter: blur(4px);
+}
+
+/* 会話が左右から滑り込む途中で、横幅がはみ出さないように */
+.has-motion .chat {
+  overflow-x: clip;
+  overflow-clip-margin: 0;
+}
+
+/* ---------- 冒頭の写真：暗いところから、ゆっくり引きながら明るくなる。特集名は下から順に出る ---------- */
+.has-motion .issue-hero__bg img {
+  transition: transform 2.8s var(--motion-ease), filter 1.8s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .issue-hero__bg img {
+  transform: scale(1.12);
+  filter: brightness(0.2);
+}
+
+.has-motion .issue-hero__text > * {
+  transition: opacity 0.8s var(--motion-ease), transform 0.9s var(--motion-ease), clip-path 1.1s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .issue-hero__text > * {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+/* 特集名だけは、下から切り出すように */
+.has-motion .issue-hero__title {
+  clip-path: inset(-0.2em -0.2em -0.2em -0.2em);
+}
+
+.has-motion:not(.is-loaded) .issue-hero__title {
+  clip-path: inset(100% -0.2em -0.2em -0.2em);
+  transform: translateY(0.3em);
+}
+
+.has-motion .issue-hero__text > :nth-child(1) { transition-delay: 0.5s; }
+.has-motion .issue-hero__text > :nth-child(2) { transition-delay: 0.65s; }
+.has-motion .issue-hero__text > :nth-child(3) { transition-delay: 0.75s; }
+.has-motion .issue-hero__text > :nth-child(4) { transition-delay: 1s; }
+.has-motion .issue-hero__text > :nth-child(5) { transition-delay: 1.15s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .issue-hero__bg img { transform: none; }
+}
+

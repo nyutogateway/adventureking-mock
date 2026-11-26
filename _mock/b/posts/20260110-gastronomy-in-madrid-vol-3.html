@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gastronomy in Madrid Vol.3 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2026/01/PC.webp.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">OVERSEAS</p>
+    <h1 class="post-hero__title">Gastronomy in Madrid Vol.3</h1>
+    <p class="post-hero__sub">グラスの中にも存在するマドリードのガストロノミー</p>
+    <p class="post-hero__date"><time datetime="2026-01-10">2026.01.10</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">マドリードの都市景観を味わい尽くすには、ただレストランを巡るだけでは足りない。夜の帳が下りる頃、街は別の表情を見せる。食事の余韻を携え、バーのカウンターに腰を落ち着けるとき、都市のガストロノミーはワインやカクテルという新たな言語に置き換わる。今回の取材では、市内を代表する個性豊かな4つのバーを訪れ、その空間、思想、ドリンク体験を紡いだ。</p>
+        <div class="post-meta">
+          <p class="post-credit">Photo, text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2026%2F01%2F10%2Fgastronomy-in-madrid-vol-3%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2026%2F01%2F10%2Fgastronomy-in-madrid-vol-3%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2470-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">The Library Wine Boutique &amp; Cuisine</h2>
+<h2 class="post-heading">革新的なワイン体験と社交空間の融合</h2>
+<p>サラマンカ地区のプラド通り沿いに佇むこの新鋭スポットは、ワインの文化を多層的に体験させる場として設計されている。エントランスを抜けると、まず目に飛び込んでくるのは数千本に及ぶワインセレクション。ソムリエが手掛けるワインリストは、赤・白・ロゼ・スパークリング・甘口・フォーティファイドまで幅広く、約80種のグラスワインを揃える。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2478-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<p>バー部分はソーシャルな社交空間として計算されており、ワインとそれに寄り添うイベリコハムやスペイン産チーズなどのデリカシーが共鳴するように設計されている。ワインはただ飲む対象ではなく、会話と共に味わいを深めるための媒体として位置付けられていると感じられる。下階のプライベートクラブでは、希少なワインや作り手を招いたイベントも不定期で開催されており、都市のナイトカルチャーとワイン文化の橋渡しをしている。</p>
+<h2 class="post-heading">1862 Dry Bar</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2696-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">クラシックカクテルの伝統と居心地の良さ</h2>
+<p>中心部の細い通りに佇む1862 Dry Barは、クラシックカクテルの伝統を押し出すバーとして知られる。バーカウンターの背後に整然と並ぶボトル群は、時代を超えて愛されてきたカクテルの系譜を語る。訪れた夜も、赤い照明が落ち着いた空間を柔らかく照らし、初めてでも自然と肩の力が抜ける居心地の良さがあった。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2701-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここでは、マルガリータやパロマといった定番に加え、バーボンやアマーロを用いたシェイクドカクテルなど、クラシックの理解に基づいた一杯を楽しめる。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2026/01/IMG_2694-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<p>オーナーのアルベルト・マルティネスは元エンジニアだがカクテルに魅了されて当バーをオープン。このビルが1862年に建てられ、ここでジェリー・トーマスの最初のカクテル本が出版されたことに敬意を表し店名に引用したのだそう。スピークイージーなムードの中、歴史に思いを馳せる特別なひとときが約束される。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2026/01/MG_1096-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">Vinoteca En Copa de Balón – La Casita</h2>
+<h2 class="post-heading">ワイン愛好家とミクソロジストをつなぐハブ</h2>
+<p>サラマンカ地区でも特に洗練されたワインバー＆ワインクラブ。ここでは、スペイン各地のワインを中心に、丁寧にキュレーションされたリストをグラスやボトルで楽しむことができる。昼間はワインショップとしても機能し、選んだワインをそのまま店内で開けることも可能だ。店内は落ち着いた照明と木の質感で統一され、ワインのアロマが立ち上る空間は、歴史深いマドリードそのものを体現しているよう。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2410-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<p>マドリードでは、ワインは日常の延長にある。食事の前、人々は白ワインにベルムースを少量加えた一杯をアペリティフとして楽しむ。</p>
+<p>冷やした白に、ほろ苦さとハーブの香りを添えるだけ。特別な作法はなく、市場のカウンターでも近所のバルでも自然に交わされる。甘味、苦味、酸味が穏やかに重なり、食欲を静かに整える。</p>
+<p>構えず、急がず、会話とともに味わう…ベルムース入りの白ワインは、マドリードを訪れたら必ず体験して欲しい。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2026/01/IMG_2382-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">Devil’s Cut</h2>
+<h2 class="post-heading">モダン・ミクソロジーと文化の交差点</h2>
+<p>ラス・レトラス地区の路地奥に現れるDevil’s Cutは、国際的な mixology シーンで注目を集める一軒である。日本のミクソロジーの旗手として知られる後閑 信吾の監修によるカクテルは、伝統的な技法と現代的な感性を結合し、Jerez（シェリー）を巧みに取り入れた創造的な一杯を展開する。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2026/01/IMG_2391-200x300.jpg.avif" alt="" loading="lazy"></figure>
+<p>カウンターでは、ウェルカムドリンクとしてシェリーを提供し、続くカクテルはバーボンとイベリコ素材を融合した「Jamón Ibérico Fashioned」、あるいはシェリーを使ったハイボールなど、地元文化とミクソロジーを結びつける創作が並ぶ。フードメニューにも和のエッセンスが散りばめられ、バーテンダーとゲストの距離感は心地よく、国際的なバー文化の進化を現地で体現させる。</p>
+<p>マドリードのバーシーンは、単なる「飲む場所」の集合体ではない。ワインと会話を主軸に据える場、クラシックとモダンが交差するカクテルカウンター、そして文化的背景を内包したミクソロジー。それぞれの空間が、都市の歴史と今を映し出す鏡となっている。夜のマドリードは、グラスを傾けるたびに新たな表情を見せる。それはまさに、都市の延長線上にあるガストロノミーの完成形なのである。</p>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#OVERSEAS</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20260110-gastronomy-in-madrid-vol-4.html"><span class="pager__dir">PREV</span><span class="pager__title">Gastronomy in Madrid Vol.4</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <span class="pager__item pager__item--next is-empty"></span>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260109-gastronomy-in-madrid-vol-1.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-09">2026.01.09</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.1</h3><p class="piece__sub">市場という名の美食空間</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20260110-gastronomy-in-madrid-vol-3.html">A案</a>
+  <a href="../../b/posts/20260110-gastronomy-in-madrid-vol-3.html" aria-current="page">B案</a>
+  <a href="../../../2026/01/10/gastronomy-in-madrid-vol-3/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

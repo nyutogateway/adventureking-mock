@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yosuke Kubozuka | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2016/06/Yosuke-Kubozuka.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">Yosuke Kubozuka</h1>
+    <p class="post-hero__sub">—愛に溢れた真の紳士—</p>
+    <p class="post-hero__date"><time datetime="2016-06-02">2016.06.02</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          <p class="post-credit">Photo: Sebastian Angel<br>Interview &amp; Text: Makiko Yamamoto</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2016%2F06%2F02%2Fyosuke-kubozuka-2%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2016%2F06%2F02%2Fyosuke-kubozuka-2%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q今回はありがとう。本当にいい旅だったよね。</p>
+<p>Aこちらこそ色々わがまま言いまして。笑</p>
+<p>Q今回確か初めてのサイパンだったんだよね。</p>
+<p>Aあのね、ぶっちゃけていいですか。実は昨日バンザイクリフとかあの辺行ってた時に気が付いたんだけど、昔カロリーメイトのCMを撮りに来てて、その時俺の高校時代のツレがマネージャーやってて、そいつと一緒に来たのをあの大砲のとこ行ったら思い出した。だから2回目なんだ。</p>
+<p>Q忘れてたんだ（笑）。</p>
+<p>A忘れてた。グアムだったかなと思ってたんだけど、やっぱサイパンだったんだ。「あーアイツと来たな」と思い出した（笑）。でも気がつくまでは1回目みたいな新鮮な気持ちで周ってたけどね。</p>
+<p>QCM撮影だと忙しそうだから記憶に残りにくいのかも。</p>
+<p>Aそうだね。海は入ったりもしたけど、今回みたいに「マニャガハ島に行こう」とかそういう感じではなくて、わりとタイトなCMのスケジュールの中で夜空いた時ちょっと遊んでってやってたから。今回の方がはっきり”サイパンに来たぞ”っていう感じ。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2016/06/3-2.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q今回は観光がメインだったもんね。</p>
+<p>Aほんとほんと。なんか家族旅行と仕事がなんか一緒になっているような、すごくありがたい、素敵な6日間をありがとうホント。今回やらせてもらったアクティビティは全部楽しめたし、毎日「ありがとう」と思ってた。海の中でも「すごいありがとう」ってなって。シュノーケルしながら「ありがとうございます」「ありがたい」とか言ってたよ。水中でボコボコしちゃってたけど水ってなんか波動を伝えるというからさ、「伝わってるかな」と思いながら。アドキンにも、地球にも感謝したいっていうようなね、大きい気持ちになれた。</p>
+<p>Q毎日ひしひしと伝わってたよ。そしてこちらこそ毎日感謝していました。本当に６日間ありがとう。</p>
+<p>Aなんか、今の日本はいつ何があってもおかしくない現状で、それは地震や原発、そしてその先にあいつらが目論んでる戦争だったり、ある意味とんでもない時代。でも、そんな時代にこんなに毎日肚の底から幸せを感じ、楽しさを感じて、感謝出来る事って本当に幸運なことだと思う。でもそれは自分が信じてきた道を歩いて来れたから、今またここサイパンで「ありがたいなぁ」って思えてるから、信じてきて良かったなと思うし、来る前より豊かにより幸せになった。</p>
+<p>Q直近の大きな冒険ってやっぱりハリウッドでマーティン・スコセッシ監督の「SILENCE」に決まったことかな。</p>
+<p>Aうん、確かに。「あんなに好きだった映画監督、しかも“地球最後の巨匠”と言われてる人に毎日ベタ褒めされて撮影してる」って白昼夢みたいに(笑)。毎日夢の中で仕事してるみたいだった。俺、キチジロウって役をやってたんだけど、「さぁキチジロウ、今日は俺たちにどんなものを見せてくれるんだ？」みたいな感じでさ。後半ハリウッドのスタッフにも「お前はこれが公開されたらすごい事になるから、先に写真撮っとくぜ」って写真撮ってくれって言われ出したりして。そういうのを体感してたら狐につままれているような感じもするけど、なんか俺が芸能界に入った時に扉が開いた感覚をまた感じたんだよね。「あ、次の大きいのも開いちゃうかもしれないな」って、そう感じる。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2016/06/8ec6a9c9f17f674d2b5aa83ddff080e1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qすごいね。ついに新たに大きな扉が開いちゃったんだ。改めておめでとうございます！</p>
+<p>Aほんとアドベンチャーだよね。やっと“俺そのまんま”で仕事が出来る環境がくるのかなってね。やっぱり日本は土地というよりフィーリングが狭いから窮屈だし。例えば「家族と仕事」っていうこと一つとってもさ、ハリウッドと日本は全然意識が違う。今回、真紀子ちゃんは「家族もぜひぜひ」って言ってくれて家族も呼んで仕事ができたじゃん、でも日本の感覚では「仕事の現場に家族を連れてくる人＝不届き者」って風潮がある。俺は日本の仕事でもたまに現場に家族を連れて行っちゃうんだ。白い目で見られてるのも分かってるんだけど気付かないフリをして(笑)。</p>
+<p>でもさ、ハリウッドでは逆に俺に「家族は来ないのか？なんでお前は一人でいるんだ」って。人生において大切にしてるモノの順番が、俺に近いんだなって感じたんだよね。</p>
+<p>でもそこのステージに一筋縄で移行できるとは思ってない。それはさっき話してた今の日本の現状も要因の一つだよ。近い将来、日本人は何かしら壊滅的な被害を被ると思ってて、素敵な未来があるような国に思えない。そういう不安感とか閉塞感とかっていうのは、新たな大きな扉がある今の俺でも感じてるから、ちゃんと地に足着いて生活している人達が感じてるフィーリングはもっと大きいのかなと思うよね。横柄な言い方で申し訳ないけど(笑)。</p>
+<p>俺らはもっと大きい未来を見てるし、もっと長く楽しんで生きたい。せっかくこんなアドベンチャーな星に生まれて、こんな最高な楽しいことがいっぱいあるのにさ。やっぱり俺は守れることは守りたい、でも目に見える範囲、手の届く範囲を自分の愛で満たせたらいいと思う。無理はしないし、政治家に立候補して世界を変えたいとかは更々思ってないし、そもそも政治家を信じてないし選挙を信じてないからね。俺は俺のやり方で愛を持って、このmy wayを歩いて行けたらそれでいいやと思ってる。</p>
+<p>Q無理して世界を変えようとするよりも聞きたい人が聞いてくれれば、それでいいんだよね。</p>
+<p>Aそうそう、アンテナが俺に向いてる人はキャッチしてくれると思うし、息子の愛流なんかは俺の背中を見てそうしていくだろうしね。</p>
+<p>Q窪塚さんが人生の中で大切にしていることってなんだろう。</p>
+<p>Aそうだなぁ。楽しむってことだね。人生1度きり、どんなシチュエーションでも今は今だけだからその”今”を無駄にしないように、最大限楽しむ。やっぱりピンチはチャンスというのはすごい体感してきたから、さっきも言ったけど、日本がピンチ、世界がピンチという時だからこそ、見つめなおせる幸せだったりとかありがたい事とかがあると思うから、それをしっかり見据えて、掴まえて放さないようにして生きたいなと思うし、そうしてるかな。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/20cfce153c6dcbd30dc35695758066ae.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qうん、話していてすごくそう思う。</p>
+<p>A“コドナ”なんで俺らは。大人とか言ってるけど結局大きい子供だと思うから。前も言ったかもしれないけど、コドナでいつづけることにやっぱり誇りを持っているので。</p>
+<p>Q旅の途中にも言ってたけど、マーティン・スコセッシ監督もそうなんだよね。目がキラキラしてるコドナなんだよね。</p>
+<p>Aうん。俺が面白いなと思ったおじいちゃんはみんな子供みたいだし、そういう人が社会的にすごく評価されてたり、面白いことをし続けてる人ってのはキラキラしてるから。それってやっぱその人の内側の光が出てきて外でキラキラしてるんだよね、そういう風に自分もありたいと思うし、そのためには、今話してるようなことを大切にして、自分の中での優先順位を間違えないことなんだよね。やっぱり家族、仲間。仕事ももちろん大切だけど、その順番が俺の中ではっきりしてると思う。だから家族と仕事を天秤にかけたら俺は家族を取るし、「それだったらハリウッドの仕事ないよ」って言われたら、「あぁ、そうすか。じゃぁいいですわ」って感じだしね。</p>
+<p>Qハリウッドが肌に合うみたいだけど拠点を海外に移すことは考えてないの？</p>
+<p>A考えてるよ。多分日本にはもう住めなくなるかなと思ってるしね。話すと長いけど、日本列島って「龍」みたいな形をしてるじゃん、それで各地に原発が建設されている。なんで今、その龍のカラダにあんなに原発をに巻き付けられてるかって、考えたことある？</p>
+<p>Qえっ、どうしてだろう…。</p>
+<p>A「龍＝日本」はアメリカの堤防なんだよ。第二次世界対戦後アメリカが日本を占領したじゃん、そしてアメリカはロシアと中国っていう大国を警戒してるよね。アメリカからするとロシアと中国の一番近くにある日本という堤防でなにかあったら、そこから原爆も作れるし、なんだったらそれごと爆発させるぞっていう。そういう考えがあるんだよ。俺らの意思なんか何にもない。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/4-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそれって、日本人は人間以下…むしろ日本そのものが兵器になっちゃうってことだよね。</p>
+<p>Aそんなもんだよ。だって今のあいつらのやり方見てると分かると思うけどさ、俺らの事考えてないとかいうレベルじゃないよ。俺らのこと殺そうとしてるからね。</p>
+<p>それだけじゃない、今日本でものすごい数のがんセンター作ってるでしょ、特に医療業界とか学者とかからしたら日本は絶好のモルモットとしてみられてる。Aflacなどのがん保険が一気に撤退したでしょ、なぜかって、これから日本で急増すると予想されるがん患者に対する支払いを賄いきれないと判断したから。だからやめたんだよ。そんなのちょっと調べて、ちょっと角度変えて考えればすぐ分かることだと思うんだけど。</p>
+<p>Qもう存在自体が否定されているというか。恐ろしいね。確かに海外でニュースをみていたらアジア代表は中国だもんね、完全に。日本のことは全く話題にあがってこない。</p>
+<p>A要は日本は世界から見捨てられてる国ということを自覚して、それでも自分自身にプライドを持って“世界に愛を振りまく”ということをしないといけないから。だから、俺は日本人だけど日本にとらわれない。「日本ていうものがあった」という、“元日本人”みたいな感覚だし。それは良い意味でコスモポリタン、地球人ですみたいな。そういう意味。</p>
+<p>そういう奴って世界中にいっぱいいて、もっと苦しい目に遭ってるシリアとか、それこそこの間アドキンで連れていってくれたトルコも今大変なことになっていて、世界中が今どんどんどんどんエグイ方向になってるから、ピンチはチャンスでだからこそ繋がれる奴らっていうのがいて、「だよな、お前もそう思ってただろ」って言って。そしてその奴らがインターネットだったり、実際直接顔合わしてだったりとかで繋がって、きっと世界を変えていく、次の世界の色を塗っていくみたいな。サイパン来てトロピカルな部分だけじゃなくて、戦跡とかを訪ねることで悲しい歴史があった事実も踏まえて。「それを今日話したいよね」って昨日話してたじゃん。そこは無視して「イェーイ」とかは俺は言えない。過去を踏まえて更に俺たちの時代、俺たちの色を塗りたいなと思いつつ、サイパンでは毎日最大限楽しませてもらったんだ。</p>
+<p>Qその国の歴史を知ってから行くのと、何も知らないで行くのとは得るものが違うね。</p>
+<p>A時間の濃度というか価値が違うよね。戦時中に辛い思いをした人がいて、その上で俺はサイパンでこんなに楽しめたってこと。それを知っているだけで体験した価値がすごくあがるし、何か力になる。今はネットの時代なんだからちょっと調べたら分かることもいっぱいあると思うし、なんかそれをするかしないかっていうのは大きいと思う。</p>
+<p>旅だけじゃなくて、音楽もそう。ネットで俺が（卍LINEのライブで）酔って盛り上がっている写真だけみて、「パーティー野郎」とか色んな事を言われるんだけど、俺は「現実逃避してください」という音楽を作ってるつもりはなくて、“現実に立ち向かうためのレゲエ”だと思ってる。パーティーを通して、現実に立ち向かえるメッセージやエネルギー、楽しさを俺は歌ったり、伝えたいと思ってて。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/5-2.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qわかる。卍LINEのリリックには想いや思考が凝縮されてるよね。ビシビシ伝わってくる。</p>
+<p>Aうん。言い訳する気は更々ないんだけど、俺は楽しみながら現実に立ち向かうってことをしたいだけ。「考えなくていいよ、考えなければベクれないよ」みたいなことじゃなくてさ。（ベクれる＝身体はおろか思考も放射能に冒される）</p>
+<p>Q話は変わって、今後の冒険の予定は？</p>
+<p>Aそうだな～人生がマジ冒険になってきちゃってるから（笑）。次の海外の陣地を探しとこうかなって感じもあって、候補はいくつかあるけどその中で子供の将来と自分の今後の仕事の成り行きを踏まえて、ちゃんと選定してやってくってことが一番の冒険かな。今の社会は死ぬ確率がすげぇ高くなってるんだけど、でもその中でなるたけ楽しみたいし。間接的であったとしてもバビロンをはじめとした第三者になるべく被害を加えられたくない。それはほんと心外なんで。</p>
+<p>Qほんとにいつ何が起こっても不思議じゃない状態だもんね。でも一回全てが崩れてフラットになったらまた新しく構築できそうな気もするけど。</p>
+<p>Aうん。元日本人、地球人として次の時代を作りたい。ピンチはチャンスだからここサバイブ出来たら、その先苦しい事もいっぱいあると思うけど結構楽しい良い事もいっぱいあると思うからね。</p>
+<p>サイパン滞在中、いつも感謝の辞を述べてくれていた窪塚氏。</p>
+<p>そして些細なことに対しても「ありがとう」と心を込めて伝えてくれる聡明な息子愛流君。</p>
+<p>この２人の紳士が今後どう輝きを増していくのか。ますます気になってしょうがない。</p>
+<p>プロフィール：窪塚洋介</p>
+<p>1979年生まれ。映画「GO」では史上最年少で日本アカデミー賞最優秀主演男優賞を受賞。レゲエアーティスト卍LINEとしても活躍し、5枚のオリジナルアルバムと昨年12月には自身初のベストアルバム</p>
+<p>「卍LINE BEST」を発売。今後はマーティン・スコセッシ監督「SILENCE」でハリウッドデビューを控えている。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/1-2.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2016/06/1-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2016/06/3-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/35-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/20cfce153c6dcbd30dc35695758066ae.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/4-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/5-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/1-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/3-2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/35-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/20cfce153c6dcbd30dc35695758066ae.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/4-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/06/5-2.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20160420-kaito-yoshimura.html"><span class="pager__dir">PREV</span><span class="pager__title">KAITO YOSHIMURA</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20160609-interview-dai-tamesue-2.html"><span class="pager__dir">NEXT</span><span class="pager__title">INTERVIEW DAI TAMESUE</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20160602-yosuke-kubozuka-2.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20160602-yosuke-kubozuka-2.html">B案</a>
+  <a href="../../../2016/06/02/yosuke-kubozuka-2/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

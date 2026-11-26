@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaito Yoshimura | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/08/yoshimura1.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">Kaito Yoshimura</h1>
+    <p class="post-hero__sub"></p>
+    <p class="post-hero__date"><time datetime="2025-08-27">2025.08.27</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">ADVENTURE KINGと縁の深い俳優、吉村界人。2016年に表紙を飾り、2019年には若手クリエイターたちとの動画＆ウェブ記事連載「Man In The Mirror」で“表現”を追求、そして今回8年越しに再び表紙に登場することとなった。その間様々な扉を開いてきた彼は“今”何を考えているのだろう。表現から未来のことまで、今の吉村界人を紐解いていこう。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview, text: Makiko Yamamoto<br>Photo: Kenichi Muramatsu<br>Styling: Takuto Satoyama</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F08%2F27%2Fkaito-yoshimura%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F08%2F27%2Fkaito-yoshimura%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">――最初に会ったのが26歳の時。映画『いいにおいのする映画』のプロモーションでしたね。繊細なキャラクターだなという印象だったのを覚えています。現在は俳優としてどういった心境で作品に臨んでいますか？</h2>
+<p>吉村界人（以下、吉村）：あまり考えずにアウトプットしている感じですね。社会に貢献したいとか世界を変えたいとか、今の自分にそんな大それたことができるとは思っていませんし。</p>
+<h2 class="post-heading">――俳優業はもう10年以上になりますね。継続して活躍されている秘訣はあるのでしょうか。</h2>
+<p>吉村：具体的にアカデミー賞を獲りたいとか、月9の主演や朝ドラに出たいという目標を設定しているわけではなく、いただいた役を正拳突きで殴っていくというか（笑）。自分に投げられた球を、常にホームランを狙ってバットを振るしかないという感じです。</p>
+<p>本当はボソボソ話す暗い役をやりたいのですが、それよりも自分の好みと相反する役の方が周囲の評判がいいですね。この3年くらい感じていることなのですが、自分の志向と逆の方がいいのかなと感じています。逆に自分がいいと思った作品の評判はあまり反響が少なかったりします。</p>
+<h2 class="post-heading">――最近だと、Netflixドラマ『地面師』で、ひときわ存在感を放っていましたよね。</h2>
+<p>吉村：いい演技ができたとは1ミリも思えず、自分の演技を見たくないので試写も途中で帰ってしまいました。でも割といろんな人から好評価をいただいていて。なぜなんでしょうね……。</p>
+<h2 class="post-heading">――最初会った時から感じていましたが、吉村さんってどこか孤高の存在という感じがありますよね。</h2>
+<p>吉村：多分、芸能界にいる自分にギャップを感じてしまっていたんだと思います。いまだにこの世界って、どこか自分には付いていけない部分もあって。必ずしも居心地がいい訳でもないですし。もちろんこれからも頑張り続けますが（笑）。それに、ドラマや映画の撮影中に楽しさを感じて笑顔で帰る日は、1年に1回あるかどうか。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/yoshimura6-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――演技の出来が気になって、ということですか。そのモヤモヤをどうやって解決しているんでしょうか。</h2>
+<p>吉村：そうです。別に「今日も嫌だったな」というような、ネガティブな意味ではないんですけど。基本的にその気持ちを抱えたまま現場を後にする。友人に話すときもありますけど、だいたい部屋で天井を見つめたり。あとは絵を描く。絵みたいに、評価されてもされなくても関係ない、と思えるものは楽しかったりするんです。</p>
+<h2 class="post-heading">――絵と言えば、吉村さんの絵って最近トーンが変わりましたよね。色彩がシンプルになったような。</h2>
+<p>吉村：それは母の影響がある気がします。いつもはあまり僕に干渉しないんですけど、2年くらい前に僕が適当に描いた絵をみて「この絵はなんだか疲れてる。世の中の人も疲れてるんだよ。そんな時にみんな疲れている絵は見たくないでしょう。誰もがきれいな海や空を見たいんだよ。そう思って描いてみたら？」と言ってくれて。</p>
+<p>確かにそうだな、と腑に落ちました。僕はパンクミュージックが好きなんですが、すごく疲れている時はパンクよりも、さだまさしさんみたいなフォークを聴きたくなる。同じことだなと思ったんです。絵のタッチが変わったのはその言葉からかもしれません。昔はたぎる気持ちをキャンバスにぶつけていた感じでしたから（笑）。</p>
+<h2 class="post-heading">――そうだったんですね（笑）。撮影がないときは絵の他に何をされているんでしょう。</h2>
+<p>吉村：朝起きて、オンラインで英語の練習をして、ボクシングジムに行って……というルーティンですね。ボクシングは役作りで始めたのですが、その後も通ってます。そのボクシングジムに横浜（流星）や菅田（将暉）とか同世代の俳優仲間がたくさんいて楽しいのも続けれられている理由かな。</p>
+<p>ボクシングって身体以上に精神が傷つくスポーツなんですよね。ヘッドギアを付けているけど、ぶん殴られるって恥ずかしいし怖いですから。その繰り返しは演技にもいい影響が出るかなと思っています。</p>
+<h2 class="post-heading">――確かに、ボクシングジムって精神も鍛えられそう。</h2>
+<p>吉村：ボクシングジムである社長さんとシャワールームで一緒になって、この間印象的な言葉を聞いたんです。「運動はいいよ。運動は“運”を“動かす”って書くだろ。だからやりたくないときでもサボらず続けた方がいい」と。そんな考え方があったんだな、素敵だなって思いました。昔だったら「うるせえジジイ」なんて思っていたかもしれませんが、今の僕に刺さったし、いいなと思えるようになってきましたね（笑）。</p>
+<h2 class="post-heading">――文字通り「運動」ですね。さっき英語を勉強しているとおっしゃいましたが、きっかけはなんでしょう。</h2>
+<p>吉村：海外のオーディションに受かりたい、海外の作品に出たいというというのが動機です。事務所からも英語の他に殺陣や日本舞踊を身につけたらどうかというような話もあって。最初は「まあまあ……」とあやふやな回答をしていたのですが、正当な理屈を付けて行動する性格なのもあり、ごまかすのが嫌で始めたのが大きかったりします（笑）。</p>
+<p>もう初めて1年半が経ちますが、上達への道は長いなと感じています。オンラインの先生とは「元気？」「今日はさっき起きて、まだ眠いんだよ」といった日常会話はできるのですが、この前街で英語で話しかけられた時は何を言っているのかわからなかったですね。スケボーに乗った外国の方が僕に何か話しかけてきたのですが早すぎて。ジェスチャーをみて「ライター持ってない？」って言っているんだなと理解しました。まだまだだなと痛感しましたね。</p>
+<h2 class="post-heading">――国によって訛りとかあるので難しいですよね。海外の作品へのチャレンジは夢がありますね。</h2>
+<p>吉村：そうですね。この仕事に就いたのであればぜひ挑戦してみたいです。ハリウッドや韓国映画はもちろんですが、他のアジア、US、UKなどエリアにこだわらず、どこへでも行ってみたい。挑戦してみたいんです。</p>
+<p>違うバックグラウンドの人たちと作品を創るということにとても興味があります。多国籍のチームで同じ方向に向かう1カ月があったら、人生が広がる気がします。</p>
+<h2 class="post-heading">――海外といえば、旅はお好きですか？</h2>
+<p>吉村：ひとりだと心細いんですが、フィリピンとか行ってみたいかもしれない。昔は目的が見つからないと動けませんでしたが、今は考えすぎない気楽な行動もアリかなと思ってます。ただ普段は家か近所にいることが多いかな。</p>
+<p>とはいえ芝居って旅のように知らない世界に足を踏み入れたり、引っ込めたりの繰り返しだと思うんですよ。やることが同じでも、役や環境が違うと自分が変わる。そういう変化の先の自分をみてみたいですね。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/yoshimura4-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">――吉村さんってアクターズスクールに通ったりされず、独学でここまでキャリアを重ねてこられた。</h2>
+<h2 class="post-heading">ご自身のセオリーなどあるのでしょうか。</h2>
+<p>吉村：それは答えのない、一生考えるテーマだと思います。でも、現時点での僕の答えは「集中力」ではないかと思っています。例えば同じ公務員という役柄でも作品が違えば演じ方も違ってくる。その微妙な差を演じ分けるのには集中力が必要だなと、最近はそう感じますね。</p>
+<h2 class="post-heading">――同時期に複数の作品を同時進行されることもあるとききました。切り替えも大変ですよね。</h2>
+<p>吉村：そうですね。昼間はライフルを振り回す男、夜はアイドルなんていうこともありますが、大事なのは集中力。それぞれの撮影に対して最大限集中して取り組んでいます。</p>
+<h2 class="post-heading">――俳優として、今後「開けたい扉」はありますか。</h2>
+<p>吉村：閉めたい扉はたくさんあります（笑）。真面目にお答えすると、今後さらにもっと色々な人と芝居をやって、自分がどんなものかを知りたい。前は評価されたいという気持ちが強かったですし、今も少しは思いますが、それよりも、「今自分が俳優としてどこにいるのか」を理解したいですね。そういう新たな自分の扉を開けたいと思います。</p>
+<h2 class="post-heading">――影響を受けた俳優や監督はいますか。</h2>
+<p>吉村：監督・大根仁さんが『地面師』で電気グルーヴに劇伴をお願いしたことについて「もともと好きでいつか大きい作品で一緒にやりたかった」と話してくれたのが印象に残っています。その時に言っていた「一緒に仕事したい人がいたら駆け上がれ。そうしていつか自分が呼べばいい」という言葉が素敵だなと。</p>
+<p>あとは柳楽優弥さんとも定期的に連絡を取ったり、会ったりしています。「界人お茶しようよ」って、カフェに入ってちょこっと話して、また次の良さそうなカフェに入って、居心地が悪かったら出て次のカフェに……って。このあいだ4軒くらいカフェをハシゴしてきました（笑）。</p>
+<p>現時点では他に会っている人はあまりいなくて。関係性は変わらないけど考えが変わってくると、話が合わなくなってきて同世代や先輩後輩と次第に会わなくなってくるんですよね。だから継続して会っている人は少ないです。</p>
+<h2 class="post-heading">――10年後の自分をどうイメージしていますか。</h2>
+<p>吉村：未来でも常に課題を持ち続けていたいですね。あとはユーモア。その二つがあれば、将来の自分が何をやっていたとしてもいいかなと思います。</p>
+<h2 class="post-heading">――最後に読者にメッセージをお願いします。</h2>
+<p>吉村：一緒に頑張ってみんなで笑える方向に人生を持っていけたら。「多様性」といいつつ、何か尖ったことを言うと叩かれる社会ですが、自分で責任を取りつつ、めちゃくちゃにやればいいと思うんですよ。誠実さを持っていれば、めちゃくちゃやっても誰かが助けてくれるはずです。そして謙虚さも大事。そんな感じでお互いに遠慮せずヘルプし合えればいいと思いますね。</p>
+<h2 class="post-heading">活動範囲のみならず、視野も考え方も広がり、月日を経てますます魅力を増した表現者 吉村界人。</h2>
+<h2 class="post-heading">ただ、問いに対して一つひとつ実直に答えてくれる姿勢は昔のままで、</h2>
+<h2 class="post-heading">それは、常に自らに問いを投げかけながら丁寧に時を紡いできたということを物語っているようだった。</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/08/yoshimura2-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<p>Styling: KNIT CARDIGAN ¥44,000 / LAYERED TEE ¥41,800 / BONDAGE SLACKS ¥66,000 以上SEVESKIG（全て税込） 問い合わせ: Sakas PR 03-6447-2762 その他スタイリスト私物</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20250616-tenshin-nasukawa-x-katsuyuki-seto.html"><span class="pager__dir">PREV</span><span class="pager__title">明鏡止水な冒険野郎</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250828-mariya-nishiuchi.html"><span class="pager__dir">NEXT</span><span class="pager__title">Mariya Nishiuchi</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250827-kaito-yoshimura.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20250827-kaito-yoshimura.html">B案</a>
+  <a href="../../../2025/08/27/kaito-yoshimura/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

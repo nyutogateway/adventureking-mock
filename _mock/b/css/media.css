@@ -1,0 +1,219 @@
+/* ==========================================================
+   B案 media.css — VIDEO と VOICE を横並びに
+   ========================================================== */
+.media-grid {
+  display: grid;
+  gap: clamp(48px, 5vw, 72px);
+}
+
+@media (min-width: 1024px) {
+  .media-grid {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  }
+}
+
+/* ---------- VIDEO ---------- */
+.video-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.video-stage iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+
+.video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-poster__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  background: var(--fg);
+  color: var(--bg);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.3s var(--ease);
+}
+
+.video-poster:hover .video-poster__icon {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-title {
+  margin-top: 14px;
+  font-family: var(--font-en);
+  font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (min-width: 640px) {
+  .video-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.video-list__item {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.video-list__item img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  opacity: 0.55;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: opacity 0.3s;
+}
+
+.video-list__item span {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+}
+
+.video-list__item:hover img,
+.video-list__item[aria-current="true"] img {
+  opacity: 1;
+}
+
+.video-list__item[aria-current="true"] img {
+  outline-color: var(--fg);
+}
+
+/* ---------- VOICE ---------- */
+.voice {
+  padding: 24px;
+  background: var(--panel);
+}
+
+.voice__visual img {
+  width: 100%;
+}
+
+.voice__now {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.voice__toggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--fg);
+  color: var(--bg);
+  transition: transform 0.3s var(--ease);
+}
+
+.voice__toggle:hover {
+  transform: scale(1.06);
+}
+
+.voice__icon-pause,
+.voice.is-playing .voice__icon-play {
+  display: none;
+}
+
+.voice.is-playing .voice__icon-pause {
+  display: block;
+}
+
+.voice__ep {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  color: var(--accent);
+}
+
+.voice__name {
+  font-family: var(--font-ja);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.voice__bar {
+  --progress: 0;
+  position: relative;
+  height: 3px;
+  margin-top: 20px;
+  background: var(--line);
+}
+
+.voice__bar span {
+  position: absolute;
+  inset: 0;
+  background: var(--fg);
+  transform: scaleX(var(--progress));
+  transform-origin: left;
+}
+
+.voice__time {
+  margin-top: 6px;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+}
+
+.voice__list {
+  margin-top: 16px;
+}
+
+.voice__list button {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-align: left;
+}
+
+.voice__list span {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  letter-spacing: 0.02em;
+}
+
+.voice__list button[aria-current="true"] {
+  color: var(--accent);
+}
+
+.voice__list button:hover {
+  opacity: 0.6;
+}

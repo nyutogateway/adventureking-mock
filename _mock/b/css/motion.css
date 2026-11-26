@@ -1,0 +1,504 @@
+/* ==========================================================
+   B案 motion.css — アニメーション
+   短く、控えめに。見出しの線が引かれ、カードは小さく浮き上がる
+   （.has-motion は motion.js が付ける。JS が動かないときは何も隠さない）
+   ========================================================== */
+:root {
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- スクロールで出す ---------- */
+.has-motion .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s var(--motion-ease) var(--reveal-delay, 0ms),
+    transform 0.7s var(--motion-ease) var(--reveal-delay, 0ms);
+}
+
+.has-motion .reveal.is-inview {
+  opacity: 1;
+  transform: none;
+}
+
+/* 見出しの下線：左から引かれる（Qualitas 風の細い線） */
+.has-motion .sec-head.reveal {
+  border-bottom-color: transparent;
+  background: linear-gradient(var(--fg), var(--fg)) no-repeat left bottom / 0% 1px;
+  transition:
+    opacity 0.8s var(--motion-ease) var(--reveal-delay, 0ms),
+    transform 0.9s var(--motion-ease) var(--reveal-delay, 0ms),
+    background-size 1.2s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 150ms);
+}
+
+.has-motion .sec-head.reveal.is-inview {
+  background-size: 100% 1px;
+}
+
+/* カードの写真：下から幕が上がるように出る */
+.has-motion .card.reveal .card__media img,
+.has-motion .row.reveal .row__media img {
+  transition: clip-path 0.8s var(--motion-ease) var(--reveal-delay, 0ms), transform 0.8s var(--motion-ease);
+}
+
+.has-motion .card.reveal:not(.is-inview) .card__media img,
+.has-motion .row.reveal:not(.is-inview) .row__media img {
+  clip-path: inset(100% 0 0 0);
+}
+
+.has-motion .card.reveal.is-inview .card__media img,
+.has-motion .row.reveal.is-inview .row__media img {
+  clip-path: inset(0 0 0 0);
+}
+
+/* カードに乗ったとき、少し浮く */
+.card:not(.card--lead) .card__media {
+  transition: transform 0.5s var(--motion-ease), box-shadow 0.5s var(--motion-ease);
+}
+
+.card:not(.card--lead):hover .card__media {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- ファーストビュー（読み込み時） ---------- */
+.has-motion .cover-hero__grid > *,
+.has-motion .post-hero__media,
+.has-motion .post-hero__text > *,
+.has-motion .about-hero .container > * {
+  transition: opacity 0.9s var(--motion-ease), transform 1s var(--motion-ease), clip-path 1.2s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .cover-hero__grid > *,
+.has-motion:not(.is-loaded) .post-hero__text > *,
+.has-motion:not(.is-loaded) .about-hero .container > * {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.has-motion .cover-hero .issue-cover {
+  clip-path: inset(0 0 0 0);
+}
+
+.has-motion:not(.is-loaded) .cover-hero .issue-cover {
+  clip-path: inset(0 0 100% 0);
+  transform: none;
+}
+
+.has-motion:not(.is-loaded) .cover-hero__catch {
+  transform: translateY(-16px);
+}
+
+.cover-hero__catch { transition-delay: 0.35s !important; }
+.cover-hero__issue { transition-delay: 0.5s !important; }
+.cover-hero__name { transition-delay: 0.6s !important; }
+.cover-hero__links { transition-delay: 0.75s !important; }
+
+.has-motion:not(.is-loaded) .post-hero__media {
+  opacity: 0;
+}
+
+.post-hero__text > :nth-child(2), .about-hero .container > :nth-child(2) { transition-delay: 0.1s; }
+.post-hero__text > :nth-child(3), .about-hero .container > :nth-child(3) { transition-delay: 0.2s; }
+.post-hero__text > :nth-child(4) { transition-delay: 0.3s; }
+
+/* ---------- トップの新しい部品 ---------- */
+/* 写真：下から幕が上がる */
+.has-motion .piece.reveal .piece__media img,
+.has-motion .contents > li.reveal .contents__thumb img {
+  transition: clip-path 0.8s var(--motion-ease) var(--reveal-delay, 0ms), transform 0.8s var(--motion-ease);
+}
+
+.has-motion .piece.reveal:not(.is-inview) .piece__media img,
+.has-motion .contents > li.reveal:not(.is-inview) .contents__thumb img {
+  clip-path: inset(100% 0 0 0);
+}
+
+.has-motion .piece.reveal.is-inview .piece__media img,
+.has-motion .contents > li.reveal.is-inview .contents__thumb img {
+  clip-path: inset(0 0 0 0);
+}
+
+/* 目次の線が左から引かれる */
+.has-motion .contents > li.reveal .contents__item {
+  border-bottom-color: transparent;
+  background: linear-gradient(var(--line), var(--line)) no-repeat left bottom / 0% 1px;
+  transition: background-size 1.2s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 100ms);
+}
+
+.has-motion .contents > li.reveal.is-inview .contents__item {
+  background-size: 100% 1px;
+}
+
+/* ---------- 小さな動き ---------- */
+/* ナビの下線が左から伸びる */
+.global-nav a {
+  border-bottom: 0;
+  background: linear-gradient(var(--fg), var(--fg)) no-repeat left bottom / 0% 2px;
+  transition: background-size 0.35s var(--motion-ease);
+}
+
+.global-nav a:hover {
+  background-size: 100% 2px;
+}
+
+/* 矢印が少し進む */
+.view-more svg,
+.more-link svg,
+.btn svg,
+.about-covers__link svg {
+  transition: transform 0.35s var(--motion-ease);
+}
+
+.view-more:hover svg,
+.more-link:hover svg,
+.btn:hover svg,
+.about-covers__link:hover svg {
+  transform: translateX(5px);
+}
+
+/* 人物のキャッチ（縦書き）は、写真が出たあとに上から降りてくる */
+.has-motion .piece--person.reveal .piece__catch {
+  transition: opacity 1.2s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 500ms), transform 1.4s var(--motion-ease) calc(var(--reveal-delay, 0ms) + 500ms);
+}
+
+.has-motion .piece--person.reveal:not(.is-inview) .piece__catch {
+  opacity: 0;
+  transform: translateY(-24px);
+}
+
+/* 対談：吹き出しは、話し手のいる側からふわっと出る */
+.has-motion .chat__turn--host.reveal:not(.is-inview) {
+  transform: translateX(-24px);
+}
+
+.has-motion .chat__turn--guest.reveal:not(.is-inview) {
+  transform: translateX(24px);
+}
+
+/* VOICE のコピー：1行ずつ現れる */
+.has-motion .voice-head.reveal .voice-head__copy span {
+  transition: opacity 1.2s var(--motion-ease), transform 1.4s var(--motion-ease), clip-path 1.4s var(--motion-ease);
+  clip-path: inset(0 0 0 0);
+}
+
+.has-motion .voice-head.reveal:not(.is-inview) .voice-head__copy span {
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+}
+
+.voice-head__copy span:first-child { transition-delay: 0.3s; }
+.voice-head__copy span:last-child { transition-delay: 0.65s; }
+
+/* ==========================================================
+   hover — B案：きびきびと（短め・素直な曲線）
+   ========================================================== */
+:root {
+  --hover-ease: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+/* 文字のリンク・ボタン：0.35 秒で */
+:where(a, button) {
+  transition: opacity 0.35s var(--hover-ease), color 0.35s var(--hover-ease);
+}
+
+.tabs a,
+.more-link,
+.view-more,
+.btn,
+.share a,
+.post-tags a,
+.pager__item,
+.pager__back,
+.sns-grid a,
+.site-footer dd a,
+.global-nav a,
+.header-sns,
+.drawer__cols dd a,
+.theme-toggle,
+.about-covers__link,
+.breadcrumb a,
+.list-head__tabs a,
+.list-head__tabs button,
+.pagination__item,
+.slider__button,
+.video-filter button,
+.voice__list button,
+.sublinks a,
+.connect__sns a,
+.carousel__button,
+.gallery__nav,
+.gallery__thumbs button,
+.video-modal__link {
+  transition:
+    opacity 0.35s var(--hover-ease),
+    color 0.35s var(--hover-ease),
+    background-color 0.35s var(--hover-ease),
+    border-color 0.35s var(--hover-ease),
+    background-size 0.35s var(--hover-ease);
+}
+
+/* ナビの下線（上の一覧で background-size を含めたので、伸びる動きは残る） */
+
+/* 「View all」：薄くせず、下線を左から引き直す */
+.ed-head__more,
+.page-top .text-link {
+  border-bottom: 0;
+  background: linear-gradient(currentColor, currentColor) no-repeat left bottom / 100% 1px;
+}
+
+.ed-head__more:hover,
+.page-top .text-link:hover {
+  opacity: 1;
+  animation: link-redraw 0.5s var(--hover-ease);
+}
+
+@keyframes link-redraw {
+  from { background-size: 0% 1px; }
+  to { background-size: 100% 1px; }
+}
+
+/* 写真の寄り：すっと寄って、すっと戻る */
+.card__media img,
+.row__media img,
+.piece__media img,
+.contents__thumb img,
+.feature__media img,
+.video-card__media img,
+.voice-guest__photo img {
+  transition: transform 0.7s var(--motion-ease), filter 0.5s var(--hover-ease);
+}
+
+.has-motion .card.reveal.is-done .card__media img,
+.has-motion .row.reveal.is-done .row__media img,
+.has-motion .piece.reveal.is-done .piece__media img,
+.has-motion .contents > li.reveal.is-done .contents__thumb img {
+  transition: transform 0.7s var(--motion-ease), filter 0.5s var(--hover-ease);
+}
+
+/* 見出しの色の変化 */
+.card__title,
+.row__title,
+.piece__title,
+.contents__title,
+.video-card__title,
+.index-list__name {
+  transition: color 0.35s var(--hover-ease);
+}
+
+.issue-cover,
+.cover-item,
+.cover-item img,
+.voice__toggle,
+.video-poster__icon {
+  transition: transform 0.5s var(--motion-ease);
+}
+
+
+/* ---------- トップの大きな写真（読み込み時）：写真が上から開き、文字が続いて出る ---------- */
+.has-motion .top-hero__stage,
+.has-motion .top-hero__cap,
+.has-motion .issue-banner {
+  transition: clip-path 1.2s var(--motion-ease), opacity 0.9s var(--motion-ease) 0.4s, transform 1s var(--motion-ease) 0.4s;
+}
+
+.has-motion .top-hero__stage {
+  clip-path: inset(0 0 0 0);
+}
+
+.has-motion:not(.is-loaded) .top-hero__stage {
+  clip-path: inset(0 0 100% 0);
+}
+
+.has-motion:not(.is-loaded) .top-hero__cap,
+.has-motion:not(.is-loaded) .issue-banner {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+
+/* ---------- LATEST：段に入ったら、写真が左から開き、枠が引かれ、カテゴリ名と記事が順に出る ----------
+   黒い段そのものは動かさず、中身だけを動かす（段ごと浮かせると、黒い面が大きくて動きが見えにくい） */
+.has-motion .lslide.reveal,
+.has-motion .lslide.reveal.from-above:not(.is-inview) {
+  opacity: 1;
+  transform: none;
+}
+
+.has-motion .lslide.reveal .lslide__bg {
+  clip-path: inset(0); /* none からは補間されないので、開いた状態も inset で書く */
+  transition: clip-path 0.8s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+/* 写真は画面に固定しているので、拡大（transform）はしない（transform があると固定が効かなくなる） */
+.has-motion .lslide.reveal:not(.is-inview) .lslide__bg {
+  clip-path: inset(0 100% 0 0);
+  transition: none;
+}
+
+/* 上から戻るときは、写真を上から開く */
+.has-motion .lslide.reveal.from-above:not(.is-inview) .lslide__bg {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* カテゴリ名の枠：左から右へ引かれる */
+.has-motion .lslide.reveal .lslide__head {
+  clip-path: inset(0);
+  transition: clip-path 0.6s cubic-bezier(0.77, 0, 0.18, 1) 0.1s;
+}
+
+.has-motion .lslide.reveal:not(.is-inview) .lslide__head {
+  clip-path: inset(0 100% 0 0);
+  transition: none;
+}
+
+/* カテゴリ名・記事3本・件数：段に入るまで隠し、入ったら切り替えと同じ動きで順に出す */
+.has-motion .lslide.reveal:not(.is-inview) .lslide__title.is-active {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: none;
+}
+
+.has-motion .lslide.reveal.is-inview:not(.is-done) .lslide__title.is-active {
+  transition-delay: 0.25s;
+}
+
+.has-motion .lslide.reveal:not(.is-inview) .lslide__set.is-active li,
+.has-motion .lslide.reveal:not(.is-inview) .lslide__set.is-active .lslide__more {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: none;
+}
+
+.has-motion .lslide.reveal.is-inview:not(.is-done) .lslide__set.is-active li:nth-child(1) { transition-delay: 0.3s; }
+.has-motion .lslide.reveal.is-inview:not(.is-done) .lslide__set.is-active li:nth-child(2) { transition-delay: 0.38s; }
+.has-motion .lslide.reveal.is-inview:not(.is-done) .lslide__set.is-active li:nth-child(3) { transition-delay: 0.46s; }
+.has-motion .lslide.reveal.is-inview:not(.is-done) .lslide__set.is-active .lslide__more { transition-delay: 0.54s; }
+
+.has-motion .lslide.reveal .lslide__count,
+.has-motion .lslide.reveal .lslide__bar {
+  transition: opacity 0.8s var(--motion-ease) 1.4s;
+}
+
+.has-motion .lslide.reveal:not(.is-inview) .lslide__count,
+.has-motion .lslide.reveal:not(.is-inview) .lslide__bar {
+  opacity: 0;
+  transition: none;
+}
+
+/* ---------- 上へスクロールして戻るとき：上から下へ出す（motion.js が .from-above を付ける） ---------- */
+.has-motion .reveal.from-above:not(.is-inview) {
+  transform: translateY(-16px);
+}
+
+/* 写真も、下からではなく上から開く */
+.has-motion .card.reveal.from-above:not(.is-inview) .card__media img,
+.has-motion .row.reveal.from-above:not(.is-inview) .row__media img,
+.has-motion .piece.reveal.from-above:not(.is-inview) .piece__media img,
+.has-motion .contents > li.reveal.from-above:not(.is-inview) .contents__thumb img {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* ==========================================================
+   画面遷移 — B案：細い線＋フェード
+   去るとき：画面の上端に黒い細線が左から右へ走り、本文がすっと薄くなる
+   入るとき：線が右へ抜け、本文が少し下から上がりながら出る（ヘッダーは動かさない）
+   （page-transition.js が .pt-out / .pt-in / .pt-in-go を付ける）
+   ========================================================== */
+:root {
+  --pt-out: 450ms; /* 線が走りきるまで。この時間のあとに移動する */
+  --pt-ease: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* 上端の細い線 */
+html::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10000;
+  height: 2px;
+  background: var(--fg);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+html.pt-out::after {
+  transform: scaleX(1);
+  transition: transform 0.45s var(--pt-ease);
+}
+
+html.pt-in::after {
+  transform: scaleX(1);
+  transform-origin: right center;
+}
+
+html.pt-in-go::after {
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.6s var(--pt-ease) 0.1s;
+}
+
+/* 本文とフッター */
+html.pt-out main,
+html.pt-out .site-footer {
+  opacity: 0;
+  transition: opacity 0.4s var(--pt-ease);
+}
+
+html.pt-in main,
+html.pt-in .site-footer {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+html.pt-in-go main,
+html.pt-in-go .site-footer {
+  transition: opacity 0.7s var(--motion-ease) 0.1s, transform 0.9s var(--motion-ease) 0.1s;
+}
+
+/* ---------- 冒頭の雑誌：前の号が先に置かれ、最新号が少し傾いて下から立ち上がる。案内は順に出す ---------- */
+.has-motion .mag-hero__back {
+  transition: transform 1.3s var(--motion-ease) 0.1s, opacity 0.9s var(--motion-ease) 0.1s;
+}
+
+.has-motion:not(.is-loaded) .mag-hero__back {
+  opacity: 0;
+  transform: translateX(10%) rotate(0deg) scale(0.9);
+}
+
+.has-motion .mag-hero__cover {
+  transition: transform 1.4s var(--motion-ease) 0.35s, opacity 0.9s var(--motion-ease) 0.35s;
+}
+
+.has-motion.is-loaded .mag-hero__cover:hover {
+  transition: transform 0.5s var(--ease);
+}
+
+.has-motion:not(.is-loaded) .mag-hero__cover {
+  opacity: 0;
+  transform: translateY(90px) rotate(-6deg) scale(0.94);
+}
+
+.has-motion .mag-hero__text > * {
+  transition: opacity 0.8s var(--motion-ease), transform 0.9s var(--motion-ease);
+}
+
+.has-motion:not(.is-loaded) .mag-hero__text > * {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.has-motion .mag-hero__text > :nth-child(1) { transition-delay: 0.8s; }
+.has-motion .mag-hero__text > :nth-child(2) { transition-delay: 0.92s; }
+.has-motion .mag-hero__text > :nth-child(3) { transition-delay: 1.02s; }
+.has-motion .mag-hero__text > :nth-child(4) { transition-delay: 1.16s; }
+.has-motion .mag-hero__text > :nth-child(5) { transition-delay: 1.3s; }
+
+/* 会話が左右から滑り込む途中で、横幅がはみ出さないように */
+.has-motion .chat {
+  overflow-x: clip;
+  overflow-clip-margin: 0;
+}

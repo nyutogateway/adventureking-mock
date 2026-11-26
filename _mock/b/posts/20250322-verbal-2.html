@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERBAL | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2025/03/SPRING-1.png.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">VERBAL</h1>
+    <p class="post-hero__sub">VERBAL ―有智高才な冒険野郎―</p>
+    <p class="post-hero__date"><time datetime="2025-03-22">2025.03.22</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        <p class="post-lead">ラッパー、プロデューサー、経営者など多方面で活躍し業績を遺し続けているVERBAL。</p>
+<p class="post-lead">3度目の登場となる今回、どのようにして今のVERBALに至ったか、そしてマルチに活躍しすることになったその発端に迫ってみた。</p>
+        <div class="post-meta">
+          <p class="post-credit">Interview, text: Makiko Yamamoto<br>Photo: Taro Washio<br>Hair &amp; make-up: GoTakakusagi (Vanites)<br>Location: AMBUSH®︎ WORKSHOP</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2025%2F03%2F22%2Fverbal-2%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2025%2F03%2F22%2Fverbal-2%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>今回、3度目ということですが、お会いすると毎回初めてのように新鮮な気持ちになります。いつも刺激的なインタビューをありがとうございます。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>ありがとうございます。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>もはや“職業VERBAL”と言えるほど業界を超えて活躍されているVERBALさん、子供の頃からその片鱗はあったのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>自分で掘り下げていくよりは、何かに出会って感化されることが多かったですね。「これだ！」と思うと、そればかりやるという性格でした。周りに左右されるのではなく、自分のアルゴリズムにハマったものを追求して夢中になるタイプ。小学校って休み時間になるとみんな外で遊ぶと思うと思うんですけど、僕は先生に「絵を描きたいので外に出たくないです」と話して驚かれたこともあります（笑）。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>”なんとなく”外で遊ぶのではなく、”好き”だから絵を描きたいと。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>当時は漫画家になりたかったので、みんなとサッカーをすることなく、教室に残って描いていましたね。戦隊ものの特撮やアニメも好きで自分なりに研究していて、東急ハンズで買ったウレタンなどのマテリアルで怪獣のマスクを作ったり、そこからミニチュアのジオラマに凝ったりもして。</p>
+<p>その後、音楽と出会い「これが自分の表現方法だ！」と感じてから音楽にハマりました。好きだと思ったら、限界まで突き詰める感じです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>好きになったら、自分でやってみたいと思うタイプなんですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>好きなものだからこそ、それを仕事や人生のアクティビティにできるかどうかを探るためだろうなと思いますよ。</p>
+<p>高校時代に音楽に目覚めてとことんまで突き詰めて曲を作って…どうやったらデビューできるかを考えた結果、「デモテープを作って送りまくるんだ」という結論に到達した。それで、自分たちでカセットテープを買ってきて、アートワークも手探りながらも自分で描き始めました。それを不特定多数の“偉そうな人たち”に渡してみたり（笑）。</p>
+<p>フジテレビの番組『ハウスエナジー』にも送ったのですが、なんと番組に出れることになって、まさかの優勝までしてしまったんです。当時Forlife Recordsからデビューのオファーまで頂いたのですが、その時は親にも反対されたのでお断りして、その後大学へ行って就職、と。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2025/03/24-02-19_AD18951-300x201.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>米名門ボストン・カレッジを卒業した後、証券会社に勤められましたが、依願退職して音楽の道へ。それも“好き”を追求した結果なのでしょうか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>スミス・バーニー(現・モルガン・スタンレー・スミス・バーニー)勤務というステータスには親も喜んでくれたのですが、自分としては金融業にはピンとこず、当時は全くのめり込めませんでした。でも上司に気に入られる才能があったみたいで、「俺とニューヨークに行こう」と声をかけてもらったこともありましたが、キャリアパスがイメージできなくて…結局1年ほどで辞めてしまいました。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>エリートコースを手放して音楽に進むというのはとても勇気がいりますよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>若気の至りや勘違いもあると思うのですが、やりたい気持ちが先走って根拠もなく「ま、大丈夫でしょ！」と考えていました。今の僕だったら怖いと思うかもしれませんが、勢いとノリでやり抜けた感じですね。</p>
+<p>それで、サラリーマンを辞めて日本に戻ってきてから、高校時代に一緒に音楽活動をしていた☆Taku Takahashiから「曲作ってるからラップしてよ」とお願いされて16小節パパっと書いたんですよ。</p>
+<p>その曲がアナログで500枚販売されると聞いていましたが、リリース後、即完売したんです。次にその流れで曲を作っていくうちにファーストアルバム『Planet Shining』（2000年）が30万枚売れて、翌年出したセカンド『EXPO EXPO』が80万枚も売れて、「そんなことある？」と。それが仕事になっていきました。</p>
+<p>音楽は（仕事として）現実的じゃないと感じつつ、趣味感覚で自分がカッコいいと思うことをやっていって、それがどんどん仕事になっていったんです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>高校生の頃の夢が、数年越しに叶った感覚ですよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>高校生のときは計画しても親に反対されたりして上手くいかなかったけれど、二回目に音楽を始めた時は「まさかまさか」と思っているうちにどんどん形になった。それで先輩方から「税金対策もした方がいいぞ」と言われ、よくわからないまま有限会社を立ち上げて、個人で入る著作物の印税以外のお金はそちらに入れてもらうようにしました。</p>
+<p>現在運営するファッションブランド・AMBUSH®が事業になったのも、その法人からだったんですよ。今は事業が拡大したので「株式会社AMBUSH」として法人化しましたが、当時は一歩一歩石橋を叩きながらやっていましたね。そういった全ても計画していたわけでなく「なんか盛り上がってるよね」みたいな、他人事な感覚でした。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2025/03/24-02-19_AD19267-300x200.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>デビューから25年以上も好きな音楽を続けられているというのは素敵なことですよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>結局、今やっていることは全て自分に向いてたんじゃないかな。試してみて合わないことは続けないというスタンスなので、続いているということは合っていたということ。法人を立ち上げたものの、辞めたり譲ったりした事業もあるんですよ。嫌だったわけではなく、“自分よりも長けている人がいるからその人に任せよう”と思ってのこと。</p>
+<p>逆に音楽はプロデュースなど裏方にいこうとすればするほど、前に出る場面が増えていくんですよね。ファッションも本当はうまくエグジット(売却)したくてブランドの株式を過半数譲渡しているんですけど、なんだかんだで今だに運営を続けて様々なファッション関連の事業に携わっています。だから両方ともライフワークなのかもしれません。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>それを見つけてしまった、と。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>そういう感じですね。だから音楽もファッションも「アドバイスしてほしい」と言われるとドキドキするんです（笑）。業界のなかで自分のポジショニングが確立されたことで楽しく表現ができる反面、落とし穴もたくさんあってリスキーなのも事実。</p>
+<p>クリエイティブすぎると「なぜ自分のことをわかってくれないんだ」と潰れてしまうし、数字ばかりになると機械的で面白くなくなってしまいますから。だから長続きする秘訣があるとすれば、バランスですかね。表現の場を担保しつつ、事業もできれば勝ちかなと思います。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>幸運にのぼせるのではなく飛躍させたんですね。いい時も、どん底のときでも、「自分が本当にやりたいことは何だろう？」と自問自答していれば、いつか光に手が届くような気がします。VERBALさんにとって、人生の軸はなんですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>どこまでいっても、人とのコミュニケーションがエネルギーの源だなと思っています。AMBUSH®も音楽のプロジェクトもコラボレーションで成り立っているんですよ。AMBUSH®もナイキと一緒に制作して多くの人に楽しんでもらえていますし、m-floもたくさんコラボレーションをして今も楽しくやっています。</p>
+<p>デビューした時にメーカーの人に「ビジネスのイロハを教えてください」と言ったことがあるんですよ。その答えは「おまえは裏方のことは気にせず、奥さんをラップで食わすくらいの気概でやれ」というものでした。正直アホじゃないかと思いましたね。</p>
+<p>僕はビジネスがしたいのではなく、色々なことを知っていた方がコラボレーションしやすいと思っただけでしたから。仮に「ラップ一本でやってくぜ」という作詞家のみのスタンスだったら、きっと25年も続けられなかったでしょう。</p>
+<p>もちろん孤高のアーティストで成功している方もいますが、自分はそういうタイプではないと感じていたので色々知りたかったんです。知れば知るほど深みも増すし、壁にぶち当たった時の立ち回りやソリューションを閃きやすい。どんな窮地も絶対に抜け出せるという自信があるのも、今まで色々なコラボレーションをさせてもらえたおかげなのかなと。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>人とのコラボレーションだけでなく、Web3.0やNFTなど最先端のテクノロジーも積極的に取り入れていますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>テクノロジーを通して表現方法をいくらでも広げられるだと思っていいます。現にダイナミックアイデンティティを持つZ世代がテクノロジーを駆使して新しいマーケットをどんどん作り上げていますし。Web3.0は分散型で格差社会のシステムを崩せる構造ですから、アイデアさえあれば若手でも活躍できまするし、夢があると感じました。</p>
+<p>NFTについては、それをアクセスパスとして僕たちのサイトから特別なページに飛び、仮想通貨を使ったショッピングができるということが魅力的でした。エルサルバドルではビットコインでコーヒーが買えるように（2021年同国のブレゲ大統領は世界で初めてビットコインを法定通貨に指定した）日本でも簡単にビットコインやイーサリアムを筆頭に様々な暗号資産でAMBUSH®の商品が買えるというなると、通貨によるブロック(障壁)がなくていいなと思ったんです。</p>
+<p>AIに関しては、m-floの音楽プロジェクトで新しいファンコミュニケーションを模索しています。具体的なお話も進んでいるので、是非発表を楽しみにしていただきたいです！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>これからはライブの演出などもドラスティックに変わりそうですよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521-1.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>今後はそうでしょうね。先日OpenAIがテキストから最長1分の動画生成するAIモデル「Sora」をリリースしましたし。コロナ禍で人工知能の進化に拍車がかかったのもあるかもしれません。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2025/03/508f34b2b47174e331c454bc55bf97ff-300x201.png.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>今後、VERBALさんはどんな冒険や挑戦をしたいですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>近年は好んで裏方の方に徹してきたせいか左脳派でしたが、表現をするための右脳が錆びてきたような気がしたので、ここからもう一度、自分の好きなことや表現する時間を作って、インスパイアされるものに触れたり見に行ったりしたい。新しい“没頭できること”を探す必要があるかなと思っています。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>新たな冒険が始まりそうですね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2025/03/b3d1d729845daa2ac784f75abca8d521.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">VERBAL</p>
+  </div>
+  <div class="chat__bubble">
+<p>この間、京都で行われた個展「村上隆 もののけ 京都」に行ったあと、現地の友達と京都のギャラリーを巡ったりしたんです。東京にもあるようなものなんですけど、別の見え方で入ってくるんですよ。仕事でもなんでもない時に目にするものがとても新鮮に感じて。そういう時にこそ新たなクリエイティブのヒントがあるんだと刺激になりました。</p>
+<p>仕事の目的とは関係のない場所に何も考えずに行く、それが今年のアドベンチャーです。</p>
+  </div>
+</div>
+</div>
+<p>今回の対話で気がついたのは、彼は「天命」を見つけられた人なのだろうということ。</p>
+<p>筆者の20年以上のインタビュー経験から、私の中で、“天命を見つけた人”というのは、どんなに有名で成功していてもそれが“当たり前”であるから偉ぶったり高圧的になったり恩着せがましくならないのだという結論に（今のところ）至っている。</p>
+<p>だからこそ、いい具合に肩の力が抜けているし、人に対して普通に謙虚に振る舞える。</p>
+<p>そして、現状に過度に満足もせず、いつも心がときめく“何か”に出会いたくてワクワクしている。</p>
+<p>天命を見つけられた人は幸運だ。</p>
+<p>でもそれは運ではなく、VERBAL氏のようにいつも「好きかどうか」「打ち込めるかどうか」を心に問いかけ、心に素直になれる強さと純粋さをもっているかどうかも大切なのだと思うのだ。</p>
+<p>大人になればなるほど、地位や名誉に翻弄されがちだが、それは所詮他人からの評価であることを頭の片隅に置いておこう…そう自身と読者に伝えたい、そんなインタビューとなった。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2025/03/508f34b2b47174e331c454bc55bf97ff-300x201.png.avif" alt="" loading="lazy"></figure>
+<p>VERBAL Profile</p>
+<p>1999年にm-floのメンバーとしてデビュー。TERIYAKI BOYZ®のメンバーとしての活動を通じファレル・ウィリアムス、ダフト・パンクなどの受賞歴のあるプロデューサーや、NIGO®など国内外で活躍するクリエイターとともに、様々な音楽プロジェクトで世界的に注目を集める。</p>
+<p>CEOを務めるブランド「AMBUSH®」は、クリエイティブ・ディレクターのYOONと共にスタート。2015年にはパリでのデビューを果たす。2015年から2018年には、Business of Fashion誌が選ぶ「世界のファッション業界に影響を与えるトップ500人」としてYOONと共に選出された。 NIKE、LEVI’S、Bulgari、MOËT &amp; CHANDON、RIMOWA、Gentle Monster などのコラボレーションを展開。</p>
+<p>ブロックチェーンやAIなどのテクノロジーにも造詣が深く、それらを積極的に駆使しながらエンターテインメントの可能性を追求し続けている。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20231213-yosuke-kubozuka-4.html"><span class="pager__dir">PREV</span><span class="pager__title">YOSUKE KUBOZUKA</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250427-hisashi-udatsu.html"><span class="pager__dir">NEXT</span><span class="pager__title">高材疾足な味の匠</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20250322-verbal-2.html">A案</a>
+  <a href="../../b/posts/20250322-verbal-2.html" aria-current="page">B案</a>
+  <a href="../../../2025/03/22/verbal-2/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

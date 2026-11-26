@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOZAN11 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2016/04/315cc8269d3629c1550a408ccd396314.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">DOZAN11</h1>
+    <p class="post-hero__sub">虚心坦懐な冒険野郎</p>
+    <p class="post-hero__date"><time datetime="2016-04-06">2016.04.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2016%2F04%2F06%2F%E8%99%9A%E5%BF%83%E5%9D%A6%E6%87%90%E3%81%AA%E5%86%92%E9%99%BA%E9%87%8E%E9%83%8E%E3%80%80dozan11%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2016%2F04%2F06%2F%E8%99%9A%E5%BF%83%E5%9D%A6%E6%87%90%E3%81%AA%E5%86%92%E9%99%BA%E9%87%8E%E9%83%8E%E3%80%80dozan11%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q活動を再開されるにあたって、名前をDOZAN11にされた理由と、１１の意味を教えてください。</p>
+<p>A2002年に一度引退した後、dozan名義で作詞作曲などしていたので、dozanだけでも良かったが、ツイッターなどで検索するとdozanだけだといっぱい他のものが出てきたので何かのIDやアカウントを作る際文字と数字をミックスさせろという要求に答えて数字をつける感覚で好きな数字を付けた。</p>
+<p>ブラジルでロナウドが自分のイニシャルと背番号を合わせてR9という病院をやっているのを知って自分の背番号的なものも作りたくなった。</p>
+<p>2011年に311の地震のチャリティーソングを配信した時XI(ローマ数字で11)という名義にしたのが　11を使い始めた最初。</p>
+<p>昔、10まで一周して、新たに11からスタートという意味も込めてる。</p>
+<p>11は漢字にすると±(プラスマイナス)にも見えたり、武士の士に見えたりで面白いと思っている。</p>
+<p>QDOZAN11さんにとって、冒険とは？</p>
+<p>A人生や人生観が変わる、とか後で人に語っておもしろいくらい</p>
+<p>ドキドキ、ワクワク、ハラハラする活動、みたいな感じか。</p>
+<p>好きでそれに向かったかどうかや、それでベターな自分になったかどうかは関係ないように思う。</p>
+<p>Q過去の冒険、人生の転機を教えてください</p>
+<p>A21歳で初めてジャマイカに行った時、観光地のモンティゴベイに行くつもりが飛行機を降り損ね、国の反対側でレゲエの盛んな首都キングストンまで行ってしまった。</p>
+<p>その時知り合ったレゲエ関係のジャマイカ人と日本人とのリンクやキングストンの街、スタジオ、ゲットーなどの体験が自分をレゲエ人にした。</p>
+<p>その2、３年後くらいに、アメリカで車がゴロゴロひっくり変える交通事故に有い、退院してすぐジャマイカに行った。アメリカの空港では車椅子で移動し、キングストンのローカルイベントでは松葉杖でステージに上がって歌ったり、アキ&amp;ソルトフィッシュという、その後彼らの全国ツアーに僕も同行させてもらった双子の先輩アーチスト達に出会ったり、彼らに渡したデモテープを現地レーベルの日本人プロデューサーが聴いて、キングストンでの録音に誘ってくれたり、色々面白い時期に成った。</p>
+<p>事故の直後で、『いつ死ぬか分からないもんだ』と感じていたので、その誘いに乗りプロとしての活動を加速させた。その後数枚レコードを出してもらった。</p>
+<p>そのレコーディングの時期にそのプロデューサー宅で火事を出してしまったが、蛇口から水は出ないし、消防車を呼んでも来ないし、散々だった。なんとか火は消えたが、３枚目のシングルまでのギャラが火事の弁償に消えた。</p>
+<p>こういう、ジャマイカの治安やインフラのマズさでのエピソードは日本のレゲエ人は皆たくさんある。</p>
+<p>Qどんなときに旅にでますか？　どこへ行きますか？</p>
+<p>A知人、友人がそこに居る。見たい音楽や祭りがそこにある。サッカー日本代表の試合がある。みたいなことが多い。ジャマイカ、アメリカ、トリニダード、ブラジル、メキシコ、アルゼンチン、中国、ドイツ、沖縄、四国、東北とか。あとはアフリカとキューバに行き損ねてるから行きたい。</p>
+<p>Qジャマイカでの忘れられないエピソードは？</p>
+<p>A真夜中、星は見えるけど真っ暗な山奥で真っ黒い大人の黒人達が大勢集まって炎上げたりギャーギャーいいながら爆音でレゲエを鳴らして遊んでる中、日本人独りぼっちでシビれてたのは忘れがたい風景の一つ。</p>
+<p>日本にあるものとは違い過ぎるワイルドさやったし、車で田舎の山道を長時間走ってそんな場面があるとは予想してなかったから驚いた。</p>
+<p>QDOZAN11さんにとってのインスピレーション源は？</p>
+<p>A良いオケを聴いたら最初から最後までほぼ一気に歌が湧いてくる、ってのが僕には一番良いプロセス。</p>
+<p>気分が盛り上がる為のインスピレーションは、本、漫画、散歩、旅、なんかが良い。</p>
+<p>旅先や帰ってすぐ出来る場合も凄くエネルギーがあって良い。</p>
+<p>映画も大好きやけどずっと受け身で文字もないし、案外五感への刺激が少ないかも。</p>
+<p>Q音楽に込めるメッセージとは？</p>
+<p>A自分の音楽を聴いて上がれたり楽しく感じれる人達の、人生のテーマ曲や挿入歌を提供したい、と思って音楽を作ってる。口ずさんで元気になって欲しい。</p>
+<p>そういう感じじゃないのもこれから作るかも知らんけど、今までのは全部そう。</p>
+<p>Qこれから挑戦したい冒険はありますか？</p>
+<p>A13年ぶりのステージ復帰は大冒険。すっかり変わったシーンで、新たに11から積み上げ直しでどーなるか先が全然読めない。</p>
+<p>ここ10年以上あちこち体調が悪かったので、</p>
+<p>もう痛いとかしんどい目に会う冒険は時間もロスするしイヤやけどアマゾンとかアフリカとかは行きたくてまだモヤモヤしてる。</p>
+<p>QDOZAN11さんの人生にとって必要不可欠なものとは？その理由も教えてください</p>
+<p>A心身の元気と気温。これがないとどーにも動けない。</p>
+<p>後は夢と志。これがないとやる気が出ない。</p>
+<p>Q困難に直面したとき、どうやって乗り越えますか？</p>
+<p>A立ち止まってゆっくり考える。急に別人の様な能力が備わったりしないので、自分の出来ることや方法を探す。</p>
+<p>Q読者にメッセージを！</p>
+<p>A時間と年齢はほっといたらドンドン減ってく貴重な資産やからチャレンジしたいものがあるなら、準備は早くし始めた方が絶対良い。</p>
+<p>スタートは良いタイミングで。</p>
+<p>人生の豊かさは思い出の質と量にかなりかかってると思う。未来の自分に良い思い出をちょっとずつでも作ってあげて欲しい。</p>
+<p>プロフィール：</p>
+<p>1995年、“三木道三”としてジャマイカの日本人レーベル[Jap Jam International]から「Japan一番」でデビュー。</p>
+<p>その後立て続けにレゲエシーンでヒットを出し、ジャパニーズレゲエの勃興期を牽引する一人となった。</p>
+<p>97年と98年にはFM仕立てのアルバム「MIKI FM」Mix Tape版 (Slow Cut Production）とCD版 (BANDAI / FLYING HIGH）を発表し、それに当時第一線のジャパニーズレゲエ、ジャパニーズヒップホップアーチスト達が参加し話題を集めたと共に、ユニークな歌詞とライブで幅広い層から人気を得て行く。</p>
+<p>2000年、徳間ジャパン/大和Recordingsから「斬る！ ジャパニーズ」でメジャーデビュー。</p>
+<p>2001年、3枚目のシングル「Lifetime Respect」でジャパニーズレゲエ初のオリコン1位を獲得し、90万枚以上を売り上げた。2002年、47都道府県クラブツアー終了後活動休止、以後長期療養に入る。</p>
+<p>その間“Dozan”・“Inspya”等の名義で、Moomin, BES, MUNEHIRO, RED SPIDER, Spicy Chocolate, MINMI等の作品で数多く作詞／作曲／プロデュースを手掛けて来た。</p>
+<p>2014年、“DOZAN11”として初のアルバム「Japan be Irie !! 」をリリース。</p>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20160406-red-spider-2.html"><span class="pager__dir">PREV</span><span class="pager__title">RED SPIDER</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20160406-post.html"><span class="pager__dir">NEXT</span><span class="pager__title">不撓不屈の冒険野郎 ー若旦那ー</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20160406-dozan11.html">A案</a>
+  <a href="../../b/posts/20160406-dozan11.html" aria-current="page">B案</a>
+  <a href="../../../2016/04/06/虚心坦懐な冒険野郎　dozan11/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

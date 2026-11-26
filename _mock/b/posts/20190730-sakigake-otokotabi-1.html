@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>馬ッ鹿パッカーズ | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2019/07/20190729-main-cut02-0732.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">COLUMN</p>
+    <h1 class="post-hero__title">馬ッ鹿パッカーズ</h1>
+    <p class="post-hero__sub">魁!!! 男旅 〜ギンギンに旅する大人たち〜</p>
+    <p class="post-hero__date"><time datetime="2019-07-30">2019.07.30</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          <p class="post-credit">Interview/ text: Makiko Yamamoto<br>Photo: Taro Washio<br>Video: Yuki Tanzawa</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2019%2F07%2F30%2Fsakigake-otokotabi-1%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2019%2F07%2F30%2Fsakigake-otokotabi-1%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q新連載「魁!!! 男旅〜ギンギンに旅する大人たち」を担当くださる馬ッ鹿パッカーズ。今日は計8名のメンバーからKenji（TOP写真左）さんとGaku（TOP写真右）さんにお話を伺います。まず馬ッ鹿パッカーズ結成の由来を教えてください。</p>
+<p>AKenji：6年前に男8人が集まって結成してポーランドへ行ったのが始まりで。それぞれ仕事があるから、タイミングが合うヤツでってことなんですが、みんな意地でも参加しようとする感じで。</p>
+<p>僕はモデルをやっているんですけど基本的にメンバーはその仲間が多いですね。それ以外でも、ひょんな繋がりで出会ったメンバーもいて、基本的に飲むスタイル、遊ぶスタイル、仕事のスタイルが一緒のヤツが、年に1回旅しようよという感じでそれから毎年やっています。バカな旅を（笑）。</p>
+<p>僕らは夏に行くと決めているので、6月末か7月半ばの間でみんなスケジュールを調整して、行く国だけ決めて現地集合するんです。現地で行く場所は各々が意見を出し合ってその時々で決めていく。とりあえず旅をスタートさせようっていう感じで。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190729-cut02-0246-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q馬ッ鹿パッカーズという名前を聞くだけでも、旅先ですごい事してそうって思ってしまいます（笑）。</p>
+<p>AKenji：言えることと言えないことがあるかもしれないですけど(笑)。</p>
+<p>名前の由来は、自分たちも30代になってきて、仕事はもちろん家庭をもつ仲間もいたりして、色々制限や責任が出てくるのは当然で。</p>
+<p>でも、そんな中でも1年のこの期間だけは「生きている中でMAX馬鹿しながら男同士で旅しようよ」って決めて、そこから取った馬鹿とバックパッカーを合わせて馬ッ鹿パッカーズとつけました。</p>
+<p>Gaku：そうそう。「俺ら馬鹿じゃね？」って、バカやってるパッカーズ(笑)。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/07/20190729-cut02-0295.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q初回の旅から馬ッ鹿パッカーズだったんですか。</p>
+<p>AKenji：最初の旅では名前はなかったんですけど、終わった後に「楽しすぎたよなアレ」って“旅ロス”みたいな状態に全員入っちゃって（笑）。</p>
+<p>「思い出したらほんと俺らバカなことして遊んでたな」ってことで、みんなで馬ッ鹿パッカーズを発案して今に至ると。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0354.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qインスタを見ていても、みなさんさすがモデルでタキシードでキメて絵になるな〜っていうのもあれば、シンクロナイズドスイミングみたいに、真顔で変なことやったりしていて、クスッっていうかツボというか。</p>
+<p>AKenji：ちょっと女心をくすぐるというか? (笑)。</p>
+<p>Qま、まぁ(笑)。とにかく面白いなと！</p>
+<p>AKenji：見た目が良い人って世界中にいくらでもいると思うんですよ。</p>
+<p>でも、人生を必死に生きながらも死ぬほどバカできる人間はなかなか少ないのかなと思っていて。今、結局残ったメンバーも各々がそういう奴ら。</p>
+<p>だったら旅でカッコイイのもMAXやって、馬鹿もMAXやろう！全員笑わせるものを持って帰ろうというのがテーマでやってますね。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0387.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそういえば、服装も毎年テーマが決まってるんでしたっけ。</p>
+<p>AKenji：はい。一昨年はギリシャに行ったんですけど、その時は海沿いのリゾートだったんで、みんな白だけは揃えようと言って白のジャケットを持っていって、サントリーニ島でみんなでキメキメで写真を撮ったり。あとはお揃いで祭りの半被(はっぴ)を持っていったりとか。そういうのにお金かけてしまいますね。「お祭りやろうぜ！」みたいな。</p>
+<p>Gaku：中途半端じゃなくてガチで揃えるので…そこにはお金をかけますね。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0442-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q地元の方とのふれあいもあるとか。</p>
+<p>AKenji：基本的にガイドブックとかは読まずに、向こうのサイトをチェックしてどこのレストランが美味しいとかのレビューをリサーチしたりするんですが、地方に行って、会う人会う人に喋りかけて店や遊ぶ場所を決めて、旅するみたいな感じで、必然的にコミュニケーションが生まれます。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0675-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q語学が出来なくても大丈夫ですか。</p>
+<p>AGaku：ある程度みんな英語が出来ますが、喋れないメンバーもいます。でも単語繋げちゃえばなんとかなるんですよ。そこはあんまり問題ないですね。</p>
+<p>Kenji：それに、日本人ってだけでみんな好感をもってくれるので、そこを上手く利用したりとか、とにかく恥ずかしさを捨てて、ファンキーにいけば誰でもコミュニケーション取れるかなと思うんですけどね（笑）。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0653.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそんな馬鹿なヤツらの旅先でのナイトライフも気になります。</p>
+<p>AKenji：夜は夜で各々カッコイイスタイルを持ってきてて、それで夜の街に繰り出します。そこでテキーラ祭りをしたりとか(笑)。</p>
+<p>飲みの場に行って、そういうちょっとクレイジーなコスチュームで揃えてる時点で目立つし、お酒をオーダーする時も周りの人たちを巻き込んで、お酒を頼むんですよ。</p>
+<p>基本僕たちが海外で夜お酒を頼むときは、“男気ジャンケン”で、勝った奴が全部おごるという方式でやってます。7人しかいないのにショット20杯とかオーダーして、それを周囲の人にも配って輪を作るみたいな。</p>
+<p>Qで、翌日もまた観光!?</p>
+<p>AKenji：朝バッチリ起きてガッツリやります。</p>
+<p>Gaku：起きない奴も叩き起こして(笑)。1カ所にいられる日数が少ないから、もうギリギリまで死ぬ気で遊ぶというか。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0525.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそのために1年間をかけて強い肉体を作るという感じですか。</p>
+<p>AGaku：おっしゃる通りです。他のメンバーはモデルという仕事柄ずっと鍛えたりしてるんですけど、僕は普通の仕事なので、常にではなく、そこに焦点を合わせて1ヶ月前から絞って、身体だけはバカにされないように。逆にお酒は抜いていきます。</p>
+<p>スイッチが入れば素晴らしい楽しい集団なんです。そのために、各々最低限の基準を満たすように努力は欠かせません。</p>
+<p>Q本気度がスゴすぎます（笑）。</p>
+<p>AGaku：自分が写真で恥をかかないようにしているだけです。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0668-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qバックパックというくらいだから、荷物も最小限？</p>
+<p>AKenji：基本誰もスーツケースを持ってこないですね。旅は毎年1週間〜10日くらいなのですが、みんな機内持ち込み可のバックパックとかで来てますね。</p>
+<p>Q確かに荷物ロストとかあったら大変ですもんね。</p>
+<p>AKenji：そうですね。まぁあったらあったで面白いじゃんって過ごすと思いますけどね(笑)。</p>
+<p>Gaku：服とかも破れたりしたら現地調達すればいいので、最低限。現地調達したほうが雰囲気もでるし。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0777.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q現地集合ということは、メンバーさんの皆さんは世界中にいらっしゃるんですか。</p>
+<p>AKenji：イギリスに住んでるヤツもいれば、フィンランドに住んでるヤツやアジア周辺に住んでるヤツもいます。僕らは東京に住んでて、そんな俺たちが旅で年に1回顔を合わせるという。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0630.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q馬ッ鹿パッカーズならではのルールはありますか。</p>
+<p>AGaku：基本断らないということですね。ノリの悪い奴はいらない。お酒買うときのジャンケンとかも一人が言い出したらみんな参加するし、そこで「俺はいいよ」とか言うのはナシですね。みんなとりあえず「Yes!」といって、あとはなるようになるなと。これが俺らの中の理念ですね。</p>
+<p>Kenji：まぁ確かにみんなイエスマンというのはありますね。</p>
+<p>あとは、先入観を持たないってことかな。行ったことがない国で情報が少ない場所って特に日本では、「あの国は危ないよ」とか、「あそこは汚いよ」とか、イメージ先行が結構多かったりするんですよ。</p>
+<p>でも、僕らが旅をしていつも思うことは、「自分で見て感じないと本当のところは全く分からない」ってこと。</p>
+<p>行ったらイメージと違うことっていっぱいあるし、むしろ日本より安全かもしれないとか、日本よりハッピーな人たちがいっぱいいるよとか、必ず色んな発見があるんです。</p>
+<p>先入観や固定概念でそこには行かないとかは絶対にしない。事前にあれこれ調べないって、さっき話したのもそういうことなんですよね。</p>
+<p>基本的に自分で見て聞いて、考えて感じてその国を楽しむ。それは根本としてありますね。</p>
+<p>Gaku：うん、危ない、楽しい、というのはローカルの人に聞いて、危なかったらちょっとやめようとか自分たちでラインは引きますけどね。現地で得た情報を元にして最大限ローカルに混じって楽しむということが旅の目的の一つですね。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0586.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそれって旅をしている人にしか分からない感覚ですよね。だからこそアドキンではみんなに旅をしてほしい。リアルを感じて欲しいと思っています。</p>
+<p>AKenji：そうですね、「魁!!! 男旅〜ギンギンに旅する大人たち〜」ではそういうのも発信できたらなと思いますね。</p>
+<p>この国って実はこうなんだよとか、まだ知られていないけど、良い所がいっぱいあって…って、人や土地に出会うことで視野が広がって、それこそが生きていく上での可能性を広げているのは事実であって。</p>
+<p>そういう感覚を持っている人って日本には少ないのかなって僕は思うから、僕らが楽しみながら発信できたら面白いのかなと思います。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0663-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>QまさにADVENTURE KINGで皆さんが連載して頂く上で、そういうことを発信してもらいたくて。ネットで調べて行った気分になったりとか、経験もせずにあの国は汚いとか、行かないのってすごく人生の損をしてると思っていて。</p>
+<p>皆さんがほんとに楽しみながら「冒険って楽しいよ」って発信してもらって、一人でも多くの読者がそれを実際に経験したいとおもってもらえたらなと。</p>
+<p>かっこよくて男が憧れる男、冒険したい人が憧れる冒険者になって欲しいなって思います。</p>
+<p>AGaku：そうなれたら最高ですね。その通りだと思います。体験しないのはもったいないなって。</p>
+<p>さっき日本人はすごく好かれるって言いましたが、これは本当で、どこの国に行っても「日本から来た」って言うと、ガードというか人と人との壁が一つ下がるんですよ。</p>
+<p>それは良い意味での日本の国柄やイメージが向こうの人にはあるという証拠で。でも、日本人は逆に外の国の人のことを怖いと思うじゃないですか。でも、そんなことないよっていう。そういうところも伝えられたらなと思います。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0723.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qこっちが心を開いたらますます楽しくなりますよね。</p>
+<p>最後にお二人にとっての「冒険」とはなんでしょう。</p>
+<p>AGaku：知らないことはたくさんあるけれど、興味をもったらとりあえず飛び込んでみて、そこから考えるのでもいいと思います。能力は後でつけられるものだと思っているし、現に今までそうやって生きてきて、たくさんのチャンスを頂いてきているから。</p>
+<p>壁を作らないでまずは飛び込む。不安な気持ちも多少なりありますが、飛び込んだ先にはきっとなにかあるんです。前情報だけではあまり決めないようにすることを心がけています。そういう点では自分は冒険家だと思います。</p>
+<p>Kenji：仕事を含めると旅を始めて10年くらいなんですけど、毎回思うのは、自分の知らないことを知ったり、違う環境に行ったり、人と出会う、見る、感じる…その度に、毎回人生の濃度が濃くなっていく感じがするんです。</p>
+<p>自分の人生の中の枠がどんどん広がっていって「人生はこんなに楽しいんだ」という気持ちが増殖していっている感覚なんですよね。</p>
+<p>外にでれば誰かに出会い、繋がる、そしてその人が僕を誰かと繋げてくれるという“広がる”スパイラルが自然に生まれていて。大きい木が世界中に広がっていく感覚というか。</p>
+<p>だから僕は冒険をしながらそれをさらに広げていきたいんです。自分のツリーを無限に育てていきたいというか…それが僕が冒険をしている一番の最大の理由かもしれないですね。</p>
+<p>ワクワクするんですよ。この広がりがいつかは「地球が庭」という状態になるんじゃないかなと。だから旅と冒険はやめられないんです。</p>
+<h2 class="post-heading">「馬ッ鹿パッカーズ」馬鹿に旅する大人たち！！スペシャルインタビュー</h2>
+<h2 class="post-heading">——「馬ッ鹿パッカーズ」All Members’ Profiles——</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190729-IMG_2382-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Kenji</p>
+<p>職業：エンターテイナー</p>
+<p>出身：大阪</p>
+<p>現在地：東京</p>
+<p>年齢：34</p>
+<p>人種：日本×韓国×コロンビア大阪出身。</p>
+<p>ダンサーを経て、モデルのキャリアをスタート。東京をベースキャンプに、果ては南アフリカまで”世界は庭”をテーマにborderless に戦うファッションモデル。テキーラと音楽があれば、何処でも自分の庭に変えてしまう屈強なソウルの持ち主。</p>
+<p>#トルソー呉山</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/09/190909_prof_g.jpg.avif" alt="" loading="lazy"></figure>
+<p>Gaku</p>
+<p>拠点：東京、ソウル</p>
+<p>仕事：経営者</p>
+<p>年齢：29</p>
+<p>人種：日本&amp;台湾</p>
+<p>4ヶ国語を適当に操り、強烈なハッピースマイルで誰をも魅了する。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image12-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Tai</p>
+<p>拠点：Okinawa</p>
+<p>仕事：パーソナルジムオーナー</p>
+<p>年齢：29</p>
+<p>人種：Canadian Japanese mix</p>
+<p>幼いころは新潟で育ち、中学、高校はカナダで過ごす。19歳で東京に、そこでパーソナルトレーナーの仕事に惚れ、雪国育ちとのこともあり海と太陽が魅力的な憧れの沖縄で今はパーソナルジムを経営している。旅好き、海好き、太陽好き</p>
+<p>#sunshineboy</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_20190321_074016_963-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Takuya</p>
+<p>拠点：現在香港</p>
+<p>仕事：モデル</p>
+<p>年齢：29</p>
+<p>人種：日本</p>
+<p>アジアとヨーロッパを飛び回り活動するファッションモデル。あくまで自重のみにこだわるトレーニング、”ストリートワークアウト”を極めつつ、ヨガや格闘技を嗜む生物兵器</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-5A12483A-ECA4-4D4D-A70F-A8239F2BD7671-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Sela</p>
+<p>拠点：フィンランド</p>
+<p>仕事：？？</p>
+<p>年齢：32</p>
+<p>人種：Eurasian 日本人(半分イギリス)</p>
+<p>育ちは京都、 日本での高校卒業後 国外を放浪、2014年にフィンランドに惚れ込み 現在北欧ライフを家族と一緒に満喫している。旅好き、コーヒー好き。コーヒーは夏でもつねにhotしか飲まない。</p>
+<p>#BlackCoffeeOnly</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_7788-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Setsu</p>
+<p>拠点：Osaka</p>
+<p>仕事：会社員</p>
+<p>年齢：35</p>
+<p>人種：Eurasian- 日本人(半分イギリス)</p>
+<p>育ちは京都、Sela の兄、陸上自衛隊、寿司chef, model 活動を経て、現在大阪に在住、ヨガを勉強中。そしてヨガを広める活動をしている。休暇を利用しては旅に出るフローター</p>
+<p>#mondaytosunday</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image13-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Kaiki</p>
+<p>拠点：横浜</p>
+<p>仕事：アパレル</p>
+<p>年齢：29</p>
+<p>人種：人間と魚のハーフ</p>
+<p>横浜で産まれ、西海岸に憧れ18歳で渡米。帰国後、ファッションブランドにて多様なライフスタイルを提供中。サーフィン好き。休日はスローなビーチライフを送る。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2406-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Yukihide</p>
+<p>拠点：東京、香川</p>
+<p>仕事：八百屋、ファッションモデル</p>
+<p>年齢：27</p>
+<p>人種：日本人</p>
+<p>香川県観音寺市生まれうどん育ち。高卒後上京し、ファッションモデルとして国内外のコレクションをウロウロする。2018年より家業の八百屋業も並行して勉強中。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0739.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/20190729-main-cut02-0732.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/07/20190729-cut02-0246.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0295.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0354.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0387.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0442-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0675-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0653.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0525.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0668-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0777.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0630.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0586.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0663-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0723.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2382-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0228-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image12-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_20190321_074016_963.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-5A12483A-ECA4-4D4D-A70F-A8239F2BD7671-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_7788.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image13-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2406-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0739.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-top-sp.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-main-cut02-0732.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0246.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0295.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0354.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0387.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0442-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0675-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0653.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0525.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0668-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0777.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0630.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0586.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0663-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0723.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2382-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0228-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image12-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_20190321_074016_963.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-5A12483A-ECA4-4D4D-A70F-A8239F2BD7671-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_7788.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-image13-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-IMG_2406-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-cut02-0739.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/20190729-top-sp.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../column.html">#COLUMN</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20190726-man-in-the-mirror-2.html"><span class="pager__dir">PREV</span><span class="pager__title">Man In The Mirror Vol.1</span></a>
+  <a class="pager__back" href="../column.html">COLUMN 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20190806-kings-phisique-2.html"><span class="pager__dir">NEXT</span><span class="pager__title">Ethan Schellin</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20200703-life-is-a-journey-22.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/20200623_03_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-03">2020.07.03</time></p><h3 class="piece__title">LIFE IS A JOURNEY #022</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200702-life-is-a-journey-21.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_02_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-02">2020.07.02</time></p><h3 class="piece__title">LIFE IS A JOURNEY #021</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20200701-life-is-a-journey-020.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2020/06/200623_pc.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Column</span><time datetime="2020-07-01">2020.07.01</time></p><h3 class="piece__title">LIFE IS A JOURNEY #020</h3><p class="piece__sub">Musician (M!LK) </p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20190730-sakigake-otokotabi-1.html">A案</a>
+  <a href="../../b/posts/20190730-sakigake-otokotabi-1.html" aria-current="page">B案</a>
+  <a href="../../../2019/07/30/sakigake-otokotabi-1/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

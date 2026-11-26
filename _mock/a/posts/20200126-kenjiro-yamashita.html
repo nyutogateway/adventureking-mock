@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KENJIRO YAMASHITA | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2020/01/200115_pc2.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">KENJIRO YAMASHITA</h1>
+    <p class="post-hero__sub">常に進化し、人生を創造する</p>
+    <p class="post-hero__date"><time datetime="2020-01-26">2020.01.26</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          <p class="post-credit">Interview,text: Makiko Yamamoto<br>Photo: Takeshi Hirabayashi</p>
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2020%2F01%2F26%2Fkenjiro-yamashita%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2020%2F01%2F26%2Fkenjiro-yamashita%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>三代目J SOUL BROTHERSのパフォーマーであり、朝の情報番組の曜日メインパーソナリティ、最近では個人のYoutubeも開設するなど多方面で活躍している山下健二郎。夢を形にしつづけてきた彼の原動力と人生の冒険に迫る。</p>
+<p>Q山下さんといえば、ダンスはもちろん、釣りやDIYなど多趣味でも知られていますよね。まさにADVENTURE KINGというイメージです。</p>
+<p>A僕は好きなことしかやってこなかった人生で、“好き”を仕事にしたいと思っていたので、それを諦めずに続けて良かったなと今は思います。小さい頃もずっと好きなことをやっていました。当時は釣りとバスケに熱中していましたね。</p>
+<p>Qダンスとの出会いはいつですか。</p>
+<p>A高校生の頃になります。当時僕の同級生がブレイクダンスを習っていたので、高校の文化祭の出し物でダンスのユニット組んで出ようとなりました。</p>
+<p>その時、「ブレイクダンスってかっこいいな」と思って。それで友達に放課後教えてもらったことが、始めたきっかけです。その時にナインティナインの岡村さんがめちゃイケでブレイクダンスを踊ってたんですよ。あれがすごくかっこよくて、ああいう風に一瞬にして人を魅了出来るダンスの力はすごいなと思ったし、そこからどんどん自分で掘り下げていって、近くにあるフィットネスクラブのダンス教室に通い始めたり、友達に教えてもらったりして……今に至ります。</p>
+<p>Qそれで才能が開花したんですね。</p>
+<p>A田舎だったのと、当時はそんなにダンスをやっている人もいなかったので、ちょっとやったらワァーってチヤホヤされたんです(笑)。それがすごく嬉しくて。</p>
+<p>高校卒業後、大学に進学したのですが、大学では自分のやりたいことが見つからなくて。それですぐに学校に行かなくなってしまい、その後1年間ほどバイトとダンスばかりしていました。</p>
+<p>ダンス仲間とチームを組んで、ダンスに励んでいました。ずっとやめなかったのがダンスと釣りでした。好きな事をずっと続けつつも、さすがにこれ以上親に迷惑かけられないなとも思い始めていました。ニートのままアルバイト生活をすることに将来の不安を感じていて……そんなとき、母親にダンスの専門学校を勧められて、友だちと1回体験入学に行くことにしました。</p>
+<p>すごく良い専門学校だったので、その春入学し2年間みっちりダンスの基礎を学びました。ダンスを真剣にやり始めたのはそこからですね。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/01/200115_01.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q自己流と専門学校はやはり違いましたか。</p>
+<p>A全然違いましたね。</p>
+<p>まず、同じ志を持った仲間たちが近くにいるということで、すごく頼もしかったです。ダンス漬けの日々でした。月曜日から金曜日まで360日レッスンがあって、放課後もずっとみんなで踊ってたりするんですよ。</p>
+<p>ただ、好きなジャンル以外にもオールマイティーに全部踊れないといけなくて、色んなジャンルを習いました。技術の他に、知識とかダンスの歴史、ステップの名前、ダンサーの名前も勉強するんですよ。</p>
+<p>苦手なこともやったし、好きなこともあったし……。</p>
+<p>でもそのお陰で卒業した後にダンサーとしての仕事に非常に役立ちました。どんな現場に行っても恥ずかしくないというか。だから専門学校に行って良かったなと思います。</p>
+<p>Q体系的に学ぶことができるんですね。そのときにダンサーとして進もうと決意されたんでしょうか。</p>
+<p>A専門学校2年目で進路を考えなくてはいけなくて、ちょうどEXILEの存在が大きかったり、芸能にも興味があって……そのときから「いつかアーティストとして、パフォーマーとして東京に行って、有名なアーティストになりたいです」と常に言っていて。</p>
+<p>そんな感じで「どうしようかな」と思ってるときにちょうどEXILEのバックダンサーのお話を頂いたのが全ての始まりですね。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/01/200115_02.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそこで今の山下さんが生まれるんですね。</p>
+<p>A2007年に「EXILE LIVE TOUR 2007 EVOLUTION」というアリーナツアーがあって、大阪城のホールでライブがあったんですけど、僕のダンスの師匠が大阪公演バックダンサーを集めてくれと言われた方だったんですよ。それで僕に「とりあえずやってみろ」とお声がけをいただき、もちろん「じゃあやってみます！」と即答しました。</p>
+<p>そのツアーでの衝撃が凄くて……自分の人生が全て変わったような気がします。</p>
+<p>Q衝撃というと。</p>
+<p>Aまずダンサーには”パフォーマー”という仕事があると知ることが出来ました。</p>
+<p>“歌って踊れる人”はいっぱいいるんですけど、”踊るだけの人”がいると知らなかったんです。DA PUMPさんがその筆頭ですよね。</p>
+<p>アーティストとしての”踊る”という職業はなんだろうと、考えさせてくれたのがそのツアーでした。そこでバックダンサーをしたときにいただいた歓声や、ライブの雰囲気、LEDを背負って出てくるEXILEを見た時に「めっちゃかっこいい! あぁもうこれだ」と思いました。</p>
+<p>「これになるしかない、ダンスをやるならここを目指したい。それが俺の夢だ」って……そこからですね、「EXILEになりたい」って色んな人に言いまくりました。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_03.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそして見事夢を掴まれたと。</p>
+<p>Aそうですね。ラッキーでした。</p>
+<p>Qラッキーではなくて実力ですよね。</p>
+<p>相当努力もあったと思いますし、ダンサーとして将来に不安もたくさんあったと思います。当然挫折を味わわれたことも。そういう時の乗り越え方はありますか。</p>
+<p>A正直いっぱい落ち込んだこともありましたが、僕はずっとポジティブなことしか考えてなくて……それは良い意味ですごく”馬鹿”だったんだなって(笑)。</p>
+<p>馬鹿正直で真っ直ぐに「なれるんだ！なれるんだ！」としか思っていませんでした。今思ったら恐ろしいことだなと。もう真っ直ぐに俺にはこれしかないんだと勝手にそうなってたんですけど(笑)。</p>
+<p>あとは色んな人に自分の夢を聞いてもらったことが大きかったのかなと思っています。人に語れるくらいの自分の意思の強さと夢を持っていれば、少なからず夢に近づいていくのだと思います。</p>
+<p>それは自分を追い込んでいることでもあるんです。 “自分がこうなりたい”って人に語るということは、つまり、それなりに実現をしないといけなくなる。</p>
+<p>「お前全然努力してないじゃん」と返ってきたらそこまでですから。その時は努力もしていたし、自信を持って動いていました。だからこそ色々な繋りができて、たくさんの人の力をいただいて、今の夢を掴んだのかなと思いますね。</p>
+<p>その時はインストラクターもやっていたんですけど、生徒にも「自分の夢を話したほうが良いよ」と言っていました。</p>
+<p>一番損するのはシャイな人だと思っていて。海外の人はオープンじゃないですか、意思も強いし。でもそれって一歩間違えば我が強い奴になっちゃうかもしれないですけど……だから僕は、日本人の心も持ちながら、自分の意思を淡々と語れる人が好きですね。シャイになりすぎると人生損すると思います。夢は語ってこそ叶うものだと。</p>
+<p>Qそれって言霊ということもできますよね。</p>
+<p>Aまさにそうですね。言霊って本当にあるなと思っています。</p>
+<p>HIROさんも「言霊は必ずあるから、口に出して言うことはすごく大事」とおっしゃっていて、自分の中で思っているだけでは誰にも伝わらない。言葉にして初めて自分の意思が表示できるんです。</p>
+<p>まずは種を蒔かないと育たないのと一緒で、種を沢山蒔くことが大切だと思うんです。100の案があって99がダメでも、残りの1つの可能性が大きく育てば僕はそれでオッケーだと思っています。だからできるだけたくさんの種を蒔いて、それが無理だったら別な方法を考えて……という風に、今でもそうやって動いてます。すごくそれが大事です。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_04.jpg.avif" alt="" loading="lazy"></figure>
+<p>Qそれがまさに「人生を創造する」ということなんでしょうね。</p>
+<p>Aおっしゃる通りだと思います。</p>
+<p>今、三代目J SOUL BROTHERSとしてもアルバムやシングルを出させてもらったり、テレビにも出させてもらったり、また、個人活動も充実していて、環境はすごくいいんですけど、そこにずっと甘えているといつか自分がダメになっていく気がします。極端な言い方かもしれませんが、“常にビビりながら生活している”というのが正直なところあるんです。</p>
+<p>だから、自分で色々情報を掴んで、自分で動かないと怖いんですよね。</p>
+<p>環境に甘えたら絶対ダメになっちゃう。自分で新しいことをどんどん作っていかないと。</p>
+<p>Q常に進化していくということですね。</p>
+<p>Aはい、絶対にそうし続けたいです。</p>
+<p>Qその中で山下さんが今後目指したいものとは。</p>
+<p>A僕は、実は一つしかなくて“所ジョージになりたい”んですよ。第二の所ジョージさんですね。それしかないです。</p>
+<p>Q所さんは歳を重ねてもなおやんちゃでキラキラしていますよね。</p>
+<p>Aそうなんです！ 所さんの世田谷ベースは男の憧れが詰まっている。僕は所さんマニアなので、番組の世田谷ベースのDVDもほぼ持っていますが、別に所さんと全く同じことをしたいわけじゃなくて、ああいう生き様というか、所さんのような器の男になりたいんです。ちょっとやんちゃそで、趣味もいっぱいあって、好きなものに囲まれた空間で、でも、ご家族をすごく愛されてるという、あんな素敵な男になるために今を精一杯頑張っています。</p>
+<p>インタビューで感じた彼のまっすぐな情熱。迷いや不安をも上回る熱量で「好き」を追求していく姿勢だった。夢をつかむのは並大抵なことではない。だが夢を夢で終わらせないほどの努力をすれば、少しずつでも夢に近づいていくんだ……彼は人生を通して、それを体現しているように思えた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_footer2.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/01/200115_pc2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/01/200115_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_footer2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_pc2.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/01/200115_footer2.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20200110-verbal.html"><span class="pager__dir">PREV</span><span class="pager__title">VERBAL</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20200224-vladimir-mukhin.html"><span class="pager__dir">NEXT</span><span class="pager__title">Vladimir Mukhin</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20200126-kenjiro-yamashita.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20200126-kenjiro-yamashita.html">B案</a>
+  <a href="../../../2020/01/26/kenjiro-yamashita/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

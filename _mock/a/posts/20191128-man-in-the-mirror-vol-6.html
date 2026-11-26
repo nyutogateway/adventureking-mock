@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RELATED | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2019/11/20191120_top.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">ARTICLE</p>
+    <h1 class="post-hero__title">RELATED</h1>
+    <p class="post-hero__sub">RELATED</p>
+    <p class="post-hero__date"><time datetime="2019-11-28">2019.11.28</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2019%2F11%2F28%2Fman-in-the-mirror-vol-6%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2019%2F11%2F28%2Fman-in-the-mirror-vol-6%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<h2 class="post-heading">− Words failed me −</h2>
+<p>Starring: Kaito Yoshimura</p>
+<p>Director / Photographer : Ryo Onodera</p>
+<p>Stylist : Yuji Yasumoto</p>
+<p>Hair Make : Hirono Enokido</p>
+<p>Clothing : M A S U</p>
+<p>俳優の吉村界人と新進気鋭のクリエイターが織りなす”表現”のADVENTURE。</p>
+<p>第6弾となる今回は「Words failed me」と銘打ち、言葉にならない、推し量れないことを掘り下げていく。</p>
+<p>どこからが大人で、どこからが子供であるのか。そして、人を信じるということ。</p>
+<p>濃紺のスーツを着て、夕日の中に立つ彼の目に、僕たちの目には</p>
+<p>何が写っているんだろうか ――――――。</p>
+<p>小野寺：まず聞きたかったのが、この前界人から「大人になったな」って言われて、そうかもしれないって思ったんだけど。界人も少し大人になったと思うときがあって、それは前に電話で界人から「価値観を押し付けるのは違う」って話を聞いた時からなんだけど。界人は大人になったって感じる時はある？</p>
+<p>吉村：そう感じてたんだけど、やっぱり違ったと今は感じてるかな。やっぱり大人になってなかった。全然。大人になったと思ってたんだけど。</p>
+<p>小野寺：それはどういう時にそう思ったの？</p>
+<p>吉村：半年前くらい前に思った。ちょうど仕事に復帰したくらいかな。同世代とかちょっと下の年代の人と話して、ふと感じた。「若いな、その考え方。分かるけど……」とか思って。</p>
+<p>小野寺：”若いな、その考え方”って思った時に、大人になったって思ったってこと？</p>
+<p>吉村：思った。冷静になったなって。一ヶ月くらい前まではそう思ってたんだけど、やっぱりその感情が芽生えてる。２３歳のあの頃の。だから子供にまた戻ったと思う。</p>
+<p>小野寺：なるほど。その、界人にとっての子供と大人の境ってなんだと思う？</p>
+<p>吉村：境……、悔しいか悔しくないかじゃない？まだ、なんでも悔しいって思ってるなら子供だと思う。</p>
+<p>小野寺：何かと対峙した時に？</p>
+<p>吉村：うん。悔しくないなって思ったら大人じゃない？</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/11/20191120_01.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺：俺は写真撮る時さ……、いや写真の話はしたくないな。写真じゃなくても、よく人に「信じて欲しい」って言うけど、ある時に界人が「信じていいって言うのに、信じてないのはお前」って言ってたのが頭の中にすごい残ってて、実際そうだなって思ったし。</p>
+<p>吉村：うん。</p>
+<p>小野寺：最近さ、界人が２２、２３歳の時に色んな人に色んなことを言われ過ぎて「全部本気で、全部冗談にした」って言ってたよね。２３歳から２年くらい会っていなくて今年からまたこうやっているんだけど、久しぶりに会ったら界人の言うことが全部本気に聞こえるし、全部冗談にも本当に聞こえたんだよね。だから「全部本気で全部冗談にした」っていうのを聞いた時に、だからかって納得して。それで、なんでそうしようと思ったのかと全部冗談で全部本気っていうのはどういうことなのか改めて聞きたい。</p>
+<p>吉村：そのまんまなんだけど。すごい真剣に何かを言っても、人ってそんな理解してない。ジョークを言っても冗談で済まないこととか行動をしちゃって怒られて。本気で冗談言ってるだけなんだけど。</p>
+<p>小野寺：例えば、笑える冗談なら分かる。あとさ、嘘つきって言われて”誰がどのくらい好きかっていうのが面倒くさくなった”って言ってたけど。それは何がキッカケだったの？</p>
+<p>吉村：好きな人とか、友達とか、何か表現してる人とか色んな人に言われたからかな。本気で思って言ったんだけど、その時感じたことを全部口に出して、それを後から回収出来ないこととか逆にそうされる時もあって、でもその時の時間は嘘じゃなかったってどうにか思いたいから肯定したいのかもしれない。</p>
+<p>もしかしたら、人に期待なんかしたくないし、されたくもなかったのかも。</p>
+<p>小野寺：それって凄い寂しくない？誰も信じてくれないから、全部冗談で全部本気ってさ……なんて言うんだろう。言ってることが浮いてる感じがしてこない？</p>
+<p>吉村：まぁね。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/11/20191120_02.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺：なんて言えばいいのか難しいけど、界人の中にガンッて壁が出来たみたいな。全部本気で全部冗談ってことは、自分の中で本当に思ってることを中々人に言わないってことだよね。</p>
+<p>吉村：まぁ、そうかもね。やっぱり全部冗談。あのね、あと信頼されたくない。期待もされたくない。人に揶揄されたくないというか、操作されたくない。だから冗談って言ってると人から信頼も期待もされなくなって、けど自分でやりますけどねっていうのが自分のライフスタイルに合ってるなって思う。絵とかもそうだし、やってるときは勿論本気なんだけど。芝居もそう、現場に言って嘘無く立つ。</p>
+<p>小野寺：その瞬間に嘘がないってことだね。</p>
+<p>吉村：うん、あとは色んな人に会って、やっぱり自分はヒールの方が合ってるなって思ったんだよね。例えば、ある人が取材でこれはこう感動してって話をしていて、終わって喫煙所で凄いな、良く喋れるなって声をかけたら「思ってないですよ、僕はこういうのを求められてるんで、髪型もそうだし、本当だったら界人くんの、その感じでいきたいっすよ」って言われて。そういうのは他の人にも感じて、それで俺はスーパーマンにはなれないなって、ヒールの方があってるなって。スーパーマンだって人に言えない欲望とか恥ずかしい部分がある。そんなに我慢してよく疲れないなって思う。</p>
+<p>小野寺：でもさ、「界人くんみたいにいきたいっすよ」って言われた時に、その人に喋ってた言葉も全部本気で全部冗談ってことは、ここ（自分の胸を指差して）ではないじゃん。それはどうなんだろう。</p>
+<p>吉村：分かんないけど、もしかしたら本気のことを言ったんだけど、冗談にしないと世の中浅はかというか。世の中って自由に生きてる人、失敗する人にアタリが強い。だから冗談冗談って。ルーク（吉村の古くからの友人）はどう思う？</p>
+<p>ルーク：世の中、本気になっちゃうと、本当の言葉で言っちゃうと傷つく人がいるんじゃない？だからジョークって言わないとやっていけない。だからジョークって自分の中の”逃げ”であって、相手への配慮でもあるのかなって、今の聞いててそう思った。どう？</p>
+<p>吉村：そうそう。全部本当で本気でいくと何も成り立たない。</p>
+<p>ルーク：うん、だからマイルドにしないと。本気で思ってるんだけど。</p>
+<p>小野寺：なるほど。それは今までの話を聞いて思ったことだと思うんだけど。古くからの友人として界人についてどう感じてる？</p>
+<p>ルーク：俺は本気でいてくれるから居やすいなって。本気でものを言わない人が多すぎるから。</p>
+<p>榎戸：（今回の撮影のヘアメイク）だから、小野寺はジョークって言わなくて良いのにって思うってことになるよね。信用してて欲しいって思うから。</p>
+<p>吉村：いや、信用してるんだけどな。</p>
+<p>榎戸：本音で言ってるのであれば、マイルドにする必要ないってことでしょ。だから寂しいって感じるんじゃないの？</p>
+<p>ルーク：そうだね。確かに「今のジョークだよ」って気遣いの優しさであったりするのかも。</p>
+<p>小野寺：うん。まぁ、そうだね。そろそろ、次の話題に行きましょうかね。</p>
+<p>吉村：凄い芯に迫ってくるな。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_03.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺：人間関係について。界人って同じ人とずっと一緒にいないよね。</p>
+<p>吉村：あぁ、そうかも。</p>
+<p>小野寺：その理由が、今話してたことと、こう……溶け合う気がする。</p>
+<p>吉村：そうかなぁ……。</p>
+<p>小野寺：今の「そうかなぁ……」って言うのが少し触れた気がした。次の質問は言葉にならない瞬間についてだったんだけど、今そう感じたからこの質問は飛ばします。えっと、夢はまだ見てる？</p>
+<p>吉村：夢は見まくるよ。</p>
+<p>小野寺：あれだよ、睡眠の夢じゃなくてだよ。</p>
+<p>吉村：あ、そっちじゃないのか。</p>
+<p>一同：笑</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_04.jpg.avif" alt="" loading="lazy"></figure>
+<p>吉村：夢見てるよ。</p>
+<p>小野寺：２２歳くらいで会ったと思うけど、あの時見てた夢とあれから４年経った今の夢は変わった？</p>
+<p>吉村：変わってたんだけど、戻った。何も考えない、それが夢なんだけど。勝つぞってやつ。</p>
+<p>小野寺：あの時よく話してた、誰かに対して負けたくないってこと？</p>
+<p>吉村：うん、けどあの時負けたくないって思ってた人達に実際会ってみて、本当にみんな良い人だった、凄くソウルフルで。自分も頑張ろうって思ってたんだけど、やっぱり違うなって。流行りそうな若手俳優の１人っていうのは。うーん、難しいけど。</p>
+<p>小野寺：なるほど。そう、２２歳くらいの時に界人は「時間がない」って良く言ってたけど、もしそのままの感覚でここまで（２６歳）生きて来てたら死んでるんじゃないかって思うくらい、当時はそんな感じだった。だから、そう感じなくなった時があったんじゃないかなって。</p>
+<p>吉村：それはあった。相手にされてたからじゃない？多分だけど。会いたい人に会って、好きなもの食べて、生活をして。なんか皆に僕は理解されてたと思ってたんだけど。</p>
+<p>小野寺：満たされている感じがしてたってこと？</p>
+<p>吉村：そうそう。でも、満たされてる自分にも気づいてなくて、それで全部無くなって。心に付いていた自分の欲望を満たしてくれているものが無くなって。</p>
+<p>小野寺：金があるとか、会いたい人に会える環境だとか、表現も。</p>
+<p>吉村：そうそう。それが全部無くなって残ったものが”羨望”。だから、失敗って本当良いことだなって思う。最高って思った。うん……、失敗最高。相手にされない最高。某俳優と歩いてて色んな人に携帯持たされるの最高。一つしか道はない、勝つのみ。</p>
+<p>榎戸：もし、またその位置までいった時に自分は他の人と同じにならないっていう気持ちはあるの？</p>
+<p>吉村：あるよ。失敗したから。失敗してなかったら分からないけど。</p>
+<p>小野寺：それも、実際そこにいってみないと分からないことだと思うんだよね。けど、優しくはなったんじゃないかな。妥協とかそういう意味じゃなく。……失敗は人を優しくするんだね。</p>
+<p>吉村：するなぁ。</p>
+<p>榎戸：うん。そうなって欲しくないから聞いたんだけどね。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_05.jpg.avif" alt="" loading="lazy"></figure>
+<p>吉村：ルークはそういうの思ったりするの？</p>
+<p>ルーク：うーん……。それは界人に限ったことじゃなくて、人間の心理的に人って成功していくと自分は偉いじゃないけど、思いやりが段々欠如していくというか。だから、さっきの”失敗すると人は優しくなる”っていうのは当たってるかもしれない。</p>
+<p>榎戸：なんか無意識なんだろうけど、変わってっちゃうのはしょうがないのかね。</p>
+<p>ルーク：そうそう、無意識。だから、自分を客観視出来る状況で成功していけたらカッコいいよね。</p>
+<p>吉村：あと、今思い出したのが久しぶりに現場行って、喫煙所で話したりする時に今なにやってんだろうって現場に違和感を覚えてる人がいっぱい居て、それは監督でもカメラマンの方でも。そういう人が（自分のことを）応援してくれるんだよね。だから、僕自身が評価されなきゃダメだなって思った。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_06.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺：なるほど。今、これからまたどうやって進んでいこうと思ってる？変化って必要だと思うんだよね。</p>
+<p>吉村：「Back to the basic」って言葉があるように、基本に戻るかな。始めた頃の。というより戻っちゃったから。色んな人に会ったけど結局皆自分大好きで、自分にしか興味がない。そうなると……考えてないな、心だけは。</p>
+<p>小野寺：界人はある？自分大好きで、自分にしか興味ないっていうのは。</p>
+<p>吉村：大好きとは思わない、ダメだなって思うことはあるけど。人にダメだなっては思わない。それこそ家族とか友達は否定したくない。自分に言ってるのと同じことだと思うし。それこそ”鏡”だから。</p>
+<p>ルーク：界人にとっての「Back to the basic」って何なの？</p>
+<p>吉村：うーん……やっぱりやりたいことやって、言いたいこと言って、それで評価される。嘘で評価されたくない。我慢してまで評価されたくない。違う意味での我慢とかはあるけど。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_07.jpg.avif" alt="" loading="lazy"></figure>
+<p>ルーク：先月、一緒に曲を作ってた時に”ささやかな愛”が大事だって言ってたけど、それもやっぱり「Back to the basic」なの？</p>
+<p>吉村：そう思うけどね。「やるんだ」「変えるんだ」とか革命家みたいに周りの言葉は無視するみたいな。でも、好きな人とか良いなって思う人とは一緒に居たいと思うから、なら愛情持っていこうって。頼って頼られてとかじゃなくて、各々が心のどこかに居ればいい。だから、押しつけがましくない、”ささやかな愛”があれば。</p>
+<p>ルーク：なるほどね。</p>
+<p>小野寺：今まで話しきて思ったのは界人が悩むことって計れない部分だよね。界人が普段描いてる絵に良く描いてある数式もそういう意味が込められてるのかな。”１＋１＝４”みたいな。そうじゃないんじゃないかって思うから描いてるのかなって。</p>
+<p>吉村：そうなってくると、世の中に確かなものはあるのかってなってくる。</p>
+<p>小野寺：牛丼が３００円であるという事実みたいな話になってくるよね。</p>
+<p>吉村：そう。けど断言しなければいけない、何かを発言しなければいけない人間ってみんなどうやってるんだろうって思う。</p>
+<p>小野寺：愛とか、どれくらい好きかどうかってことって計れないとされているけど、解こうとしてる。（界人が）諦めてないというか、希望なのかな……。こうやって話してみて思ったのは。俺は分からないことが怖いんだけど、分からないことも悪くないなって思った。それは……いや、いいや。言葉にしたくなくなった。終わりです。</p>
+<p>吉村：押忍。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_08.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">——Profiles——</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/07/mitm0724_6.jpg.avif" alt="" loading="lazy"></figure>
+<p>吉村界人</p>
+<p>俳優</p>
+<p>1993年2月2日生まれ、東京都出身。</p>
+<p>2014年『ポルトレ－PORTRAIT－』で映画主演デビュー。以降、多数の映画、ドラマ、CMに出演。</p>
+<p>2018年 第10回 TAMA映画賞 最優秀新進男優賞を受賞。現在公開中の映画『いちごの唄』、『Diner ダイナー』に出演している他、『わたしは光をにぎっている』への出演を控えている。</p>
+<p>〈主な出演作品〉</p>
+<p>2014『ポルトレ－PORTRAIT－』（監督：内田俊太郎）</p>
+<p>2014『百円の恋』（監督：武正晴）</p>
+<p>2016『ディストラクション・ベイビーズ』（監督：真利子哲也）</p>
+<p>2016『TOO YOUNG TO DIE! 若くして死ぬ』（監督：宮藤官九郎）</p>
+<p>2017『獣道』（監督：内田英治）</p>
+<p>2017『お前はまだグンマを知らない』（監督：水野格）</p>
+<p>2017『関ヶ原』（監督：原田眞人）</p>
+<p>2017『ビジランテ』（監督：入江悠）</p>
+<p>2018『モリのいる場所』（監督：沖田修一）</p>
+<p>2018『グッド・ドクター』フジテレビ</p>
+<p>2018『コールドケース 2~真実の扉~』WOWOW</p>
+<p>2019『いちごの唄』（監督：菅原伸太郎　原作：岡田惠和・峯田和伸）</p>
+<p>2019『Diner ダイナー』（監督：蜷川実花）</p>
+<p>2019公開予定『わたしは光をにぎっている』（監督：中川龍太郎）</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/07/mitm0724_7.jpg.avif" alt="" loading="lazy"></figure>
+<p>小野寺亮 おのでら・りょう</p>
+<p>写真家 / 映画監督</p>
+<p>1993年福島県生まれ。</p>
+<p>ポートレートを軸に、ファッション、アーティスト写真など幅広く活動。映画監督としても活動しており、監督作品である「トウメイの壁」はゆうばり国際ファンタスティック映画祭他、全国の映画祭で注目を集めた。現在最新作準備中。</p>
+<p>HP : http//onoderaryo.com/top</p>
+<p>Instagram : https://www.instagram.com/onodera_ryo/</p>
+<p>Photo Exhibition</p>
+<p>2016 “ヨソモノ” （吉村界人）</p>
+<p>2016 “Nobod Knows” （木竜麻生 / 森優作 / 井端珠里 / 潮みか）</p>
+<p>2017 “0.1cm” （木竜麻生 / 玄理 / 中村映里子）</p>
+<p>2017 “ZÔTÔKA” （村上虹郎 / 小林竜樹）</p>
+<p>監督作品</p>
+<p>2017『トウメイの壁』（映画）</p>
+<p>2017『Nehanne MIHARAYASUHIRO 18SS COLLECTION MOVIE』（CM）</p>
+<p>2018『育学園 Web Movie』（CM）</p>
+<p>2018『津山市 City Promotion Movie』（CM）</p>
+<p>2018『phai – I’ll do(feat.POINT HOPE)』（MV）</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/mitm0724_8.jpg.avif" alt="" loading="lazy"></figure>
+<p>塚本弦汰</p>
+<p>Photographer/Director</p>
+<p>1993年生/ 東京都出身</p>
+<p>instagram @g_zooo1</p>
+<p>Twitter @g_zooone</p>
+<p>2015年 日本写真芸術専門学校を卒業後スタジオで働きながら活動を続けアーティスト写真、ライブ写真映画ポスター、ドラマスチール、MVなどを中心に活動中。</p>
+<p>【STEEL】</p>
+<p>2015 どついたるねんライブ</p>
+<p>2017 映画『スクールアウトサイダー』(監督:松本花奈)</p>
+<p>2017 短編映像『hello Never Mind』(監督:浅井一仁)</p>
+<p>2018 MV『ガラスを割れ』下り坂46 アバンティーズ</p>
+<p>2018 MV『BOY』踊ってばかりの国</p>
+<p>2018 TBS 情熱大陸松本花奈短編</p>
+<p>2018 テレビ東京ドラマ『恋のツキ』</p>
+<p>2018 テレビ東京『電影少女特別編』</p>
+<p>2019 映画『テラリウムロッカー』（監督:葛 里華）</p>
+<p>【個展】</p>
+<p>『ぴゅあ尻展』atはやとちりギャラリー</p>
+<p>『Pure ass展』atはやとちりギャラリー</p>
+<p>【作品】</p>
+<p>どついたるねん2014-2017</p>
+<p>踊ってばかりの国ZINE Vol.1</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/07/mitm0724_9.jpg.avif" alt="" loading="lazy"></figure>
+<p>安本 侑史</p>
+<p>スタイリスト</p>
+<p>鳥取県米子市出身</p>
+<p>国内外のファッション媒体、アーティスト、タレントなど幅広い分野で活躍中。</p>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2019/11/20191120_top.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2019/11/20191120_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_08.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_top.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2019/11/20191120_08.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#ARTICLE</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <span class="pager__item pager__item--prev is-empty"></span>
+  <a class="pager__back" href="../list.html">記事一覧へ</a>
+  <span class="pager__item pager__item--next is-empty"></span>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20250427-claseazul-dinner.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/04/872982064ac5710fa46b82e85df50900.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Gourmet</span><time datetime="2025-04-27">2025.04.27</time></p><h3 class="piece__title">『ADVENTURE KING×うだつ鮨×クラセアスール』　ペアリングディナー</h3></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20221108-yosuke-kubozuka.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2022/11/221020_JJ0265-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Events</span><time datetime="2022-11-08">2022.11.08</time></p><h3 class="piece__title">Yosuke Kubozuka  </h3><p class="piece__sub">満月の夜は特別だ </p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20210429-kerala-india.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2021/04/PCTOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Special</span><time datetime="2021-04-29">2021.04.29</time></p><h3 class="piece__title">コロナ時代こそアーユルヴェーダで心身を整える（インド・ケララ州）</h3><p class="piece__sub">アフターコロナはアーユルヴェーダのメディカルツアーが流行する兆し</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20191128-man-in-the-mirror-vol-6.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20191128-man-in-the-mirror-vol-6.html">B案</a>
+  <a href="../../../2019/11/28/man-in-the-mirror-vol-6/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

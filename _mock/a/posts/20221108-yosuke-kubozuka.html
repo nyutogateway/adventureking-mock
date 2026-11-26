@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yosuke Kubozuka   | A案（表紙主導・余白型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+      <span class="menu-button__text">MENU</span>
+    </button>
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-search" href="#drawer-search" aria-label="SEARCH">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="global-nav" aria-label="メイン">
+    <ul>
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../index.html#voice">VOICE</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner">
+    <ul class="drawer__nav">
+      <li><a href="../list.html">INTERVIEW<span>インタビュー</span></a></li>
+      <li><a href="../travel.html">TRAVEL<span>旅</span></a></li>
+      <li><a href="../column.html">COLUMN<span>コラム</span></a></li>
+      <li><a href="../index.html#voice">VOICE<span>ボイス</span></a></li>
+      <li><a href="../video.html">VIDEO<span>映像</span></a></li>
+      <li><a href="../backnumber.html">COVER<span>バックナンバー</span></a></li>
+      <li><a href="../about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
+    </ul>
+    <form class="drawer__search" id="drawer-search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2022/11/221020_JJ0265-scaled.jpeg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">EVENTS</p>
+    <h1 class="post-hero__title">Yosuke Kubozuka  </h1>
+    <p class="post-hero__sub">満月の夜は特別だ </p>
+    <p class="post-hero__date"><time datetime="2022-11-08">2022.11.08</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2022%2F11%2F08%2Fyosuke-kubozuka%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2022%2F11%2F08%2Fyosuke-kubozuka%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0440-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/11/221020_JJ0281-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0125-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0440-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0281-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0125-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">ADVENTURE KING</h2>
+<h2 class="post-heading">11Years Anniversary</h2>
+<h2 class="post-heading">SPECIAL AUCTION</h2>
+<p>作品はページ最下部よりご覧ください</p>
+<p>Photo: Kenichi Muramatsu</p>
+<p>Filming: Arata Kurosawa</p>
+<p>Film Editing: Yuki Tanzawa</p>
+<p>Styling: Shinichi Mita</p>
+<p>Hair&amp; Make-up: Shuji Sato</p>
+<p>Interview, text: Makiko Yamamoto</p>
+<p>創刊当初から登場し続けていただいている、ADVENTURE KINGの顔であり、人生冒険野郎の窪塚洋介に問う３章仕立てのインタビュー。</p>
+<p>読み終わった後に、とてもナチュラルで軽やかな気持ちになれる、そんなインタビューだったと筆者は自負する。ぜひご堪能いただきたい。</p>
+<h2 class="post-heading">第1章「月」</h2>
+<p>窪塚氏と出会ったのは、ADVENTURE KINGを始める前、正確に言えば創刊年の年始の頃だった。最初に見た漆黒の瞳を今でも忘れられない。その瞳は深く広くて、まるで宇宙の中を覗き込んでいる心持ちになったからだ。</p>
+<p>今回、月や宇宙をテーマに作品を作ろうと思ったとき、真っ先に窪塚洋介が頭に浮かんだ。</p>
+<p>そんな氏と「月」「宇宙」について語った今回のインタビューは私にとって最も興味深いインタビューの一つとなった。</p>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2019/08/adkin_chat.png.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ここ数年、私たちは政府から強制的に外出を制限されたり、人との関わりを断つように促されてきました。</p>
+<p>結果、旅や冒険をする気持ちを忘れかけていた人も多いと思うんです。だからこそ、ADVENTURE KINGは今後、「冒険の共有」を通じて、メディアの枠を超えたリアルの活動も展開していきます。</p>
+<p>その第一弾として、アドキン11周年記念も兼ねて「皆既月食アートフライト」と題したチャーターフライトを実施することにしました。</p>
+<p>飛行機に乗ると、無条件にワクワクドキドキしますよね。</p>
+<p>その感覚を一人でも多くの人に味わって欲しい。さらに皆既月食が見られるなんてロマンティックだと思って。</p>
+<p>今年の皆既月食は、天王星食と同時に発生する「ダブル食」。とても貴重な天体ショーなんです。</p>
+<p>これは実に442年ぶり、次回は332年後なので、たぶん私たちの中で次回見られる人はほぼいないのではないでしょうか。</p>
+<p>そこで、月や宇宙をテーマにしてアートを創りたいと考え、真っ先に洋介さんが頭に浮かびました。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>ありがとうございます。</p>
+<p>宇宙で自分をイメージしてくれるのは嬉しいです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>もうそのイメージしかないです。</p>
+<p>洋介さんには宇宙を感じます。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>宇宙人枠なのかな。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>宇宙人枠ですね。</p>
+<p>もっとも私たちみんな宇宙人ですけどね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>その感覚は大事よね。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0190-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>古代から月に対して、人類は何かしらの想いがあると思うんですよね。メキシコには月の神殿、太陽の神殿があったり、日本では『竹取物語』はまさに月をテーマにした物語ですし、夏目漱石は”I LOVE YOU”を「月が綺麗ですね」と翻訳している…我々のDNAには月に対する慕情というか、「月」の存在がしっかり根付いているのではないかと。</p>
+<p>私自身も明け方まで寝つけない日があって、そんな日に空を見上げるといつも満月だということに気がついた。それから月のカレンダーを見ながら、月の満ち欠けに合わせてみたら自分の波とうまくやっていけるようになったんです。</p>
+<p>洋介さんは月の影響を感じることはありますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>今言っていた月齢カレンダーは、俺も結構前から意識してる。単純に満月の日に事故が多いとか、出産も満月の日が多かったりとかってことだけじゃなく、</p>
+<p>月って俺らの運気とか人生とか身体に大きな影響を与えてて。臓器名は月偏の漢字が使われていて月と人間って切っても切れないようなものだと思ってる。</p>
+<p>あと太陽と月を対比で考えちゃうところがあって、特に満月は「陰と陽」でいうと陰を司っていて、例えば太陽の光は浴びれば浴びるほど暖かくなるけど、月の光は浴びるほどに寒くなってくるときがあって、感覚的にも、月と太陽は真逆の支配をしてるんだなと思う。</p>
+<p>(地球からは月も太陽も)なぜか同じような大きさで見えているけど、昔はもっと大きく見えたって言われてる。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうなんだ！</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう、長い年月の中で、だんだん月は地球から遠ざかってる。だから昔の人の方がでっかい満月を見てたって言われてる。</p>
+<p>太陽が良い、月が良いとかじゃなくて、両方ないと駄目。太陽と月はバランスの象徴みたいなものだと思うよ。太陽系って言われているように、我々は太陽のエネルギーで生きているし、太陽は親分みたいな感じだから。その太陽と地球の衛星である月が「対」であると言われるくらいの力や存在であるということは、やっぱり月はすごいなと。</p>
+<p>それには理由があって、俺らを司っているというか、俺らは月にも支配されてるんだと思う。“星に願いを”とか、満月のご祈祷とかあるけれど、やっぱり自然に月を敬ってきた人類の歴史からもわかるように、「月と人類」というのはとても深遠なテーマだなと思う。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/11/221020_JJ0467-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>陰陽、光と影みたいな「万物の対比」っていうのは旅をしていると特に感じていて。アメリカの霊山で言えば、マウントシャスタとセドナとか、日本では出雲大社と伊勢神宮とか。正反対のエネルギーを実際に感じた経験があるなぁ。ちなみに出雲大社がとても好きです。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>真紀子ちゃんはきっとそれがすごい敏感にわかるんだろうね。</p>
+<p>各地の神社には太陽のマーク「丸」と、月の「三日月」のマークがあって、伊勢神宮は太陽と月が両方入ってて、(※「元伊勢籠神社」六芒星の中に月と太陽のマークを入れた神紋を採用している)天津神という後から来た神様たちと、国津神という元からその土地にいた人たちを分けるマークという説もある。</p>
+<p>つまり、この世界自体が…強い/弱いとか、早い/遅いとか、綺麗/汚いとか、二元性の中にあって、それはどっちが良いとか悪いとかではなく、それでバランスが図られている。同じことは太陽と月にもあって。</p>
+<p>俺は正直伊勢神宮も出雲大社も好きで、特にどっちがどうっていうのはないんだけど。</p>
+<p>真紀子ちゃんみたいに出雲大社の方が好きっていうときって、やっぱそういうバランス感覚なんだろうし。そうやって自分を知る一つの手がかりとして認識できてるっていうのはすごい大事なことだと思う。それに気がつかずに日々の生活に追われて暮らしていくっていう人も多いだろうから。</p>
+<p>ふと空を見上げて星を眺めたら、何に悩んでたか忘れちゃうことってあるよね。</p>
+<p>大昔はもっと星がいっぱい見えただろうし、自然や宇宙と自分自身が繋がる感覚をたくさんの人が感じてたと思うんだけど、現代、特に都会だと余計に、空を見上げても星が見えなかったりするから。それは、自然と繋がるチャンスを一つ失うことになる。</p>
+<p>真紀子ちゃんみたいに旅に行って、世界の自然に触れられる人はそういう場所で繋がりをまた再確認できるかもしれないけど、大半の人は意識的に青空を見上げるようにしないと宇宙や自然の存在を感じられない。</p>
+<p>たまに空を見上げるのって大事だなと思うし、ふっと見上げさせてくれる「月」っていうのは、そういう意味でもやっぱりすごい力を持ってると思う。</p>
+<p>ルナティックって言葉があるように(“lunatic”英語で狂気を指す。かつてのヨーロッパ圏の文化で月(ラテン語でルナ)が人を狂わせるとされたことに由来)、満月は人をおかしくするというか、自分らしくないことをしてしまったり。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>ありますね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>海の潮も満ち引きするぐらい月は地球にも影響を与えていて、俺らに影響を与えないわけがない。だから、月はすごく偉大な力というか、神秘の力を持っているなと思う。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>洋介さん自身は月の影響は感じますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>俺はあんまり感じないんだけど…(笑)。</p>
+<p>でも、もしかしたら二日酔いの残りが少ないとか多いとかあるのかも知れないけど(笑)。</p>
+<p>地球って太陽の周りを回ってるじゃん。そして太陽って、シリウスっていう「太陽の太陽」の周りを回ってて、それを俺らのいる”天の川銀河”と呼んでるんだよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>えー! じゃあ太陽は私たち地球を連れてシリウスの周りを回ってるってこと？</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>らしいよ。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>知りませんでした。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>宇宙の太陽系の絵って、太陽を水金地火木土天冥海とか土天海冥って横並びになってるって教科書にはあったけど、実はこういうふうになってるんだよってやつ。観たことある？</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">“The helical model – our Galaxy is a vortex” by DjSadhu</h2>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>かっこいい。真ん中が太陽でその周りをいろんな惑星が立体的に回ってるんだ。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>太陽に近い惑星ほど自転も公転も速くて、冥王星や海王星とかはゆっくり遠くを周りながら近づいてくる。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>わぁ〜綺麗。みんな螺旋状に回ってるんだ。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうそう、全部螺旋なの。それぞれも回ってるし、ボルテックスの形をしてて、これが太陽系だよって言うんだけど、これを銀河に当てはめるとこうなる(動画参照)。超面白いから。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>こんなのどこで見つけたんですか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>これもう15年ぐらい前に見つけてたんだけどね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>シリウスって「太陽の太陽」のことだったんだ。知らなかった。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうだよ。これが我々がいる天の川銀河という銀河系。太陽系は銀河の端っこの方にあって、2億6000万年かけてシリウスの周りを一周しているっていう。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>しかもまっすぐ進まないでこれも…。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>うん、全部螺旋なの。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>DNAの構造みたい。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>うん。それも深く影響してる、アメノヒトツカタ(※)って言われたものだと思う。</p>
+<p>（※日本の上古代人は、自然や宇宙の高度の物理を巨察的に直感しており、「アメノヒトツカタ」という表現で、万物万象が始元量「アマ」から発生し、物事には現象事象の相似象があることを知っていた。その現象は「螺旋」の形であり、それは万象に共通する相似象であることも認知していたと言われている）</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0488-2_1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>人間も宇宙だね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>だから、これは人の体内かもしれない。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>もう鳥肌が止まらない。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>2億6000万年かけて一周して、太陽は秒速230キロで今みたいに動いてる。つまり俺らが生まれてから死ぬまでの間に同じ場所にいることは当たり前だけど1回もなくて。</p>
+<p>でも春夏秋冬は毎年来て、80歳で死ぬんだったら80回の春夏秋冬しか体験しないわけじゃん。だから何か本当些細なことってどうでもよくなるし、「やるべきことをやんないともったいないと思うよね」っていうのが、アドキンのテーマとかメッセージにすごい合うだろうなと思ったから、今回「宇宙をテーマに」って聞いたときにこれを観せようと思ったんですよ。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>アドキンのインタビューのために…ありがとうございます。広い宇宙、銀河単位で物事を考えると本当に小さなことはどうでもよくなる。</p>
+<p>シリウスの周りを太陽が一周回る…地球は40億年の歴史だから太陽に連れられてシリウスの周りも何回か回ってることになるよね。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうそう、今のところを一周してたのは三畳紀か何かの恐竜が生まれる前が同じ場所。ただ同じ場所じゃないんだよ。なんでかというと、シリウスも“シリウスの太陽”の周りを回ってるから。そして“シリウスの太陽”もその太陽の周りを回ってる。結局それで無限に続いていくらしいから。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう考えると、いつも謎なのが宇宙の果てってなんだろうと。“果て”という概念はないのかしら。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>どうなんだろうね。まぁ無限って思ってた方が何かロマンチックだよね。終わりはないと思ってるけど。もしくは波みたいに寄せて返してるかもしれない。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>確かに。もしくは何かワームホールみたいに実は同じところを回ってるとか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>宇宙も球だったらね。向こうまで行ったらここまで戻ってくるし。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>不思議ですよね。</p>
+  </div>
+</div>
+</div>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/11/221020_JJ0345-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>それだけでめっちゃロマンのあるところに生きてるって思えるから、俺はあんまり悩みとかないけど、悩みがある人は一度そういうふうに考えてみたら良いんじゃないって思うことはよくある。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>失敗してもしなくても想像もつかないような大きな回転の中にあるとしたら、躊躇せずに冒険した方がいいよねって思えてくるよね。</p>
+<p>今回、月・宇宙をテーマにした撮影ということで、スタイリストの三田(真一)さんとイメージについて打ち合わせをさせてもらったとき、最初、私は宇宙船や月のビジュアルに縛られすぎちゃっていることに気がついた。本当に表現したいのは、ビジュアルとしての月ではなく、もっと神秘的な「何か」なんだけれど、それがうまく言葉で伝えられなくてもどかしくて。</p>
+<p>打ち合わせの後2日ぐらいずっと「月・宇宙」を因数分解してたんですよ。月ってなんなんだろうって。太古から人はずっと月を眺めてきた歴史の中で、宇宙船を作って月面着陸をしたと言われている。でも、実は月面着陸してなかったという説もあったり。</p>
+<p>地球に一番近い衛星、月の裏側を実際に見た人はいないし、もしかしたら、月の裏側は中華鍋を裏返したように空洞かもしれない…なんて憶測も間違いと断定はできない。こんなに科学は進歩しているのにも関わらず、月に関する情報って、あやふやなまま。</p>
+<p>そう考えてみたら、月ってそもそも「幻」なのかなって思えてきて。人って未知のものに対して興味をそそられるじゃない？　だから昔も今も、人類は月に魅了されているのではないかと思って。</p>
+<p>月に限らず、この世界自体、脳が認識しているだけで実は「無」なのかなって。五感も「脳の電気信号で感じているだけだ」って思ったら、もしかしたら全部幻なのかなって。それで、今回の撮影に「夢・現(うつつ)・幻」ってテーマが生まれてきた。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>マトリックス的な考え方ね。それは誰も否定できないよね。</p>
+<p>満月はスクリーンみたいものだと思う。真っ白のまん丸のスクリーン。</p>
+<p>月が幻だとしても、現実だとしても、どちらでもよくて。</p>
+<p>みんなが月というスクリーンに自分の想いを投影できる。月に想いを投げかけることによって、自動的に自分の答えが見えてくるっていうような、ある意味都合のいいものとも言える。でもある意味では掴みどころのない、捉えられないものとも言える。</p>
+<p>今真紀子ちゃんが話したようなこと、俺も面白いなと思う方で、「本当かどうか」なんて答えがわかんないこといっぱいあるからこそ、自分が信じたいことを信じて生きていけばいい。</p>
+<p>でも、せっかくなら人生を元気にしたり、豊かにしたり、楽しくする方向で捉えてみたらいいんじゃないかな。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">第2章「コロナ時代」</h2>
+<p>コロナ禍と呼ばれる未曾有の事態が世界を襲い、それは我々の生活や行動様式を大きく変えた。ロックダウンにより人との接触を断つことが強要され、その代わりにオンラインでのコミュニケーションが主流となった。マスク、ワクチン、PCR検査…新たな常識を我々に植え付けたこの騒動に関して、窪塚氏はどのような考えをもっているのだろうか。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0099-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>もうこの話題は多分語り尽くしてると思うんだけど、コロナについて、洋介さんはどう思われているかなと。私自身、この2年ほどいろんな人とこの話題をしてきて疲れている感はあるのですが…。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>俺、全然語ってないよ(笑)。俺はもうすでに(コロナのことは)忘れてて。TPOでマスクした方がいいときはたま〜にするけど普段はマスクもしない。もちろんワクチンも打ってない。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>私も必要以外の時はマスクしないし、最近はコロナ自体を忘れつつもあります。</p>
+<p>コロナ騒動が本格化した2020年、当時は私も未知のウイルスに対して恐怖を感じたけれど、ワクチンが始まって、そういうことかって、次第に全容が見えてきたというか。</p>
+<p>ワクチンを打つ打たない、マスクするしない、どちらが良い悪いということでなくて、そこで明確になったのが人それぞれの考え方や生き方。</p>
+<p>”生き方を選択する時代”になったんだなと思った。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そうだね。</p>
+<p>でも俺は感謝している方が多くて、腸活やゴルフを始められたのもコロナのおかげだし、今真紀子ちゃんが言ったように、「この人はこういう人なんだな」っていうのがより分かりやすくなったのもコロナのおかげ。</p>
+<p>マスクシーヤ派とマスクスンナ派っていう「シーヤ派スンナ派」ってのがあるんだけど、その人がどっちであっても別に俺は気にしてなくて、“自分がどうするか”だから。マスクに限って言うと一般人同士でマスクを強要すること自体、強要罪で刑法に引っかかるらしくて、 懲役3年以下で罰金(※)も課されるんだって。</p>
+<p>(※参考:マスク未着用を理由に他人を脅し、またはマスクの着用を強制するような言動については、「脅迫罪」（刑法第222条）や「強要罪」（刑法第223条）が問題になり得る。脅迫罪の法定刑：2年以下の懲役または30万円以下の罰金。強要罪の法定刑：3年以下の懲役)</p>
+<p>あとワクチンにしても、周りには打ってる友達もいるし打ってない人もいる。それでも海外に行けるようになってきてるしね。</p>
+<p>アンテナさえ壊れてなければそこら中で語られてることだから、ご存知だと思うけど、ここ数年世界中で繰り広げられていたのは、コロナが主役じゃなくてコロナワクチンが主役だからね、全体である程度のワクチンの数が打てた時点でノルマ達成でフェードで収束させて、次のフェーズの戦争に入ってったんだと思うけど、日本だけがワクチンとかPCRとかの会場の敷設の補助金とかなんだとか、金のなる木に群がった奴らがまた癒着でズブズブになっちゃっててなかなか収束しないんじゃないの？て周りは皆んな言ってるけど。知らんけど。(笑)</p>
+<p>だって今は海外でマスクしてる人はほとんどいないでしょ？俺が行ったコペンハーゲンとロンドンとモルディブは少なくともそこの土地の人たちは90%以上していなかった。大谷の試合とかさ、サッカーとか観ていてもマスクしてるお客さんなんていないわけじゃない。</p>
+<p>世界と日本の温度差は非常にあるけど、でもどんな状況でも自分で選択して、それこそ「俺はこういう生き方なんで」っていうことを口には出さずとも行動して…そうやって生きていられればそれでいいと思う。</p>
+<p>今の世の中はそれを鍛えてくれる修行の場所みたいになってるんじゃないかな。</p>
+<p>今日も品川駅で新幹線から迎えの車まで歩いてくる途中、俺以外でマスクしていない人って1人か2人すれ違うかなぐらいだった。逆にみんなマスクしてない人に対して「えっ」って感じじゃん。マジで。</p>
+<p>でもマスクに限らず、ワクチンもそうだけど、本気で信じてやってるなら、言い方は悪いけど“無知と服従のサイン”だと思うのね。こんなにいっぱい従順な羊たちがいるんだって思ったら、支配者たちは安心するだろうし、もちろん(コロナ騒動自体)そうさせるための一大演劇なんだけど。</p>
+<p>でも声を大にして、「お前ら気が付けよ」って言おうとも思わないし、そんなのとっくの昔にやめた(笑)。</p>
+<p>昔はみんなを導きたいとか、幸せにしてあげたいとか、楽にしてあげたいとか、ガチで思ってたけど、はっきり言って今は自分と家族と仲間、心あるアンテナ立てたファンの範囲でメッセージ出来れば良いなと思ってる。だから、もう声を大にして「気が付けよ、みんな！」って言うことはないと思う。</p>
+<p>自己責任だから。自分の人生だから、自分で選択していかなきゃいけないし、みんながこうだからとか「こうしろって言われたから」とか、そういうこと言ってんだったら死ぬまでそうしてたらいいし。</p>
+<p>だからそういう意味で(コロナについては)意図的に忘れてる。俺はくだらない社会のことは何も気にしてない。むしろちょっと感謝してる。(笑)</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>私も同じく。</p>
+<p>今まで海外出張の連続で、忙しなく時間がすぎていたけど、コロナが始まったおかげで、それまでできなかったことが出来るようになった。地に足をつけてこれからの人生を考えたり、新しいことを始めたり。</p>
+<p>以前はADVENTURE KINGを通してみんなに冒険して欲しいって思ってたけど、今回のコロナ騒動がキッカケで、考え方が二極化してるということに気付けて、だったら自分たちの波長というかチューニングが合ってる人たちだけで幸せになれた方が結果的にお互いにストレスがないのかなって思うようになった。伝わらない人には伝わらないし、伝わる人に伝えればいいんだって。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>そう思う。</p>
+<p>第三者が聞いてたら、すごい冷たい会話をしているように聞こえるかもしれないし、昔の自分が「こうなったらいいのに」って描いてた社会とは違うけど、でもそれって経験値や自分が磨いてきた感覚がそう答えを出してるから、その感覚を信じたい。</p>
+<p>戦争とか核がどうのという今のこの流れって、どんどん我々シープル(sheep people)を追い詰めていくっていうストーリーなんだろうけど、高みの見物って言っちゃ駄目だけど、自分の気持ちや心構えさえできてれば、何が起きてもそれすらも楽しんでいられる。</p>
+<p>時代の大峠みたいなことを言う人もいるけど、そうであったとしても、全ての出来事は我々の魂を進化させるために起こってると思って「口笛吹いていきましょうよ」って感じかな。</p>
+  </div>
+</div>
+</div>
+<h2 class="post-heading">第3章「未来」</h2>
+<p>俳優業以外にも、youtube「今をよくするTV」や、腸活、ゴルフなど活動の範囲を広げている窪塚洋介氏に、これからの人生、挑戦したいことを問うてみた。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0106-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<div class="chat">
+<div class="chat__turn chat__turn--host">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/970266_646707235351218_1860651977_n.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">AK</p>
+  </div>
+  <div class="chat__bubble">
+<p>今、俳優業の他にもゴルフや腸活、それに加えて最近陶芸も始めたよね。その上で、今後挑戦したいこと、冒険はありますか。</p>
+  </div>
+</div>
+<div class="chat__turn chat__turn--guest">
+  <div class="chat__who">
+    <figure class="chat__icon"><img src="../../shared/img/w320/2022/11/221020_JJ0106icon-scaled.jpg.avif" alt="" loading="lazy"></figure>
+    <p class="chat__name">Y.Kubozuka</p>
+  </div>
+  <div class="chat__bubble">
+<p>最近海外の作品が二つ同じタイミングで決まって、両方東京で撮影なんだけど、来年の6月ぐらいまでは役者モードというか。</p>
+<p>3年ぐらい前、コロナが始まる1年ぐらい前に「Netflix Londonのドラマの仕事でイギリスに行くので、役者業に専念します」ってレゲエの方は活動休止して。そのままずっと役者モードで来ているんだけど、それがなんだか心地良いというか、自分の今の生活パターンにも合ってるなと思ってる。</p>
+<p>腸活はレゲエDeeJayしていてもできるけど、学校に通う娘の成長を週末に見守るのと、ゴルフ生活にはなかなか厳しそうかな。ゴルフしながら、音楽もやって、役者もやって子どもも見守ってとなるとちょっと忙しくなりすぎちゃう。金土日って大体ライブで稼働するのね。多いときは1年に180日ぐらいライブしてたから、そうなると、毎週金土日潰れることになると、、、</p>
+<p>なんとなく戻るタイミングを用意しているという感じではあるんだけど。三木くん(三木道三a.k.a.DOZAN11)始め、卍のときのたくさんの仲間とは飲んだり遊んだりしてるから、寂しくはないんだけどもね。</p>
+<p>でも(卍LINEを) 10年やってて、それがいきなりなくなったから、ライブしてないとどこかにフラストレーションを感じたり。それでちょっとインスタライブやっちゃってたのかなっていう気もしてる。</p>
+<p>けど最近それも落ち着いてて、って10代みたいなこと言ってるけど、43歳になりました。(笑)</p>
+<p>で、今これをしたいっていうのが、ぶっちゃけそんなになくて…と言いながら陶芸の個展やったりするんだけど。</p>
+<p>欲望が自然にカタチになって、自分の今のこのライフスタイル…元気で、気持ちが豊かで楽しく安全に暮らしてるっていう、そんなリズムの中から出てくるものを大切にしていきたい。そういう感じでこの延長線上に来年も再来年もいられたらなって。</p>
+<p>自分が子供の頃に描いていた“なりたい自分”とか“理想の未来”みたいなものはもう遥か昔に超えてこられている感じがある。</p>
+<p>だから今は、「このライン乗っておけばいいんだな」っていう感覚があって。サーフィンで言ったら良い波みたいな、ゴルフで言えばパターが絶対カップに入るラインっていうのがあるんだけど、それに乗ってる感じっていうか、良い転がりしていくし、日々が楽しい。</p>
+<p>今日会った時に真紀子ちゃんが言った「毎日エキサイティングです」みたいなね。俺もそういう感じでいられてるから、そういう感じを大事にしていたら、たどり着く所がどこであれ、最高だと思うよ！</p>
+  </div>
+</div>
+</div>
+<p>アドキンには過去に6回(寄稿も含めると7回)も登場してくれている窪塚洋介氏。</p>
+<p>語れば語るほど、話題が愉しく展開していき、いつも時間が足りないと感じ、例に漏れず今回も時間の経過があっという間であった。</p>
+<p>それくらいに、氏の考え方、生き方、物事の見方はとても興味深く、そしてすんなり自分に入ってくる。</p>
+<p>もしくは、インタビューの時には実感できなかったことも、数年後に読み返すと、「こういうことを言いたかったのか」と時間差で腑に落ちることもある。</p>
+<p>いつも何かしらの気づきと同時に安心感を感じられる不思議な存在であり、筆者にとって窪塚洋介とは「宇宙を感じる」人間そのものなのである。</p>
+<h2 class="post-heading">ADVENTURE KING</h2>
+<h2 class="post-heading">11Years Anniversary</h2>
+<h2 class="post-heading">SPECIAL AUCTION</h2>
+<p>窪塚洋介×スタイリスト三田真一×写真家村松賢一</p>
+<p>三人の冒険野郎が本イベントのために創り上げた傑作</p>
+<h2 class="post-heading">「宇宙：三部作」</h2>
+<p>–人生は旅であり、生きることは冒険−</p>
+<p>ADVENTURE KINGはすべての”冒険野郎”を応援します。</p>
+<h2 class="post-heading">Auction Starts on November 8th</h2>
+<h2 class="post-heading">Ends on November 31st</h2>
+<h2 class="post-heading">Price Starts from ¥110,000</h2>
+<h2 class="post-heading">Hammer Price ¥430,000</h2>
+<h2 class="post-heading">AUCTION NUMBER O1 「夢」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0440-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">「夢」</h2>
+<p>いつかみた夢、将来の夢、夢心地</p>
+<p>夢とはどこか自分の願望、希望を反映した”光”のようなもの</p>
+<p>人生に迷ったら、光の射す方へ歩んでいけばいい</p>
+<p>その先にきっと</p>
+<p>どこかでみたような夢をまた、みることができるから</p>
+<p>入札はこちらから</p>
+<p>TOPへ戻る</p>
+<h2 class="post-heading">AUCTION NUMBER O2 「現」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0281-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">「現(うつつ)」</h2>
+<p>この世に存在している万物は本当に存在しているのか</p>
+<p>流れているニュースは事実なのか</p>
+<p>我々が認識している現実こそ</p>
+<p>実は霞のようにふっと消えてしまうものではないだろうか</p>
+<p>霧に包まれた真実</p>
+<p>自分を信じて、進むだけ</p>
+<p>入札はこちらから</p>
+<p>TOPへ戻る</p>
+<h2 class="post-heading">AUCTION NUMBER O3 「幻」</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0125-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">「幻」</h2>
+<p>“全てに天地・上下がある”</p>
+<p>そんな地球の常識は、宇宙では非常識</p>
+<p>我々は重力によって地球に着地しているだけであり</p>
+<p>地球は宇宙空間に浮かんでいるのだから…</p>
+<p>”常識”は”幻”である可能性はないか</p>
+<p>幻を認識できれば、僕らはもっと自由になれるはず</p>
+<p>入札はこちらから</p>
+<p>TOPへ戻る</p>
+<p>※売上は空の玄関口・成田市に寄付いたします。</p>
+<p>※作品はハイクオリティプリントにてA1サイズにプリント</p>
+<p>(パネル／アクリル版挟込みどちらかをお選びください)</p>
+<p>※入札ご希望のかたはこちらのフォームにご記入ください。</p>
+<p>※12月上旬に入札者をADVENTURE KING instagramにて発表。</p>
+<p>※落札者には事務局よりご連絡いたします。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0325-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<p>窪塚 洋介 (Yosuke Kubozuka)</p>
+<p>1979年5月7日生まれ。神奈川県横須賀市出身。</p>
+<p>1995年「金田一少年の事件簿」(NTV)で俳優デビュー。その後 2000年「池袋ウエストゲートパーク」(TBS)の怪演で注目される。</p>
+<p>2001年公開映画 「GO」(行定勲監督)で第25回日本アカデミー賞新人賞と史上最年少での最優秀主演男優賞を受賞。</p>
+<p>2017年に公開された「Silence-沈黙-」(マーティン・スコセッシ監督)では、物語の鍵となる”キチジロー”を演じ、ハリウッドデビューを果たす。</p>
+<p>2019年に公開された「最初の晩餐」(常盤司郎監督)では、高崎映画祭、日本映画批評家大賞で最優秀助演男優賞を受賞し、高く評価された。</p>
+<p>映画を中心に国内外問わず多数の話題作に出演しており、2023年は主演映画「Sin Clock」(牧賢治監督)が公開予定。待機作も多数。</p>
+<p>舞台でも活躍するほか、音楽活動、モデル、執筆と多彩な才能を発揮。</p>
+<p>自身のYouTube番組「今をよくするTV」やグラスブランド「WATASHI JAPAN」、やユニセックスコスメブランド「AQX」のプロデュースにも注力している。</p>
+<p>《着用アイテム》</p>
+<p>ニット¥187,000</p>
+<p>SAINT LAURENT BY ANTHONY VACCARELLO</p>
+<p>サンローラン クライアントサービス</p>
+<p>ダウンジャケット¥69,850</p>
+<p>パンツ¥16,500</p>
+<p>シャツ¥22,000</p>
+<p>Tシャツ¥4,950</p>
+<p>I Need You Baby</p>
+<p>株式会社デイトナインターナショナル</p>
+<p>《お問合せ先》</p>
+<p>サンローラン クライアントサービス</p>
+<p>0120-95-2746</p>
+<p>株式会社デイトナインターナショナル</p>
+<p>0120-951-269</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/11/221020_JJ0265-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2022/11/221020_JJ0467-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2022/11/221020_JJ0488-2_1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0265-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0190-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0345-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0099-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0106-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0325-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0467-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0488-2_1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0265-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0190-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0345-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0099-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0106-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2022/11/221020_JJ0325-scaled.jpeg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#EVENTS</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20210429-kerala-india.html"><span class="pager__dir">PREV</span><span class="pager__title">コロナ時代こそアーユルヴェーダで心身を整える（インド・ケララ州）</span></a>
+  <a class="pager__back" href="../list.html">記事一覧へ</a>
+  <a class="pager__item pager__item--next" href="20250427-claseazul-dinner.html"><span class="pager__dir">NEXT</span><span class="pager__title">『ADVENTURE KING×うだつ鮨×クラセアスール』　ペアリングディナー</span></a>
+</nav>
+      </div>
+      
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20250427-claseazul-dinner.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/04/872982064ac5710fa46b82e85df50900.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Gourmet</span><time datetime="2025-04-27">2025.04.27</time></p><h3 class="piece__title">『ADVENTURE KING×うだつ鮨×クラセアスール』　ペアリングディナー</h3></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20210429-kerala-india.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2021/04/PCTOP-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Special</span><time datetime="2021-04-29">2021.04.29</time></p><h3 class="piece__title">コロナ時代こそアーユルヴェーダで心身を整える（インド・ケララ州）</h3><p class="piece__sub">アフターコロナはアーユルヴェーダのメディカルツアーが流行する兆し</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20210429-keralaindia-eng.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2021/03/IMG_5173-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>特集</span><time datetime="2021-04-29">2021.04.29</time></p><h3 class="piece__title">Post-Covid: Kerala,India to highlight Ayurveda and Wellness Tourism</h3></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+    <ul class="site-footer__nav">
+      <li><a href="../list.html">INTERVIEW</a></li>
+      <li><a href="../travel.html">TRAVEL</a></li>
+      <li><a href="../column.html">COLUMN</a></li>
+      <li><a href="../video.html">VIDEO</a></li>
+      <li><a href="../backnumber.html">COVER</a></li>
+      <li><a href="../about.html">ABOUT</a></li>
+    </ul>
+    <p class="site-footer__copy">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20221108-yosuke-kubozuka.html" aria-current="page">A案</a>
+  <a href="../../b/posts/20221108-yosuke-kubozuka.html">B案</a>
+  <a href="../../../2022/11/08/yosuke-kubozuka/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/sticky-side.js"></script>
+<script src="../../shared/js/scroll-spy.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

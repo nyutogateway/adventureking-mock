@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紀里谷和明 | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2016/04/1acd6f4c59f40d2fd012da748ca59ec4.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">INTERVIEW</p>
+    <h1 class="post-hero__title">紀里谷和明</h1>
+    <p class="post-hero__sub">凛然たる現代の騎士</p>
+    <p class="post-hero__date"><time datetime="2016-04-06">2016.04.06</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2016%2F04%2F06%2F%E5%87%9B%E7%84%B6%E3%81%9F%E3%82%8B%E7%8F%BE%E4%BB%A3%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%80%E7%B4%80%E9%87%8C%E8%B0%B7%E5%92%8C%E6%98%8E-2%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2016%2F04%2F06%2F%E5%87%9B%E7%84%B6%E3%81%9F%E3%82%8B%E7%8F%BE%E4%BB%A3%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%80%E7%B4%80%E9%87%8C%E8%B0%B7%E5%92%8C%E6%98%8E-2%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Q映画「ラストナイツ」観ました。最後のシーンで誰かが発した「ヒーロー」という言葉が全てを物語っているというか…舞台は違えどまるで現代社会をみているようでしたね。「本当に大切なものは何か」という人間の核の部分がありありと浮かび上がって感じられました。</p>
+<p>Aまぁ生きてて、みんな形のあるものを追っかけるじゃないですか。モノだったり、もっと言えば知名度や権力だったり、肩書きだったり。でも実はそんなものは重要じゃなくて、重要なのは形がないもの。それは愛であり、信じることであったりとかね。自分が大切だと思えるそういう形のないもののために、その形があるものを捨てられるかって話だと思うんですよね。「ラストナイツ」では、命も含めてなんだけど。</p>
+<p>Q作中の国の設定ですが、一つの国に様々な人種がいて、共通の認識をもってうまく調和しているというのがとても新鮮でした。</p>
+<p>Aそう、映画の中でさっき言ったことを浮かび上がらせていくには、「形」というものから離れたいというのがあったんです。それは「人種」という形であり、「国籍」という形であり、もっと言うならばその国自体もどこにある国かも分からないし、どのような時代かも分からない設定なんですね。それで形と言えるものを全部ゼロにしてしまいたいというのが僕の中にあって、その中で人間ドラマとしてなにを見せてていくのかが一番重要需要な事でしたね。</p>
+<p>Q紀里谷さんの人生において、今回の映画はどういう。</p>
+<p>Aまぁ自分にも当てはまる事だし、自分でもいつも自問自答することだし。やっぱり若い頃っていうのは、そういう形があるものを追っいかけがちじゃないですか。ファッションもそうだし、有名にならなきゃいけないとか、お金持ちにならなきゃいけないとか、やるでしょ。僕もやってたしね。ただそういう生き方がほんとに幸せなのかっていうと、少なくとも僕は幸せじゃなかった。何か追っかけて追っかけて追っかけていくという。その追っかけるというのが、例えば自分がやりたいの事を追っかけるのとちょっと違うと思うんだよね。こうしなければいけないっていう、自分がそもそも何か欠けているからそれを埋めなきゃいけないと思ってやる事と、自分が純粋にそれやりたいって思う事とちょっと違うと思うんですよ。だから、そういうものを追っかけて、それはメリットがあるんですか、無いんですかという事でしょ。いわゆるそれは駆け引きだし、未来との交渉をしてるわけですよね。その駆け引きであり、そのデメリット・メリットという事、損得勘定だけでやっていて、その人が幸せだったら僕はそれで良いと思う。しかし、どこかでそうじゃないポイントがくる時に、じゃあその人はどうするのかって自分で考えないといけないと思うんだよね。人からいくら言われたって、そうですね、分かりましたって大体次の朝は忘れてるからね。例えば山があって、その山見上げてこの山登ってみたいと純粋に思って登るのと、山見上げてこれ登ったら俺すごい有名になれるかなというのとちょっと違うと思うんですよ。だからそこですよね。そこがすごく重要。</p>
+<p>Q純粋な衝動に基づく行動というか。</p>
+<p>A分かりやすいのは、子供を見てればすごく分かりやすいんだけども単純に子供が外に行って遊びたいというのは、外に行って遊ばなきゃいけないではないわけですよ。勉強が嫌いだけど、勉強しないとお母さんに怒られるから、恐怖でやってるわけですからね。しかしながらそれとは逆に、俺僕これをすごく勉強したいんだと、すごく興味があるというのとは、全く別なわけですよ。だから、しなければいけないという所に僕は大きな違和感でがあり、疑問を持っている。まぁ生きているわけだから、生きていかなければいけない、お金を稼がなければいけない、食べていかなければいけない、それは当たり前の話ですよ。その通りだし、自分もそれをやるし。しかし、それと自分がどう見られるのか自分が何かが欠けているという事は、全く別な話なんですよ。例えば自分が無人島に住んでると。何か食べ物を取って食べないと死んでしまう、それはやらなきゃいけないですよね。しかし、それをやっていて自分に何かが欠けてるなんて、これっぽっちも思わないですよね。しかし、多くの人達がその最初の部分の餓死しないという前提は大体の人がクリアしてるんですよ。でも多くの人達が食べていくためにこれをやらなければいけないと言い続ける、するとその通りかもしれないんだけどもほんとにそうなんですかっていう疑問ですよね。大体が食べていくために言っときながら、それは大体が人から馬鹿にされないようにとか、人から笑われないようにとかが含まれていますよね。</p>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2016/04/kiriya2-1.jpg.avif" alt="" loading="lazy"></figure>
+<p>Q常に他人の目線を気にした生き方は少し息苦しそうですが。</p>
+<p>Aそれはジャッジするべき事ではないし、それはそういう人達でいい。僕は違う、自分自身でしょ。自分がそれは違うなと思っただけの話で、そういう人達を否定するつもりも何もない。ただそういう人達が違う生き方をする人達を否定するのもやめてほしい。自分の好きに生きてる人達をそれじゃダメでしょとか言うのは、ちょっと違うと思う。もっと大人になれよとか、そんなの無理だとか、色々言うじゃないですか。それはもうやめてほしい。だから「別個でいいじゃないか」と僕は思うんですよね。</p>
+<p>Qそれって日本だけじゃなくて、世界中がそうなんでしょうね。</p>
+<p>A世界中そうですよ。特にアメリカなんか最近10年20年でそれがひどいと思う。そういう考え方が。まぁヨーロッパもそうか。そこだって先進国はそれがひどいでしょ。みんなどこかで何かを持ってなければいけない、持ってないと自分が何者かになった気分になれない。そもそも何者かになる必要なんかないわけで。だって子供はみんなに何者なんかになる必要はないわけじゃないですか。自分も子供の頃そういう風に思ってなかったし、単純にやりたい事をやっていたし。しかし大半の人は「それだと食べれませんよ」と信じ込んでしまって「やりたくもない何か」を漫然とやっているんです。</p>
+<p>誤解してもらったら困るのが、これを読む人達が、じゃぁ仕事しなくていいのかとかそういう話じゃないわけですよ。例えば与えられた仕事があって会社に入ったと。それがたとえ自分が望んだ会社じゃないとしましょう。そこでそのすごく自分がやりたくない仕事をやらされている。選択肢は2つあって、その会社をやめて違う仕事をやるのか、もしくはその仕事をやるのかその2つですよね。生きていくため、食べていくためにやらなければいけないわけですよ、それは絶対に。それであればそのやるという仕事を必死になって一生懸命やればいいじゃないかって思うんですよ。やっている姿が人からどう見られるとかそういう事じゃなくて、自分は何かが足りないとかじゃなくて、「目の前にある仕事に対して、喜びを感じる事が出来るんじゃないですか」というのを言いたい。でも多くの人たちはこんがらがっちゃって、手も足も出なくなっちゃってるでしょ。</p>
+<p>Q確かに。何かに追われて、何かになろうと切磋琢磨している。</p>
+<p>A何かになろうとしなくていいという事ですよね。自分ではない何者かになろうとする必要はないって事だね。ほとんどの「悩み」は、そもそも悩みなんてなかったところに、自分で勝手に悩みを作り出してる。それはそもそもが「こうなければいけない、こういう風であらなければいけない」というような”洗脳”。</p>
+<p>そうじゃなくて、そもそもあなたは「子どもの頃はどうだったんですか」とさかのぼってみればいい。たぶん多くの人たちは、人種とか国籍なんて分けて考えていなかったと思うんだよね。それに自分が持っている「モノ」があったら当然のように人にも分け与えいてただろうし。そもそも「自分のモノ」って考え方も子どものころはなかったでしょ。そこを探っていけば、まぁ大体の事は解決するよね。僕がやるべき旅というのは、外に向かっていく旅ではなくて、内側に向かっていく旅だと思うんですよね。</p>
+<p>Profile：紀里谷和明</p>
+<p>映画監督/写真家</p>
+<p>1968年 熊本県出身</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2016/04/5448b57e133375d2dda3f16f0dca4173.jpg.avif" alt="" loading="lazy"></figure>
+<p>『ラスト・ナイツ』</p>
+<p>キャスト：クライヴ・オーウェン／モーガン・フリーマン</p>
+<p>クリフ・カーティス　アクセル・ヘニー　ペイマン・モアディ　アイェレット・ゾラー</p>
+<p>ショーレ・アグダシュルー　伊原剛志　アン・ソンギ</p>
+<p>監督：紀里谷和明</p>
+<p>配給：KIRIYA PICTURES/ギャガ</p>
+<p>©2015 Luka Productions.</p>
+<p>公開表記：現在公開中</p>
+<p>※本編１１５分／日本語字幕：戸田奈津子／PG-１２</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/04/kiriya1-1.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2016/04/1-15-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2016/04/kiriya2-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/04/5448b57e133375d2dda3f16f0dca4173.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/04/1-15-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/04/kiriya2-1.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2016/04/5448b57e133375d2dda3f16f0dca4173.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../list.html">#INTERVIEW</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20160406-ak-69.html"><span class="pager__dir">PREV</span><span class="pager__title">AK-69</span></a>
+  <a class="pager__back" href="../list.html">INTERVIEW 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20160406-inoran.html"><span class="pager__dir">NEXT</span><span class="pager__title">INORAN</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="../interview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-16">2026.08.16</time></p><h3 class="piece__title">Kenji Sakaguchi</h3><p class="piece__sub">知行合一な冒険野郎</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260802-theinterview.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2026-08-02">2026.08.02</time></p><h3 class="piece__title">『THE INTERVIEW』地方創生</h3><p class="piece__sub">〜栃木県の未来を創る人たち〜</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20251118-edouardcossy.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2025/11/PC-2-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Interview</span><time datetime="2025-11-18">2025.11.18</time></p><h3 class="piece__title">Edouard Cossy</h3><p class="piece__sub">Laurent-Perrier Grand Siècle Global Director</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20160406-2.html">A案</a>
+  <a href="../../b/posts/20160406-2.html" aria-current="page">B案</a>
+  <a href="../../../2016/04/06/凛然たる現代の騎士　紀里谷和明-2/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

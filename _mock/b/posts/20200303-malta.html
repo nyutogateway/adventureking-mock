@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja" data-default-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Ancient Civilization of Malta | B案（白・編集グリッド型） | ADVENTURE KING デザインモック</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="../../shared/js/fonts.js"></script>
+<script src="../../shared/js/theme.js"></script>
+<script src="../../shared/js/page-transition.js"></script>
+<link rel="stylesheet" href="../../shared/css/reset.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/card.css">
+<link rel="stylesheet" href="../css/section.css">
+<link rel="stylesheet" href="../css/media.css">
+<link rel="stylesheet" href="../css/cover.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/parts.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../../shared/css/print.css">
+<link rel="stylesheet" href="../../shared/css/modal.css">
+<link rel="stylesheet" href="../css/article.css">
+<link rel="stylesheet" href="../css/chat.css">
+<link rel="stylesheet" href="../../shared/css/mockbar.css">
+</head>
+<body class="page-article">
+
+<!-- アイコン（SVG スプライト） -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4h4.6l3.9 5.3L17 4h3l-6.1 7 6.6 9H16l-4.2-5.7L6.8 20h-3l6.6-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="site-logo" href="../index.html">
+      <img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153">
+    </a>
+    <nav class="global-nav" aria-label="メイン">
+      <ul>
+        <li><a href="../list.html">INTERVIEW</a></li>
+        <li><a href="../travel.html">TRAVEL</a></li>
+        <li><a href="../column.html">COLUMN</a></li>
+        <li><a href="../video.html">VIDEO</a></li>
+        <li><a href="../index.html#voice">VOICE</a></li>
+        <li><a href="../backnumber.html">COVER</a></li>
+        <li><a href="../about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
+      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
+        <span class="menu-button__lines" aria-hidden="true"></span>
+        <span class="visually-hidden">MENU</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__inner container">
+    <form class="drawer__search" action="../../../index.html" method="get" role="search">
+      <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
+      <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
+      <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="drawer__cols">
+      <dl>
+        <dt><a href="../list.html">INTERVIEW</a></dt>
+        <dd><a href="../list.html">インタビュー</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../travel.html">TRAVEL</a></dt>
+        <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+        <dd><a href="../travel.html">DOMESTIC</a></dd>
+        <dd><a href="../travel.html">OVERSEAS</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../column.html">COLUMN</a></dt>
+        <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+        <dd><a href="../column.html">魁!!!男旅</a></dd>
+        <dd><a href="../column.html">Man In The Mirror</a></dd>
+        <dd><a href="../column.html">King's Physique</a></dd>
+      </dl>
+      <dl>
+        <dt><a href="../index.html#media">MEDIA</a></dt>
+        <dd><a href="../video.html">VIDEO</a></dd>
+        <dd><a href="../index.html#voice">VOICE</a></dd>
+        <dd><a href="../backnumber.html">COVER</a></dd>
+        <dd><a href="../about.html">ABOUT</a></dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <article class="post post--article post--db">
+    <header class="post-hero">
+  <figure class="post-hero__media"><img src="../../shared/img/w1600/2020/02/200226_header.jpg.avif" alt=""></figure>
+  <div class="post-hero__text">
+    <p class="post-hero__cat">TRAVEL</p>
+    <h1 class="post-hero__title">Super Ancient Civilization of Malta</h1>
+    <p class="post-hero__sub">～マルタ、超古代文明を訪ねて～</p>
+    <p class="post-hero__date"><time datetime="2020-03-03">2020.03.03</time></p>
+  </div>
+</header>
+    <div class="post-layout container">
+      <div class="post-body">
+        
+        <div class="post-meta">
+          
+          <ul class="share">
+  <li class="share__label">SHARE</li>
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fadventureking.jp%2F2020%2F03%2F03%2Fmalta%2F" target="_blank" rel="noopener" aria-label="Facebook でシェア"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+  <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fadventureking.jp%2F2020%2F03%2F03%2Fmalta%2F" target="_blank" rel="noopener" aria-label="X でシェア"><svg width="16" height="16" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+</ul>
+        </div>
+<p>Starring: Yosuke Kubozuka</p>
+<p>Text: Makiko Yamamoto</p>
+<p>Video: Yuki Tanzawa</p>
+<p>Photo: Takeshi Hirabayashi</p>
+<p>Cooperation: Malta Tourism Authority, Qatar Airways</p>
+<h2 class="post-heading">Super Ancient Civilization of Malta〜マルタ、超古代文明を訪ねて〜 遺跡編</h2>
+<p>地中海の真ん中に浮かぶ島、マルタ。その名が歴史に登場したのは1530年、ロードス島からマルタに逃げたエルサレムの聖ヨハネ騎士団に関る事項が最初だと言われる。</p>
+<p>しかし、この東京23区のおよそ半分、316㎢の小さな島には、それより遥か以前、超古代文明の足跡が遺されていることが後の研究によって発見された。</p>
+<p>考古学者たちは、紀元前5200年からマルタに人が住み始め、原始的な生活をしていたと推測しており、それから1600年後、巨大神殿の建設が始まったと考えられている。</p>
+<p>果たして、その1600年の間に、どうやって巨石神殿を創り上げるほどの技術が蓄積されたのか。そして、巨石文化が突如歴史から姿を消したのは何故なのか。</p>
+<p>エジプトのピラミッドやヨーロッパ各地に点在するストーンヘンジと並び、世界で最も古い神殿と言われるマルタの巨石神殿群。</p>
+<p>かねてよりその超古代文明に興味を持っていたと語る、俳優・窪塚洋介とともに“マルタの神秘”を体感する冒険へ、いざ。</p>
+<h2 class="post-heading">Hagar Qim &amp; Mnajdra Temple
+
+(UNESCO World Heritage)</h2>
+<h2 class="post-heading">世界遺産　ハジャーイム神殿・イムナイドラ神殿</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/02/200226_01.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ島、南西海岸の岩場の台地に隣接しているハジャーイム神殿とイムナイドラ神殿。それぞれ1840年、1893年に発掘され、現存する神殿群の中でも保存状態が大変良好なことで知られる。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/02/200226_02.jpg.avif" alt="" loading="lazy"></figure>
+<p>この台地は2種類の石灰岩で構成されており、台地上部の柔らかいクロビゲリナ石でハジャーイムが、そしてそこから365mほど下った海を見下ろす岸壁に、地層下部の硬いサンゴ石灰岩によってイムナイドラが建てられた。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_03.jpg.avif" alt="" loading="lazy"></figure>
+<p>ハジャーイムは、紀元前3500年から紀元前2900年の間にいくつかの段階を経て建設された可能性があり、マルタ神殿で最大の石が使われている。その大きさは7×3mで重量は約20トン。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_04.jpg.avif" alt="" loading="lazy"></figure>
+<p>一体どのようにしてこの大きさの石を組み立てたというのか。</p>
+<p>「巨石を置いた板の下に小さな丸い石を複数置いて、台車のようにゴロゴロ転がした」との説もあるが、果たしてその丸い小石は20トン以上の巨石に耐えうるのか。砕けてしまうのではないかという異論も飛び交い、結果、未だ謎のままだという。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_05.jpg.avif" alt="" loading="lazy"></figure>
+<p>ハジャーイムから500mほど下った先にある、岸壁に迫り建っているような神殿、イムナイドラ神殿群。天体観測と暦の機能を果たしていたとされる当神殿は、楕円形の部屋をもつ主神殿と小さな神殿の2つの建物で構成されている。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_06.jpg.avif" alt="" loading="lazy"></figure>
+<p>東を向いたメインエントランスから差し込む太陽が、春分と秋分には2番目の部屋にある石板にあたり、冬至と夏至には主神殿をつなぐ通路の石柱の角を照らすように計算されて造られているのだ。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_07.jpg.avif" alt="" loading="lazy"></figure>
+<p>また、巨石の側面には直径1cmほどの丸い小さな穴が無数に空けられているが、これは天体観測をし、カレンダーとして使用されていたのではないかと考えられている。</p>
+<h2 class="post-heading">Tarxien Temple
+
+(UNESCO World Heritage)</h2>
+<h2 class="post-heading">世界遺産　タルシーン神殿</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/02/200226_08.jpg.avif" alt="" loading="lazy"></figure>
+<p>ハジャーイム・イムナイドラ神殿から北東、地下神殿ハイポジウム(状態保存のため撮影禁止)のすぐ側にあるタルシーン神殿。</p>
+<p>1914年に地元の農民によって偶然発見され、その後考古学者が正式に発掘したところ、紀元前3500から2800年頃に作られたものだと推測されている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/02/200226_09.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここには超古代文明の豊かな芸術の痕跡が数々残されており、その中で最も有名なのが「Fat Lady」と呼ばれるふくよかな女性の像である。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_10.jpg.avif" alt="" loading="lazy"></figure>
+<p>2.75mもの巨大なその彫刻は上半身がかけた状態で発見され、神殿内ではレプリカを、国立考古学博物館では原物を見ることができる。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_11.jpg.avif" alt="" loading="lazy"></figure>
+<p>4つの神殿はそれぞれ屋根に覆われていたとされ、主神殿は6つの後陣を持つユニークなデザインが特徴的だとされている。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_12.jpg.avif" alt="" loading="lazy"></figure>
+<p>動物のレリーフや永遠を表わしたとされる渦巻き状の円の紋様等から、神殿の本来の目的は生け贄を捧げる場所だったと思われる。</p>
+<p>それは祭壇や動物の骨が発掘されたことからもおおよそ正しいと考えられている。</p>
+<h2 class="post-heading">Ggantija Temple
+
+(UNESCO World Heritage)</h2>
+<h2 class="post-heading">世界遺産　ジュガンティーヤ神殿</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/02/200226_13.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ島からフェリーで30分。ゴゾ島には世界で一番古いと言われている巨石神殿、ジュガンティーヤ神殿が聳える。紀元前3600年頃につくられたとされており、マルタ語で「巨人たちの塔」という意味を持つ「ジュガンティーヤ」の名が示すように、この神殿自体、「巨人たちが建てたものだ」という伝説が残っている。それもそのはず、その巨石のいくつかは長さが5m以上、50トン以上もの重さを誇っているのだ。</p>
+<p>そしてこの場所は、ストーンヘンジとエジプトのピラミッドに先行する、世界で最も古い遺跡の一つと考えられている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/02/200226_14.jpg.avif" alt="" loading="lazy"></figure>
+<p>ここで発見された動物の骨の残骸は、生け贄を伴うある種の儀式が行われたことを示唆している。そして、石炉があることから、火を使用していたことも認められた。</p>
+<h2 class="post-heading">Ta’ Hagrat Temple
+
+(UNESCO World Heritage)</h2>
+<h2 class="post-heading">世界遺産　タ・ハージュラ神殿</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/02/200226_15.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタ島の西に位置するタ・ハージュラ神殿。この建物の年代は未だ不明だが、巨石神殿造りの初期段階であるジュガンティヤ期の特徴を備えていることから紀元3300〜3000年と推定される。</p>
+<p>この規模と複雑さを備えた神殿では世界で最も古いものの一つに数えられており、また、その入り口は地元のコーラリン石灰岩で完全に建てられた唯一の神殿として知られている。</p>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/02/200226_16.jpg.avif" alt="" loading="lazy"></figure>
+<p>マルタに存在する大部分の神殿にも共通することは、神殿一つに対して5つの後陣を備えているということと、そこでは祭壇や動物の骨の残骸がみつかっているということ（タルシーン神殿の主神殿のみ6つの後陣だが……）。そして何より巨大な石を積み上げ、それが現在も倒れずに残っているということ。それぞれの神殿の目的こそ違えど、「巨石神殿」というこの不可思議で神秘的な建造物は訪れた僕らを完全にノックアウトした。</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_17.jpg.avif" alt="" loading="lazy"></figure>
+<p>「超古代文明時代に“本当は”何が起こったか」</p>
+<p>科学と知識を駆使して“推測”はできても、“真実”は謎に包まれたままだ。</p>
+<p>僕らが唯一できるのは、その場所を訪れ、感じること。</p>
+<p>国を知り、土地を観察し、環境を見渡し、そして石からのメッセージを受け取る。</p>
+<p>古代の人々が“これ”を作った意味、そして後世に伝えたかったことに想いを馳せる。</p>
+<p>すると、石や土地を通して、ふと“繋がった感覚”になる瞬間がある。</p>
+<p>インターネットやテレビでは決して感じることのできないこの感覚。</p>
+<p>「リアル：現実」を求めて、僕らは旅に出るんだ。</p>
+<p>MALTA 遺跡編〜完〜</p>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_18.jpg.avif" alt="" loading="lazy"></figure>
+<h2 class="post-heading">GALLERY</h2>
+<figure class="post-photo post-photo--full"><img src="../../shared/img/w1600/2020/02/200226_header.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--wide"><img src="../../shared/img/w1600/2020/02/200226_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_08.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_09.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_12.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_13.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_14.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_15.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_16.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_17.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_18.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_header.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_01.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_02.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_03.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_04.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_05.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_06.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_07.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_08.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_09.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_10.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_11.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_12.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_13.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_14.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_15.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_16.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_17.jpg.avif" alt="" loading="lazy"></figure>
+<figure class="post-photo post-photo--column"><img src="../../shared/img/w800/2020/02/200226_18.jpg.avif" alt="" loading="lazy"></figure>
+        <ul class="post-tags">
+          <li><a href="../travel.html">#TRAVEL</a></li>
+        </ul>
+        <nav class="pager" aria-label="前後の記事">
+  <a class="pager__item pager__item--prev" href="20200227-airlineking-vol1.html"><span class="pager__dir">PREV</span><span class="pager__title">FLY with ASIANA AIRLINES</span></a>
+  <a class="pager__back" href="../travel.html">TRAVEL 一覧へ</a>
+  <a class="pager__item pager__item--next" href="20200312-malta-2.html"><span class="pager__dir">NEXT</span><span class="pager__title">Feel Its Energy of Malta</span></a>
+</nav>
+      </div>
+      <aside class="post-side">
+  <div class="post-side__block"><h2 class="post-side__title">LATEST</h2><ol class="latest-list">
+<li><a class="row row--small" href="../interview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/PC.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">Kenji Sakaguchi</h3></div></a></li>
+<li><a class="row row--small" href="20260802-theinterview.html"><figure class="row__media"><img src="../../shared/img/w320/2026/08/5e10d32ee469679f7a3eef5cce5dae03.png.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">INTERVIEW</span></p><h3 class="row__title">『THE INTERVIEW』地方創生</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-3.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC.webp.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.3</h3></div></a></li>
+<li><a class="row row--small" href="20260110-gastronomy-in-madrid-vol-4.html"><figure class="row__media"><img src="../../shared/img/w320/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><p class="row__meta"><span class="tag">OVERSEAS</span></p><h3 class="row__title">Gastronomy in Madrid Vol.4</h3></div></a></li>
+</ol></div>
+  <div class="post-side__block"><h2 class="post-side__title">PICK UP</h2><ul class="latest-list">
+<li><a class="row row--small" href="20251116-inoran-3.html"><figure class="row__media"><img src="../../shared/img/w320/2025/11/20250604_inoran131851_tmk-scaled.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">INORAN</h3></div></a></li>
+<li><a class="row row--small" href="20191228-steve-lilywhite.html"><figure class="row__media"><img src="../../shared/img/w320/2019/12/20191224_eye_2.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Steve Lillywhite</h3></div></a></li>
+<li><a class="row row--small" href="20190714-man-in-the-mirror.html"><figure class="row__media"><img src="../../shared/img/w320/2019/07/Man-in-the-Mirror.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">Man in the Mirror</h3></div></a></li>
+<li><a class="row row--small" href="20200624-life-is-a-journey-18.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/200622_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY ♯018</h3></div></a></li>
+<li><a class="row row--small" href="20200604-life-is-a-journey-14.html"><figure class="row__media"><img src="../../shared/img/w320/2020/06/20200603_eye.jpg.avif" alt="" loading="lazy"></figure><div class="row__body"><h3 class="row__title">LIFE IS A JOURNEY #014</h3></div></a></li>
+</ul></div>
+</aside>
+    </div>
+  </article>
+  <section class="ed-section related" aria-labelledby="related-title">
+  <div class="container">
+    <header class="ed-head ed-head--rule"><h2 class="ed-head__title" id="related-title">Related</h2></header>
+    <div class="rhythm">
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-3.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC.webp.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.3</h3><p class="piece__sub">グラスの中にも存在するマドリードのガストロノミー</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-4.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/PC-1.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.4</h3><p class="piece__sub">マドリードに息づく、伝統への敬意</p></div>
+</a>
+<a class="piece rhythm__item piece--overlay" href="20260110-gastronomy-in-madrid-vol-5.html">
+  <figure class="piece__media"><img src="../../shared/img/w800/2026/01/mobile1-1-scaled.jpg.avif" alt="" loading="lazy"></figure>
+  <div class="piece__cap"><p class="piece__meta"><span>Overseas</span><time datetime="2026-01-10">2026.01.10</time></p><h3 class="piece__title">Gastronomy in Madrid Vol.5</h3><p class="piece__sub">マドリードのガストロノミーの未来</p></div>
+</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <a class="site-footer__logo" href="../index.html"><img src="../../../wp-content/themes/advking/img/logo.png" alt="ADVENTURE KING" width="849" height="153" loading="lazy"></a>
+      <p class="site-footer__tagline">MAGAZINE FOR ADVENTURE LOVERS</p>
+    </div>
+    <dl>
+      <dt>INTERVIEW</dt>
+      <dd><a href="../list.html">インタビュー一覧</a></dd>
+    </dl>
+    <dl>
+      <dt>TRAVEL</dt>
+      <dd><a href="../travel.html">ADVENTURE JAPAN</a></dd>
+      <dd><a href="../travel.html">DOMESTIC</a></dd>
+      <dd><a href="../travel.html">OVERSEAS</a></dd>
+    </dl>
+    <dl>
+      <dt>COLUMN</dt>
+      <dd><a href="../column.html">LIFE IS A JOURNEY</a></dd>
+      <dd><a href="../column.html">魁!!!男旅</a></dd>
+      <dd><a href="../column.html">Man In The Mirror</a></dd>
+    </dl>
+    <dl>
+      <dt>ABOUT</dt>
+      <dd><a href="../about.html">ADVENTURE KING について</a></dd>
+      <dd><a href="../backnumber.html">バックナンバー</a></dd>
+    </dl>
+  </div>
+  <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<nav class="mockbar" aria-label="デザイン案の切り替え">
+  <a class="mockbar__label" href="../../index.html">MOCK</a>
+  <a href="../../a/posts/20200303-malta.html">A案</a>
+  <a href="../../b/posts/20200303-malta.html" aria-current="page">B案</a>
+  <a href="../../../2020/03/03/malta/index.html">現行</a>
+</nav>
+
+<script src="../../shared/js/nav.js"></script>
+<script src="../../shared/js/slider.js"></script>
+<script src="../../shared/js/media.js"></script>
+<script src="../../shared/js/filter.js"></script>
+<script src="../../shared/js/gallery.js"></script>
+<script src="../../shared/js/carousel.js"></script>
+<script src="../../shared/js/video-modal.js"></script>
+<script src="../../shared/js/stack.js"></script>
+<script src="../../shared/js/pin-scroll.js"></script>
+<script src="../../shared/js/split-scroll.js"></script>
+<script src="../../shared/js/latest-slide.js"></script>
+<script src="../../shared/js/notice.js"></script>
+<script src="../../shared/js/motion.js"></script>
+</body>
+</html>

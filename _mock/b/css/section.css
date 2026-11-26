@@ -1,0 +1,137 @@
+/* ==========================================================
+   B案 section.css — 各段のグリッド（INTERVIEW / TRAVEL / COLUMN）
+   ========================================================== */
+
+/* ---------- INTERVIEW：大1枚（2×2）＋縦長4枚 ---------- */
+.interview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(8px, 1.2vw, 16px);
+}
+
+.interview-grid .card--lead {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .interview-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .interview-grid .card--lead {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .interview-grid .card--lead .card__media {
+    aspect-ratio: auto;
+  }
+}
+
+/* ---------- TRAVEL：大1枚＋小4枚（Pen のカテゴリ別ブロック） ---------- */
+.block-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(8px, 1.2vw, 16px);
+}
+
+.block-grid .card--lead {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .block-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .block-grid .card--lead {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .block-grid .card--lead .card__media {
+    aspect-ratio: auto;
+  }
+}
+
+/* ---------- COLUMN：4枚並び ---------- */
+.quad {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(12px, 1.6vw, 24px);
+}
+
+@media (min-width: 1024px) {
+  .quad {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ---------- スライダー（COVER） ---------- */
+.slider__track {
+  display: grid;
+  grid-auto-flow: column;
+  gap: clamp(12px, 1.4vw, 20px);
+  padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  padding-block: 8px 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  scrollbar-width: none;
+}
+
+.slider__track::-webkit-scrollbar {
+  display: none;
+}
+
+.slider__track > li {
+  scroll-snap-align: start;
+}
+
+.slider__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.slider__buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.slider__button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line-strong);
+  transition: background 0.3s, color 0.3s;
+}
+
+.slider__button:hover:not(:disabled) {
+  opacity: 0.6;
+}
+
+.slider__button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* スマホ：小さいカードは文字を小さくし、ラベルを省く */
+@media (max-width: 639px) {
+  .block-grid .card:not(.card--lead) .card__label,
+  .quad .card__label {
+    display: none;
+  }
+
+  .block-grid .card:not(.card--lead) .card__title,
+  .quad .card__title {
+    font-size: 0.9375rem;
+  }
+
+  .block-grid .card:not(.card--lead) .card__body,
+  .quad .card__body {
+    padding: 12px;
+  }
+}
