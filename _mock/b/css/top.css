@@ -2307,12 +2307,12 @@
   }
 }
 
-/* ---------- TOPIC：ヘッダーと合わせて、ちょうど画面の高さ（PC・タブレット） ----------
-   --header-h は split-scroll.js が測る。中身は画面の高さに合わせて縮める */
+/* ---------- TOPIC：画面の高さより少し長く（120vh ほど）取り、スクロールの間も写真を見せる（PC・タブレット） ----------
+   中身は画面の高さに合わせて縮める */
 @media (min-width: 768px) {
   .lslide {
-    height: calc(100vh - var(--header-h, 120px));
-    min-height: 560px;
+    height: 120vh;
+    min-height: 680px;
   }
 
   .lslide__panel {
@@ -2393,7 +2393,10 @@
   .lslide__bg-item {
     --bg-box: 40vw;
   }
+}
 
+/* PC・タブレットでは img は使わず、画面に固定した背景だけを見せる（スクロールしても写真が追従する） */
+@media (min-width: 768px) {
   .lslide__bg-item img {
     display: none;
   }

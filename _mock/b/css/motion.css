@@ -167,14 +167,6 @@
   transform: translateY(-24px);
 }
 
-/* 対談：吹き出しは、話し手のいる側からふわっと出る */
-.has-motion .chat__turn--host.reveal:not(.is-inview) {
-  transform: translateX(-24px);
-}
-
-.has-motion .chat__turn--guest.reveal:not(.is-inview) {
-  transform: translateX(24px);
-}
 
 /* VOICE のコピー：1行ずつ現れる */
 .has-motion .voice-head.reveal .voice-head__copy span {

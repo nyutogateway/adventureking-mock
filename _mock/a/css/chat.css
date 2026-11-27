@@ -28,6 +28,15 @@
   align-content: start;
 }
 
+/* 名前が長くても、アイコンは列の幅（52px・64px）のまま広げない */
+.chat__who {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.chat__icon {
+  width: 100%;
+}
+
 .chat__icon img {
   width: 100%;
   aspect-ratio: 1;
@@ -41,6 +50,7 @@
   letter-spacing: 0.04em;
   text-align: center;
   white-space: nowrap; /* 「K.Sakaguchi」を途中で折り返さない（はみ出す分は左右の余白に収まる） */
+  justify-self: center;
 }
 
 .chat__bubble p:first-child {

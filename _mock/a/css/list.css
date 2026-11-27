@@ -317,3 +317,8 @@
   flex-wrap: wrap;
   gap: 8px 22px;
 }
+
+/* 扉に添える日本語と本数は B案だけで使う */
+.list-head__meta {
+  display: none;
+}

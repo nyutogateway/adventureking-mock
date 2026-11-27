@@ -1,49 +1,39 @@
 /* ==========================================================
-   B案 chat.css — 対談記事（新R25 のような吹き出しのチャット形式）
-   LINE のような形：アイコンの横に名前、その下に角の丸い吹き出し。
-   聞き手は左・薄いグレー、話し手は右・黒（黒に切り替えると白）。しっぽは左上から小さく跳ねる
+   B案 chat.css — 対談記事（A案と同じ形：吹き出しは使わず、話し手のアイコンと名前を左に置き、発言を並べる）
    ========================================================== */
 .chat {
-  --icon: 40px;
+  margin-top: 40px;
+}
+
+.chat__turn {
   display: grid;
-  gap: 28px;
-  margin-top: 56px;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 20px;
+  padding-block: 24px;
 }
 
 @media (min-width: 768px) {
-  .chat {
-    --icon: 52px;
-    gap: 32px;
+  .chat__turn {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 28px;
   }
 }
 
-/* 1回の発言（LINE のような形）：左にアイコン、右に「名前」と「吹き出し」を上下に */
-.chat__turn {
-  display: grid;
-  grid-template-columns: var(--icon) minmax(0, 1fr);
-  grid-template-areas:
-    "icon name"
-    "icon bubble";
-  column-gap: 16px;
-  align-items: start;
-}
-
-/* 話し手は左右を反転（右にアイコン） */
-.chat__turn--guest {
-  grid-template-columns: minmax(0, 1fr) var(--icon);
-  grid-template-areas:
-    "name icon"
-    "bubble icon";
-}
-
-/* アイコンと名前を、それぞれグリッドの別の場所に置く */
 .chat__who {
-  display: contents;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  align-self: start;    /* 発言が長くても、写真と名前を上にまとめておく */
+  align-content: start;
+}
+
+/* 名前が長くても、アイコンは列の幅（52px・64px）のまま広げない */
+.chat__who {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .chat__icon {
-  grid-area: icon;
-  width: var(--icon);
+  width: 100%;
 }
 
 .chat__icon img {
@@ -51,80 +41,42 @@
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px var(--line);
 }
 
 .chat__name {
-  grid-area: name;
-  margin: 2px 4px 6px;
-  font-family: var(--font-en);
-  font-size: 0.75rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-label);
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: nowrap; /* 「K.Sakaguchi」を途中で折り返さない（はみ出す分は左右の余白に収まる） */
+  justify-self: center;
+}
+
+.chat__bubble p:first-child {
+  margin-top: 0;
+}
+
+.chat__bubble p {
+  margin-top: 0.9em;
+  line-height: 2.05;
+}
+
+/* 聞き手（ADVENTURE KING）は少し控えめに */
+.chat__turn--host .chat__name {
+  color: var(--accent);
+}
+
+.chat__turn--host .chat__bubble p {
   color: var(--fg-muted);
 }
 
+/* 話し手 */
 .chat__turn--guest .chat__name {
-  text-align: right;
+  color: var(--fg);
 }
 
-/* 吹き出し：角を大きく丸めた塗りの形 */
-.chat__bubble {
-  grid-area: bubble;
-  position: relative;
-  justify-self: start;
-  max-width: 600px;
-  padding: 14px 20px;
-  border-radius: 22px;
-  background: var(--bubble);
-  font-size: 1rem;
-  line-height: 1.9;
-}
-
-.chat__turn--guest .chat__bubble {
-  justify-self: end;
-  background: var(--fg);
-  color: var(--bg);
-}
-
-.chat__bubble p + p {
-  margin-top: 0.9em;
-}
-
-/* しっぽ：吹き出しの左上のあたりから、小さくカーブしてアイコンの方へ跳ねる */
-.chat__bubble::before {
-  content: "";
-  position: absolute;
-  top: 8px;
-  left: -8px;
-  width: 16px;
-  height: 18px;
-  background: inherit;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18'%3E%3Cpath d='M16 3C11 2.6 5 1.6 0 0C3 4.5 6 10.5 16 18Z'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18'%3E%3Cpath d='M16 3C11 2.6 5 1.6 0 0C3 4.5 6 10.5 16 18Z'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
-}
-
-.chat__turn--guest .chat__bubble::before {
-  left: auto;
-  right: -8px;
-  transform: scaleX(-1);
-}
-
-/* 吹き出しの間の写真 */
-.chat .post-photo {
-  margin-block: 16px;
-}
-
-/* スマホ：吹き出しを広く取る */
-@media (max-width: 639px) {
-  .chat__bubble {
-    padding: 14px 16px;
-    font-size: 0.9375rem;
-    line-height: 1.9;
-  }
-
-  .chat__name {
-    font-size: 0.6875rem;
-  }
+.chat__turn--guest .chat__bubble p {
+  color: var(--fg);
 }
 
 /* 締めの文章 */

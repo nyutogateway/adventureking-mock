@@ -393,3 +393,100 @@
   flex-wrap: wrap;
   gap: 8px 22px;
 }
+
+/* ==========================================================
+   B案の扉（組み直し）
+   横長の写真を余白いっぱいに敷き、ページ名は写真の下端に白い面ごと半分かけて重ねる（誌面の扉のように）。
+   ページ名の右に、日本語と本数を細い線で区切って添える
+   ========================================================== */
+.list-head__opener:not(.list-head__opener--plain) {
+  --t: clamp(3rem, 8.4vw, 7.75rem); /* ページ名の大きさ */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  align-items: start;
+}
+
+.list-head__opener:not(.list-head__opener--plain) .list-head__media {
+  grid-column: 1;
+  grid-row: 1;
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 768px) {
+  .list-head__opener:not(.list-head__opener--plain) .list-head__media {
+    aspect-ratio: 12 / 5;
+  }
+}
+
+.list-head__opener:not(.list-head__opener--plain) .list-head__text {
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: start;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px clamp(20px, 2.6vw, 40px);
+  max-width: 100%;
+  margin-top: calc(var(--t) * -0.62);
+  padding: clamp(14px, 1.6vw, 22px) clamp(20px, 3vw, 48px) 0 0;
+  border: 0;
+  background: var(--bg);
+}
+
+.list-head__opener:not(.list-head__opener--plain) .list-head__title {
+  margin: 0;
+  font-size: var(--t);
+  line-height: 0.86;
+  letter-spacing: 0.02em;
+}
+
+.list-head__meta {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 0.35em;
+  padding-left: clamp(16px, 2vw, 28px);
+  border-left: 1px solid var(--fg);
+}
+
+.list-head__meta .list-head__ja {
+  font-family: var(--font-ja);
+  font-size: 0.875rem;
+  letter-spacing: 0.3em;
+  color: var(--fg);
+}
+
+.list-head__meta .list-head__count {
+  margin: 0;
+  font-family: var(--font-en);
+  font-size: 0.9375rem;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--fg-muted);
+}
+
+.list-head__opener:not(.list-head__opener--plain) + .list-head__bar {
+  margin-top: clamp(20px, 2.4vw, 32px);
+}
+
+/* 文字だけの扉（COVER）も、ページ名の横に日本語を添える */
+.list-head__opener--plain .list-head__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px clamp(20px, 2.6vw, 40px);
+}
+
+/* 写真の扉では、ページ名の面を写真の左端にそろえる（前の「写真に重ねる」形の left を打ち消す） */
+.list-head__opener:not(.list-head__opener--plain) .list-head__text {
+  left: auto;
+  right: auto;
+  bottom: auto;
+}
+
+/* 文字だけの扉は1列にして、ページ名と日本語を横に並べる */
+.list-head__opener--plain {
+  display: block;
+}

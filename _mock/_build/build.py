@@ -505,7 +505,7 @@ def short_name(name):
     """「ADVENTURE KING (以下：AK)」「坂口憲二（以下：坂口）」→ 以下の呼び名"""
     if not name:
         return ''
-    m = re.search(r'以下[：:]\s*([^)）]+)', name)
+    m = re.search(r'以下[：:]?\s*([^)）]+)', name)
     return m.group(1).strip() if m else name.strip()
 
 
@@ -671,13 +671,17 @@ def list_opener(title, count, media, tabs='', filter_tabs=False):
     """一覧系のページの扉：写真とページ名、下にパンくずとタブ（filter_tabs なら、その場で絞り込むボタン）"""
     g = ' data-filter-group aria-label="絞り込み"' if filter_tabs else ''
     t = f'\n      <ul class="list-head__tabs"{g}>\n{tabs}\n      </ul>' if tabs else ''
+    # ページ名の日本語と本数（B案の扉で、ページ名の横に添える。A案では出さない）
+    ja = {'INTERVIEW': 'インタビュー', 'TRAVEL': '旅', 'COLUMN': 'コラム', 'VIDEO': '映像', 'COVER': '表紙'}.get(title, '')
+    bits = (f'<span class="list-head__ja">{ja}</span>' if ja else '') + (f'<span class="list-head__count">{count}</span>' if count else '')
+    meta = f'\n          <p class="list-head__meta">{bits}</p>' if bits else ''
     return f'''
   <section class="list-head">
     <div class="container">
       <div class="list-head__opener{' list-head__opener--plain' if not media else ''}">
         {media}
         <div class="list-head__text">
-          <h1 class="list-head__title">{title}</h1>
+          <h1 class="list-head__title">{title}</h1>{meta}
         </div>
       </div>
       <div class="list-head__bar">
@@ -917,7 +921,7 @@ def section_latest(design):
     return f'''
   <section class="ed-section ed-section--latest" id="latest" aria-labelledby="latest-title">
     <div class="container">
-      {ed_head('01', 'Topic', 'トピック', mod='ed-head--rule', hid='latest-title')}
+      {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
       {body}
     </div>
   </section>'''
@@ -1287,7 +1291,7 @@ def latest_slide():
     """上部に出す1本（Topic）：記事データベースでいちばん新しい記事"""
     a = next(x for x in arts if x['img'])
     sub = (a['sub'] or '').splitlines()[0] if a['sub'] and a['sub'].strip() else ''
-    return [('Topic', a['path'], ttl(a), sub, '')]
+    return [('Topics', a['path'], ttl(a), sub, '')]
 
 
 def hero_b():
@@ -1388,7 +1392,7 @@ def section_latest_b():
     return f'''
   <section class="ed-section ed-section--latest" id="latest" aria-labelledby="latest-title">
     <div class="container">
-      {ed_head('01', 'Topic', 'トピック', mod='ed-head--rule', hid='latest-title')}
+      {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
       <div class="latest-cats">{''.join(cols)}
       </div>
     </div>
@@ -1440,7 +1444,7 @@ def hero_a2():
   </section>'''
 
 
-A_INDEX = [('latest', 'Topic', 'トピック'), ('interview', 'Interview', 'インタビュー'),
+A_INDEX = [('latest', 'Topics', 'トピックス'), ('interview', 'Interview', 'インタビュー'),
            ('travel', 'Travel', '旅'), ('column', 'Column', 'コラム')]
 
 
@@ -1488,7 +1492,7 @@ def section_latest_a():
     return f'''
   <section class="ed-section ed-section--latest" id="latest" aria-labelledby="latest-title">
     <div class="container">
-      {ed_head('01', 'Topic', 'トピック', mod='ed-head--rule', hid='latest-title')}
+      {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
       <div class="latest-bands">{''.join(rows)}
       </div>
     </div>
@@ -1540,7 +1544,7 @@ def section_latest_slide_b():
         <ul class="lslide__bg" aria-hidden="true">
 {chr(10).join(bgs)}
         </ul>
-        <h2 class="lslide__name" id="latest-title">Topic</h2>
+        <h2 class="lslide__name" id="latest-title">Topics</h2>
         <div class="lslide__panel">
           <div class="lslide__head">
             <button class="lslide__arrow lslide__arrow--prev" type="button" data-lslide-prev aria-label="前のカテゴリ"><svg width="20" height="20" aria-hidden="true"><use href="#i-prev"/></svg></button>
