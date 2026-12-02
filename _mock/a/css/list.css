@@ -322,3 +322,59 @@
 .list-head__meta {
   display: none;
 }
+
+/* ---------- 検索結果のページ ---------- */
+.search-page__form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 0 20px;
+  border-bottom: 1px solid var(--fg);
+}
+
+.search-page__form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 0;
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font-family: var(--font-ja);
+  font-size: clamp(1.0625rem, 1.6vw, 1.375rem);
+  letter-spacing: 0.04em;
+  outline: none;
+}
+
+.search-page__form input::placeholder {
+  color: var(--fg-muted);
+}
+
+.search-page__form button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.search-page__status {
+  margin: 0 0 clamp(32px, 4vw, 56px);
+  font-size: 0.9375rem;
+  color: var(--fg-muted);
+}
+
+.search-page__status strong {
+  font-weight: 400;
+  color: var(--fg);
+}
+
+.search-page__status span {
+  margin-left: 0.5em;
+  font-family: var(--font-en);
+  font-style: italic;
+  color: var(--fg);
+}

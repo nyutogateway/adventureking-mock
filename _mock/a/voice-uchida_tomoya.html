@@ -82,7 +82,7 @@
       <li><a href="backnumber.html">COVER<span>バックナンバー</span></a></li>
       <li><a href="about.html">ABOUT<span>ADVENTURE KING について</span></a></li>
     </ul>
-    <form class="drawer__search" id="drawer-search" action="../../index.html" method="get" role="search">
+    <form class="drawer__search" id="drawer-search" action="search.html" method="get" role="search">
       <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
       <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
       <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
@@ -105,7 +105,7 @@
           <div class="vg-voices">
             <h2 class="vg-voices__head">Episodes</h2>
             <ol class="vg-eps">
-            <li><a class="vg-ep" href="https://voices.adventureking.jp/voice/uchida_tomoya/" target="_blank" rel="noopener"><span class="vg-ep__no">EP</span><span class="vg-ep__title">無駄を恐れるな</span><time class="vg-ep__date" datetime="2025-04-28">2025.04.28</time><span class="vg-ep__go">Listen<svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+            <li><button class="vg-ep" type="button" data-audio="https://voices.adventureking.jp/wp-content/uploads/2025/04/akv_yokohamafc.wav" aria-pressed="false" aria-label="無駄を恐れるな を再生"><span class="vg-ep__icon" aria-hidden="true"><svg class="vg-ep__i-play" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><svg class="vg-ep__i-pause" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span><span class="vg-ep__no">EP</span><span class="vg-ep__title">無駄を恐れるな</span><time class="vg-ep__date" datetime="2025-04-28">2025.04.28</time><span class="vg-ep__time" data-audio-time>Listen</span><span class="vg-ep__bar" aria-hidden="true"><span data-audio-bar></span></span></button></li>
             </ol>
           </div>
         </div>
@@ -171,6 +171,9 @@
 <script src="../shared/js/slider.js"></script>
 <script src="../shared/js/media.js"></script>
 <script src="../shared/js/filter.js"></script>
+<script src="../shared/js/search.js"></script>
+<script src="../shared/js/load-more.js"></script>
+<script src="../shared/js/voice-player.js"></script>
 <script src="../shared/js/gallery.js"></script>
 <script src="../shared/js/carousel.js"></script>
 <script src="../shared/js/video-modal.js"></script>

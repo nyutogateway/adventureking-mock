@@ -416,3 +416,117 @@
 .voice-guests--others > li:nth-child(4) { --reveal-delay: 210ms; }
 .voice-guests--others > li:nth-child(5) { --reveal-delay: 280ms; }
 .voice-guests--others > li:nth-child(6) { --reveal-delay: 350ms; }
+
+/* ---------- エピソード：押すとその場で再生（voice-player.js） ---------- */
+button.vg-ep {
+  position: relative;
+  width: 100%;
+  grid-template-columns: 40px 3.2em minmax(0, 1fr) auto 7.5em;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.vg-ep__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.vg-ep__icon svg {
+  grid-area: 1 / 1;
+}
+
+.vg-ep__i-play {
+  transform: translateX(1px);
+}
+
+.vg-ep__i-pause,
+.vg-ep.is-playing .vg-ep__i-play {
+  display: none;
+}
+
+.vg-ep.is-playing .vg-ep__i-pause {
+  display: block;
+}
+
+button.vg-ep:hover .vg-ep__icon,
+.vg-ep.is-current .vg-ep__icon {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+button.vg-ep:hover .vg-ep__icon {
+  transform: scale(1.06);
+}
+
+/* 読み込み中は、丸がゆっくり明滅する */
+.vg-ep.is-loading .vg-ep__icon {
+  animation: vg-ep-loading 1s ease-in-out infinite alternate;
+}
+
+@keyframes vg-ep-loading {
+  to { opacity: 0.35; }
+}
+
+.vg-ep__time {
+  font-family: var(--font-en);
+  font-size: 0.8125rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-align: right;
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.vg-ep.is-current .vg-ep__time,
+.vg-ep.is-current .vg-ep__title {
+  color: var(--fg);
+}
+
+/* 聴いたところまで伸びる線（行の下端） */
+.vg-ep__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  pointer-events: none;
+}
+
+.vg-ep__bar span {
+  display: block;
+  height: 100%;
+  background: var(--fg);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s linear;
+}
+
+/* 押せる行になったので、ホバーで伸びる線は使わない（聴いた分の線と重なるため） */
+button.vg-ep::after {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  button.vg-ep {
+    grid-template-columns: 36px 2.4em minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  .vg-ep__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .vg-ep__date {
+    display: none;
+  }
+}

@@ -60,7 +60,7 @@
     </nav>
     <div class="header-tools">
       <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
-      <a class="header-sns" href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="header-sns" href="https://www.instagram.com/adventureking_jp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
       <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
       <button class="menu-button" type="button" data-menu-toggle aria-controls="drawer" aria-expanded="false">
         <span class="menu-button__lines" aria-hidden="true"></span>
@@ -72,7 +72,7 @@
 
 <div class="drawer" id="drawer">
   <div class="drawer__inner container">
-    <form class="drawer__search" action="../../index.html" method="get" role="search">
+    <form class="drawer__search" action="search.html" method="get" role="search">
       <label class="visually-hidden" for="drawer-search-input">SEARCH</label>
       <input id="drawer-search-input" type="search" name="s" placeholder="SEARCH">
       <button type="submit" aria-label="検索"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
@@ -108,18 +108,32 @@
 
 <main>
 
-  <section class="list-head">
+  <section class="list-head list-head--mag">
     <div class="container">
-      <div class="list-head__opener">
-        <figure class="list-head__media"><img src="../shared/img/w800/2020/03/20200303_eye.jpg.avif" alt=""></figure>
-        <div class="list-head__text">
-          <h1 class="list-head__title">VIDEO</h1>
-          <p class="list-head__meta"><span class="list-head__ja">映像</span><span class="list-head__count">28 Films</span></p>
+      <div class="mag-open">
+        <figure class="mag-open__photo"><img src="../shared/img/w1600/2020/03/20200303_eye.jpg.avif" alt=""></figure>
+        <div class="mag-open__page" style="--len: 5">
+          <p class="mag-open__run"><span>ADVENTURE KING</span><span>Section 04</span></p>
+          <div class="mag-open__head">
+            <p class="mag-open__kicker">— Section 04</p>
+            <h1 class="mag-open__title">VIDEO</h1>
+            <p class="mag-open__ja">映像</p>
+          </div>
+          <div class="mag-open__toc">
+            <p class="mag-open__toc-label">Latest</p>
+            <ol>
+            <li><a class="mag-open__link" href="posts/20251116-inoran-3.html"><span class="mag-open__no">01</span><span class="mag-open__item">INORAN</span><span class="mag-open__meta">2025.11.16</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20250506-mirrorlior.html"><span class="mag-open__no">02</span><span class="mag-open__item">気宇壮大な映画プロジェクト</span><span class="mag-open__meta">2025.05.06</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20231213-yosuke-kubozuka-4.html"><span class="mag-open__no">03</span><span class="mag-open__item">YOSUKE KUBOZUKA</span><span class="mag-open__meta">2023.12.13</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20231209-mototaka-ikawa.html"><span class="mag-open__no">04</span><span class="mag-open__item">Mototaka Ikawa</span><span class="mag-open__meta">2023.12.09</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            </ol>
+          </div>
         </div>
       </div>
       <div class="list-head__bar">
         <ol class="breadcrumb"><li><a href="index.html">HOME</a></li><li>VIDEO</li></ol>
       </div>
+      <span id="list-top" class="list-top"></span>
     </div>
   </section>
   <section class="video-page" data-video aria-label="映像">
@@ -299,6 +313,9 @@
 <script src="../shared/js/slider.js"></script>
 <script src="../shared/js/media.js"></script>
 <script src="../shared/js/filter.js"></script>
+<script src="../shared/js/search.js"></script>
+<script src="../shared/js/load-more.js"></script>
+<script src="../shared/js/voice-player.js"></script>
 <script src="../shared/js/gallery.js"></script>
 <script src="../shared/js/carousel.js"></script>
 <script src="../shared/js/video-modal.js"></script>

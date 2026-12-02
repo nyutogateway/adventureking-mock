@@ -37,3 +37,17 @@
     apply('all');
   });
 })();
+
+/* 扉の目次（B案）：連載の名前を押すと、下の一覧をその連載で絞り込んでから、一覧まで下りる */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-filter-jump]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var key = b.getAttribute('data-filter-jump');
+      var tab = document.querySelector('[data-filter-group] [data-filter="' + key + '"]');
+      if (tab) tab.click();
+      var top = document.getElementById('list-top');
+      if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();

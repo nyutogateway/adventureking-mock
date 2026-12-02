@@ -153,3 +153,22 @@
   border-width: 1px 0;
   padding-inline: 0;
 }
+
+/* 写真がない話し手：名前の頭文字を細い線の丸に入れる */
+.chat__icon--initial {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-family: var(--font-ja);
+  font-size: 1.25rem;
+  color: var(--fg);
+}
+
+@media (min-width: 768px) {
+  .chat__icon--initial {
+    font-size: 1.5rem;
+  }
+}

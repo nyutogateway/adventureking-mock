@@ -79,7 +79,7 @@
 
   document.querySelectorAll(TARGETS.join(',')).forEach(function (el) {
     // 冒頭（ファーストビュー）の中のものは、読み込み時のアニメーションに任せる
-    if (el.closest('.hero, .cover-hero, .post-hero, .about-hero, .vg-hero, .mockbar')) return;
+    if (el.closest('.hero, .cover-hero, .post-hero, .about-hero, .vg-hero, .list-head--mag, .mockbar')) return;
     // 横スクロールの中のカードは、画面に入らないまま残ることがあるので対象外（スライダー全体で出す）
     if (el.parentElement && el.parentElement.closest('.slider__track, .marquee, .carousel, .pin__view, .voice-flow')) return;
     // 親がすでに対象なら二重にしない

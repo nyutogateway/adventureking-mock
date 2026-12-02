@@ -209,6 +209,7 @@ def rewrite_nav(s):
 
 
 CURRENT = {
+    'search.html': '../../index.html',
     'index.html': '../../index.html',
     'interview.html': '../../2026/08/16/kenji-sakaguchi/index.html',
     'article.html': '../../2023/12/25/星のや京都/index.html',
@@ -550,8 +551,10 @@ def parse_post(a):
 
 
 def chat_turn(t):
+    # 写真がない話し手は、名前の頭文字を丸の中に置く
     icon = (f'    <figure class="chat__icon"><img src="../../{t["icon"]}" alt="" loading="lazy"></figure>\n'
-            if t['icon'] else '')
+            if t['icon'] else
+            f'    <figure class="chat__icon chat__icon--initial" aria-hidden="true"><span>{esc((t["name"] or "?")[0])}</span></figure>\n')
     return (f'<div class="chat__turn chat__turn--{t["side"]}">\n'
             f'  <div class="chat__who">\n{icon}'
             f'    <p class="chat__name">{esc(t["name"] or "")}</p>\n'
@@ -567,8 +570,67 @@ def ttl(a):
     return urllib.parse.unquote(a['path'].split('/')[3])
 
 
+HOST_ICON = 'wp-content/uploads/2022/11/970266_646707235351218_1860651977_n.jpg'
+DASH = '−－-―—ー'
+
+
+def _ends_sentence(t):
+    return t.rstrip()[-1:] in '。！？!?」』）)'
+
+
+def to_dialogue(blocks):
+    """文字だけで書かれた対談（「瀬戸　〜」「那須川　〜」のように名前のあとに発言が続き、行ごとに段落が切れているもの）を、
+    会話の形（turn）に組み直す。「−〜」で始まる見出しは聞き手の質問にする。名前の行が4つ未満の記事はそのまま返す"""
+    alias = {}
+    for k, v in blocks:
+        if k == 'text':
+            m = re.match(r'^(\S{1,12}?)[（(]以下[：:]?\s*([^）)]+)[）)]\s*[　 ]', v)
+            if m:
+                alias[m.group(1)] = m.group(2).strip()
+                alias[m.group(2).strip()] = m.group(2).strip()
+    if not alias:
+        return blocks
+    names = sorted(alias, key=len, reverse=True)
+    pat = re.compile(r'^(' + '|'.join(map(re.escape, names)) + r')(?:[（(]以下[：:]?\s*[^）)]+[）)])?[　 ]+(.+)$', re.S)
+    if sum(1 for k, v in blocks if k == 'text' and pat.match(v)) < 4:
+        return blocks
+    def add(turn, text):
+        # 行ごとに切れている文はつなぐ。前の行が文の終わりなら、新しい段落にする
+        for ln in (x.strip() for x in text.split('\n')):
+            if not ln:
+                continue
+            if turn['text'] and turn['text'][-1] and not _ends_sentence(turn['text'][-1]):
+                turn['text'][-1] += ln
+            else:
+                turn['text'].append(ln)
+
+    out, cur = [], None
+    for k, v in blocks:
+        if k == 'heading' and v[:1] in DASH:
+            cur = {'side': 'host', 'icon': HOST_ICON, 'name': 'AK', 'text': [v.lstrip(DASH + ' 　')]}
+            out.append(('turn', cur))
+            continue
+        if k == 'heading' and cur and cur['side'] == 'host' and out and out[-1][1] is cur:
+            cur['text'][-1] += v          # 2行に分かれた質問の続き
+            continue
+        if k == 'text':
+            m = pat.match(v)
+            if m:
+                cur = {'side': 'guest', 'icon': None, 'name': alias[m.group(1)], 'text': []}
+                add(cur, m.group(2))
+                out.append(('turn', cur))
+                continue
+            if cur and cur['side'] == 'guest' and out and out[-1][1] is cur:
+                add(cur, v)
+                continue
+        cur = None
+        out.append((k, v))
+    return out
+
+
 def page_post(a, design):
     lead, credit, blocks = parse_post(a)
+    blocks = to_dialogue(blocks)
     photos = [v for k, v in blocks if k == 'photo']
     hero_img = a['img'] or (photos[0] if photos else 'wp-content/uploads/2026/08/PC.jpg')
     if photos and photos[0] == hero_img:
@@ -667,14 +729,57 @@ def build_posts(design, head, pre, post, label):
     print('wrote', design, f'posts/ x{n}')
 
 
-def list_opener(title, count, media, tabs='', filter_tabs=False):
+SECTION_NO = {'INTERVIEW': '01', 'TRAVEL': '02', 'COLUMN': '03', 'VIDEO': '04', 'COVER': '06'}
+
+
+def mag_opener(title, ja, count, img, contents, tabs_html):
+    """B案の一覧の扉：雑誌の特集の最初の見開き。
+    左のページは写真を裁ち落としで、右のページは紙面（柱・大きなページ名・日本語・この号の中身・ノンブル）"""
+    no = SECTION_NO.get(title, '')
+    def row(i, c):
+        # 記事は記事のページへ。連載（filter）は、下の一覧をその連載で絞り込んでから一覧まで下りる
+        inner = (f'<span class="mag-open__no">{i + 1:02d}</span><span class="mag-open__item">{esc(c["label"])}</span>'
+                 f'<span class="mag-open__meta">{esc(c.get("meta", ""))}</span>'
+                 f'<svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg>')
+        if c.get('filter'):
+            return f'            <li><button type="button" class="mag-open__link" data-filter-jump="{c["filter"]}">{inner}</button></li>'
+        return f'            <li><a class="mag-open__link" href="{c["href"]}">{inner}</a></li>'
+    rows = '\n'.join(row(i, c) for i, c in enumerate(contents[:4]))
+    toc = (f'          <div class="mag-open__toc">\n            <p class="mag-open__toc-label">Latest</p>\n'
+           f'            <ol>\n{rows}\n            </ol>\n          </div>\n') if rows else ''
+    return f'''
+  <section class="list-head list-head--mag">
+    <div class="container">
+      <div class="mag-open">
+        <figure class="mag-open__photo"><img src="{img}" alt=""></figure>
+        <div class="mag-open__page" style="--len: {len(title)}">
+          <p class="mag-open__run"><span>ADVENTURE KING</span><span>Section {no}</span></p>
+          <div class="mag-open__head">
+            <p class="mag-open__kicker">— Section {no}</p>
+            <h1 class="mag-open__title">{title}</h1>
+            <p class="mag-open__ja">{ja}</p>
+          </div>
+{toc}        </div>
+      </div>
+      <div class="list-head__bar">
+        <ol class="breadcrumb"><li><a href="index.html">HOME</a></li><li>{title}</li></ol>{tabs_html}
+      </div>
+      <span id="list-top" class="list-top"></span>
+    </div>
+  </section>'''
+
+
+def list_opener(title, count, media, tabs='', filter_tabs=False, contents=()):
     """一覧系のページの扉：写真とページ名、下にパンくずとタブ（filter_tabs なら、その場で絞り込むボタン）"""
     g = ' data-filter-group aria-label="絞り込み"' if filter_tabs else ''
     t = f'\n      <ul class="list-head__tabs"{g}>\n{tabs}\n      </ul>' if tabs else ''
     # ページ名の日本語と本数（B案の扉で、ページ名の横に添える。A案では出さない）
-    ja = {'INTERVIEW': 'インタビュー', 'TRAVEL': '旅', 'COLUMN': 'コラム', 'VIDEO': '映像', 'COVER': '表紙'}.get(title, '')
+    ja = {'INTERVIEW': 'インタビュー', 'TRAVEL': '旅', 'COLUMN': 'コラム', 'VIDEO': '映像', 'COVER': '表紙', 'SEARCH': '検索'}.get(title, '')
     bits = (f'<span class="list-head__ja">{ja}</span>' if ja else '') + (f'<span class="list-head__count">{count}</span>' if count else '')
     meta = f'\n          <p class="list-head__meta">{bits}</p>' if bits else ''
+    m = re.search(r'<img src="([^"]+)"', media or '')
+    if DESIGN == 'b' and m:
+        return mag_opener(title, ja, count, m.group(1), contents, t)
     return f'''
   <section class="list-head">
     <div class="container">
@@ -692,9 +797,9 @@ def list_opener(title, count, media, tabs='', filter_tabs=False):
 
 
 def page_list(design):
-    items = [a for a in arts if a['cat'] == 'INTERVIEW' and a['img']][:12]
+    items = [a for a in arts if a['cat'] == 'INTERVIEW' and a['img']]
     cards = [piece(a, pcls(design)) for a in items]
-    if design == 'b':
+    if False:  # 両案とも MORE STORIES で9本ずつ出す（load-more.js）
         more = ('<nav class="pagination" aria-label="ページ">\n'
                 '  <span class="pagination__item is-current" aria-current="page">1</span>\n'
                 '  <a class="pagination__item" href="list.html">2</a>\n'
@@ -704,14 +809,15 @@ def page_list(design):
                 f'  <a class="pagination__item pagination__item--next" href="list.html" aria-label="次のページ"><svg width="18" height="18" aria-hidden="true"><use href="#i-next"/></svg></a>\n'
                 '</nav>')
     else:
-        more = f'<button class="load-more" type="button">MORE STORIES{ARROW}</button>'
+        more = f'<button class="load-more" type="button" data-more>MORE STORIES{ARROW}</button>'
     head = list_opener('INTERVIEW', '63 Stories',
                        '<figure class="list-head__media"><img src="../../wp-content/uploads/2026/08/PC.jpg" alt=""></figure>',
-                       '        <li><a href="list.html" aria-current="page">ALL</a></li>\n        <li><a href="list.html">unlimited</a></li>')
+                       '        <li><a href="list.html" aria-current="page">ALL</a></li>\n        <li><a href="list.html">unlimited</a></li>',
+                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': a['date'].replace('-', '.')} for a in items[:4]])
     return head + f'''
   <section class="list-body">
     <div class="container">
-      <div class="rhythm">
+      <div class="rhythm" data-more-list>
 {chr(10).join(cards)}
       </div>
       {more}
@@ -1089,14 +1195,18 @@ def section_voice():
 
 
 def page_voice_guest(g):
-    """VOICE の出演者のページ：写真とプロフィール、声の全エピソード（聴くのは voices.adventureking.jp）、本誌に出た記事、ほかの出演者"""
+    """VOICE の出演者のページ：写真とプロフィール、声の全エピソード（押すとその場で聴ける）、本誌に出た記事、ほかの出演者"""
     def build_page(design):
         eps = '\n'.join(
-            f'            <li><a class="vg-ep" href="{VOICE_SITE}voice/{e["slug"]}/" target="_blank" rel="noopener">'
+            # 押すとその場で再生（voice-player.js）。もう一度押すと一時停止。下の線が聴いたところまで伸びる
+            f'            <li><button class="vg-ep" type="button" data-audio="{esc(e["audio"])}" aria-pressed="false" aria-label="{esc(e["title"])} を再生">'
+            f'<span class="vg-ep__icon" aria-hidden="true"><svg class="vg-ep__i-play" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>'
+            f'<svg class="vg-ep__i-pause" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>'
             f'<span class="vg-ep__no">{("#" + e["no"]) if e["no"] else "EP"}</span>'
             f'<span class="vg-ep__title">{esc(e["title"])}</span>'
             f'<time class="vg-ep__date" datetime="{e["date"]}">{e["date"].replace("-", ".")}</time>'
-            f'<span class="vg-ep__go">Listen<svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>'
+            f'<span class="vg-ep__time" data-audio-time>Listen</span>'
+            f'<span class="vg-ep__bar" aria-hidden="true"><span data-audio-bar></span></span></button></li>'
             for e in g['eps'])
         photos = '\n'.join(f'          <li><img src="{esc(u)}" alt="" loading="lazy"></li>' for u in g['photos'][1:])
         cards = '\n'.join(piece(a, pcls(design)) for a in g['arts'])
@@ -1217,7 +1327,7 @@ def section_connect():
   <section class="ed-section ed-section--connect" aria-label="SNS">
     <div class="container connect">
       <ul class="connect__sns">
-        <li><a href="https://www.instagram.com/adventurekingjp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="28" height="28" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.instagram.com/adventureking_jp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="28" height="28" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
         <li><a href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="28" height="28" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
         <li><a href="https://www.facebook.com/adventurekingjpn/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="28" height="28" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
         <li><a href="https://twitter.com/AdventureKingJP" target="_blank" rel="noopener" aria-label="X"><svg width="28" height="28" aria-hidden="true"><use href="#i-x"/></svg></a></li>
@@ -1824,7 +1934,8 @@ def page_video(design):
     first = vids[0]
     cards = '\n'.join(video_card(v, i == 0) for i, v in enumerate(vids))
     head = list_opener('VIDEO', '28 Films',
-                       '<figure class="list-head__media"><img src="../../wp-content/uploads/2020/03/20200303_eye.jpg" alt=""></figure>')
+                       '<figure class="list-head__media"><img src="../../wp-content/uploads/2020/03/20200303_eye.jpg" alt=""></figure>',
+                       contents=[{'label': v['title'], 'href': target(v['path']), 'meta': v['date'].replace('-', '.')} for v in vids[:4]])
     return head + f'''
   <section class="video-page" data-video aria-label="映像">
     <div class="container">
@@ -1894,10 +2005,55 @@ CATEGORY = {
 }
 
 
+_SEARCH_TEXT = {}
+
+
+def search_text(a):
+    """検索用に、本文の冒頭（リード・クレジット・話し手の名前・見出し・最初の1000字ほど）をまとめる。
+    タイトルが英語の記事も、日本語の名前（坂口、那須川など）で見つかるように"""
+    if a['path'] in _SEARCH_TEXT:
+        return _SEARCH_TEXT[a['path']]
+    try:
+        lead, credit, blocks = parse_post(a)
+    except Exception:
+        lead, credit, blocks = '', '', []
+    names = {v['name'] for k, v in blocks if k == 'turn' and v.get('name')}
+    heads = [v for k, v in blocks if k == 'heading']
+    body = ''.join(v for k, v in blocks if k == 'text')[:1000]
+    t = re.sub(r'\s+', ' ', ' '.join([lead, credit, ' '.join(names), ' '.join(heads), body]))
+    _SEARCH_TEXT[a['path']] = t
+    return t
+
+
+def page_search(design):
+    """検索結果のページ：全記事を並べておき、search.js が ?s= の言葉で絞り込む（タイトル・サブタイトル・カテゴリから探す）"""
+    items = [a for a in arts if a['img']]
+    cards = []
+    for a in items:
+        words = ' '.join(x for x in (ttl(a), a.get('sub') or '', a.get('cat') or '', label_of(a), search_text(a)) if x)
+        cards.append(piece(a, pcls(design), attrs=f' data-search="{esc(words.lower())}" hidden'))
+    head = list_opener('SEARCH', '', '')
+    return head + f'''
+  <section class="list-body search-page" data-search-scope>
+    <div class="container">
+      <form class="search-page__form" action="search.html" method="get" role="search">
+        <label class="visually-hidden" for="search-page-input">サイト内を検索</label>
+        <input id="search-page-input" type="search" name="s" placeholder="キーワードを入れる（例：坂口、Madrid）" autocomplete="off" data-search-input>
+        <button type="submit" aria-label="検索"><svg width="22" height="22" aria-hidden="true"><use href="#i-search"/></svg></button>
+      </form>
+      <p class="search-page__status" data-search-status aria-live="polite"></p>
+      <div class="rhythm" data-search-list>
+{chr(10).join(cards)}
+      </div>
+    </div>
+  </section>
+'''
+
+
 def page_category(kind):
     c = CATEGORY[kind]
     pool = [a for a in arts if a['cat'] in c['cats'] and a['img']]
-    items = pool[:18]
+    items = list(pool)  # 全記事を入れておき、MORE STORIES で9本ずつ出す（load-more.js）
     # どのタブにも記事が入るように、足りない分類の記事を新しい順に足す
     for k, _ in c['tabs']:
         if not any(c['key'](a)[0] == k for a in items):
@@ -1909,14 +2065,15 @@ def page_category(kind):
     tabs = '        <li><button type="button" data-filter="all" aria-pressed="true">ALL</button></li>\n' + '\n'.join(
         f'        <li><button type="button" data-filter="{k}" aria-pressed="false">{esc(n)}</button></li>' for k, n in c['tabs'])
     head = list_opener(c['title'], c['count'],
-                       f'<figure class="list-head__media"><img src="../../{c["img"]}" alt=""></figure>', tabs, filter_tabs=True)
+                       f'<figure class="list-head__media"><img src="../../{c["img"]}" alt=""></figure>', tabs, filter_tabs=True,
+                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': a['date'].replace('-', '.')} for a in pool[:4]])
     return head + f'''
   <section class="list-body">
     <div class="container">
-      <div class="rhythm" data-filter-list>
+      <div class="rhythm" data-filter-list data-more-list>
 {chr(10).join(cards)}
       </div>
-      <button class="load-more" type="button">MORE STORIES{ARROW}</button>
+      <button class="load-more" type="button" data-more>MORE STORIES{ARROW}</button>
     </div>
   </section>
 '''
@@ -1930,6 +2087,7 @@ PAGES = {
     'video.html': ('VIDEO（映像）', ['list.css', 'video.css'], page_video),
     'travel.html': ('TRAVEL（カテゴリ）', ['list.css'], lambda design: page_category('travel')),
     'column.html': ('COLUMN（カテゴリ）', ['list.css'], lambda design: page_category('column')),
+    'search.html': ('SEARCH', ['list.css'], page_search),
     'about.html': ('ABOUT US', ['page.css'], page_about),
     'backnumber.html': ('COVER（バックナンバー）', ['list.css', 'page.css'], page_backnumber),
 }

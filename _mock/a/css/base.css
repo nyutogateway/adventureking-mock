@@ -225,3 +225,15 @@ body.is-menu-open {
     padding-inline: var(--gutter);
   }
 }
+
+/* 絞り込みで隠したもの（filter.js が hidden を付ける）は、各カードの display 指定より優先して隠す */
+[data-filter-list] > [hidden] {
+  display: none !important;
+}
+
+/* MORE STORIES でまだ出していないカード（load-more.js）と、検索に合わない記事（search.js）は隠す */
+[data-more-list] > .is-over,
+[data-search-list] > [hidden],
+[data-more][hidden] {
+  display: none !important;
+}
