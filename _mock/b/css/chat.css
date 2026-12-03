@@ -1,5 +1,5 @@
 /* ==========================================================
-   B案 chat.css — 対談記事（A案と同じ形：吹き出しは使わず、話し手のアイコンと名前を左に置き、発言を並べる）
+   B案 chat.css — 対談記事（吹き出しは使わず、聞き手の写真と名前は左、話し手は右に置いて発言を並べる）
    ========================================================== */
 .chat {
   margin-top: 40px;
@@ -70,9 +70,30 @@
   color: var(--fg-muted);
 }
 
-/* 話し手 */
+/* 話し手：写真と名前を右に置き、聞き手（左）と振り分ける。発言は読みやすいよう左揃えのまま */
+.chat__turn--guest {
+  grid-template-columns: minmax(0, 1fr) 52px;
+}
+
+@media (min-width: 768px) {
+  .chat__turn--guest {
+    grid-template-columns: minmax(0, 1fr) 64px;
+  }
+}
+
+.chat__turn--guest .chat__who {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.chat__turn--guest .chat__bubble {
+  grid-column: 1;
+  grid-row: 1;
+}
+
 .chat__turn--guest .chat__name {
   color: var(--fg);
+  justify-self: end; /* 右端で長い名前が切れないよう、はみ出す分は左（発言との間）へ逃がす */
 }
 
 .chat__turn--guest .chat__bubble p {

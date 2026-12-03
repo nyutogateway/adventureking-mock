@@ -451,16 +451,7 @@ html.pt-in-go .site-footer {
   transition: opacity 0.7s var(--motion-ease) 0.1s, transform 0.9s var(--motion-ease) 0.1s;
 }
 
-/* ---------- 冒頭の雑誌：前の号が先に置かれ、最新号が少し傾いて下から立ち上がる。案内は順に出す ---------- */
-.has-motion .mag-hero__back {
-  transition: transform 1.3s var(--motion-ease) 0.1s, opacity 0.9s var(--motion-ease) 0.1s;
-}
-
-.has-motion:not(.is-loaded) .mag-hero__back {
-  opacity: 0;
-  transform: translateX(10%) rotate(0deg) scale(0.9);
-}
-
+/* ---------- 冒頭の雑誌：最新号が真っ直ぐ下から立ち上がる。案内は順に出す ---------- */
 .has-motion .mag-hero__cover {
   transition: transform 1.4s var(--motion-ease) 0.35s, opacity 0.9s var(--motion-ease) 0.35s;
 }
@@ -471,7 +462,7 @@ html.pt-in-go .site-footer {
 
 .has-motion:not(.is-loaded) .mag-hero__cover {
   opacity: 0;
-  transform: translateY(90px) rotate(-6deg) scale(0.94);
+  transform: translateY(90px) scale(0.94);
 }
 
 .has-motion .mag-hero__text > * {

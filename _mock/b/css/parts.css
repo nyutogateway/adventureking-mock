@@ -578,3 +578,48 @@
 body:not(.page-top) .container .ed-head {
   padding-inline: 0;
 }
+
+/* ---------- SP の Related：写真を小さく左に、文字を右に。3本を一覧で短く ---------- */
+@media (max-width: 767px) {
+  .related .rhythm {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--line);
+  }
+  .related .rhythm > .piece {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 16px;
+    align-items: center;
+    margin: 0;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--fg);
+  }
+  .related .rhythm .piece__media {
+    aspect-ratio: 1 / 1;
+    margin: 0;
+  }
+  .related .piece--overlay .piece__media::after { display: none; }
+  .related .piece--overlay .piece__cap {
+    position: static;
+    padding: 0;
+  }
+  .related .piece--overlay .piece__meta { color: var(--fg); margin-bottom: 6px; }
+  .related .piece--overlay .piece__title {
+    color: var(--fg);
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+  .related .piece--overlay .piece__sub {
+    color: var(--fg);
+    margin-top: 6px;
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

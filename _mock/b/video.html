@@ -7,6 +7,8 @@
 <meta name="robots" content="noindex, nofollow">
 <script src="../shared/js/fonts.js"></script>
 <script src="../shared/js/theme.js"></script>
+<script src="../shared/js/lang-en.js"></script>
+<script src="../shared/js/lang.js"></script>
 <script src="../shared/js/page-transition.js"></script>
 <link rel="stylesheet" href="../shared/css/reset.css">
 <link rel="stylesheet" href="css/base.css">
@@ -23,7 +25,6 @@
 <link rel="stylesheet" href="../shared/css/modal.css">
 <link rel="stylesheet" href="css/list.css">
 <link rel="stylesheet" href="css/video.css">
-<link rel="stylesheet" href="../shared/css/mockbar.css">
 </head>
 <body class="page-video">
 
@@ -59,6 +60,7 @@
       </ul>
     </nav>
     <div class="header-tools">
+      <button class="lang-toggle" type="button" data-lang-toggle data-lang="ja" aria-label="Switch to English"><span class="lang-toggle__opt" data-opt="ja">JP</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span class="lang-toggle__opt" data-opt="en">EN</span></button>
       <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
       <a class="header-sns" href="https://www.instagram.com/adventureking_jp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
       <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
@@ -122,10 +124,10 @@
           <div class="mag-open__toc">
             <p class="mag-open__toc-label">Latest</p>
             <ol>
-            <li><a class="mag-open__link" href="posts/20251116-inoran-3.html"><span class="mag-open__no">01</span><span class="mag-open__item">INORAN</span><span class="mag-open__meta">2025.11.16</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a class="mag-open__link" href="posts/20250506-mirrorlior.html"><span class="mag-open__no">02</span><span class="mag-open__item">気宇壮大な映画プロジェクト</span><span class="mag-open__meta">2025.05.06</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a class="mag-open__link" href="posts/20231213-yosuke-kubozuka-4.html"><span class="mag-open__no">03</span><span class="mag-open__item">YOSUKE KUBOZUKA</span><span class="mag-open__meta">2023.12.13</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a class="mag-open__link" href="posts/20231209-mototaka-ikawa.html"><span class="mag-open__no">04</span><span class="mag-open__item">Mototaka Ikawa</span><span class="mag-open__meta">2023.12.09</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20251116-inoran-3.html"><span class="mag-open__no">01</span><span class="mag-open__item">INORAN</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20250506-mirrorlior.html"><span class="mag-open__no">02</span><span class="mag-open__item">気宇壮大な映画プロジェクト</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20231213-yosuke-kubozuka-4.html"><span class="mag-open__no">03</span><span class="mag-open__item">YOSUKE KUBOZUKA</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="mag-open__link" href="posts/20231209-mototaka-ikawa.html"><span class="mag-open__no">04</span><span class="mag-open__item">Mototaka Ikawa</span><svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
             </ol>
           </div>
         </div>
@@ -147,7 +149,7 @@
           </button>
         </div>
         <div class="video-feature__text">
-          <p class="video-feature__meta" data-video-meta>Interview — 2025.11.16</p>
+          <p class="video-feature__meta" data-video-meta>Interview</p>
           <h2 class="video-feature__title" data-video-title>INORAN</h2>
           <p class="video-feature__sub" data-video-sub>Special Interview 「過去・今・未来」</p>
           <p class="video-feature__links"><a class="text-link" href="posts/20251116-inoran-3.html" data-video-link>記事を読む</a><a class="text-link" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener">YouTube</a></p>
@@ -161,105 +163,105 @@
       </div>
       <ul class="video-grid" data-filter-list>
         <li class="video-grid__item" data-cat="interview">
-          <button type="button" class="video-card" data-video-select data-yt="Zg4sXfF3gcg" data-title="INORAN" data-sub="Special Interview 「過去・今・未来」" data-meta="Interview — 2025.11.16" data-href="posts/20251116-inoran-3.html" aria-current="true">
+          <button type="button" class="video-card" data-video-select data-yt="Zg4sXfF3gcg" data-title="INORAN" data-sub="Special Interview 「過去・今・未来」" data-meta="Interview" data-href="posts/20251116-inoran-3.html" aria-current="true">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/Zg4sXfF3gcg/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Interview — 2025.11.16</span>
+            <span class="video-card__meta">Interview</span>
             <span class="video-card__title">INORAN</span>
             <span class="video-card__sub">Special Interview 「過去・今・未来」</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="interview">
-          <button type="button" class="video-card" data-video-select data-yt="CCp74zKkvyo" data-title="気宇壮大な映画プロジェクト" data-sub="MIRRORLIAR FILMS" data-meta="Interview — 2025.05.06" data-href="posts/20250506-mirrorlior.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="CCp74zKkvyo" data-title="気宇壮大な映画プロジェクト" data-sub="MIRRORLIAR FILMS" data-meta="Interview" data-href="posts/20250506-mirrorlior.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/CCp74zKkvyo/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Interview — 2025.05.06</span>
+            <span class="video-card__meta">Interview</span>
             <span class="video-card__title">気宇壮大な映画プロジェクト</span>
             <span class="video-card__sub">MIRRORLIAR FILMS</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="interview">
-          <button type="button" class="video-card" data-video-select data-yt="RFa5QH-o9qI" data-title="YOSUKE KUBOZUKA" data-sub="窪塚洋介 ―則天去私の羅針盤―" data-meta="Interview — 2023.12.13" data-href="posts/20231213-yosuke-kubozuka-4.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="RFa5QH-o9qI" data-title="YOSUKE KUBOZUKA" data-sub="窪塚洋介 ―則天去私の羅針盤―" data-meta="Interview" data-href="posts/20231213-yosuke-kubozuka-4.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/RFa5QH-o9qI/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Interview — 2023.12.13</span>
+            <span class="video-card__meta">Interview</span>
             <span class="video-card__title">YOSUKE KUBOZUKA</span>
             <span class="video-card__sub">窪塚洋介 ―則天去私の羅針盤―</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="interview">
-          <button type="button" class="video-card" data-video-select data-yt="RKuyfjvaW-0" data-title="Mototaka Ikawa" data-sub="井川意高 ―羽化登仙に生きる冒険野郎―" data-meta="Interview — 2023.12.09" data-href="posts/20231209-mototaka-ikawa.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="RKuyfjvaW-0" data-title="Mototaka Ikawa" data-sub="井川意高 ―羽化登仙に生きる冒険野郎―" data-meta="Interview" data-href="posts/20231209-mototaka-ikawa.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/RKuyfjvaW-0/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Interview — 2023.12.09</span>
+            <span class="video-card__meta">Interview</span>
             <span class="video-card__title">Mototaka Ikawa</span>
             <span class="video-card__sub">井川意高 ―羽化登仙に生きる冒険野郎―</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="travel">
-          <button type="button" class="video-card" data-video-select data-yt="LypihwCTXWE" data-title="Hidden Gems of Negros" data-sub="An Introduction to Filipino Food Culture" data-meta="Travel — 2023.04.16" data-href="posts/20230416-hidden-gems-of-negros.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="LypihwCTXWE" data-title="Hidden Gems of Negros" data-sub="An Introduction to Filipino Food Culture" data-meta="Travel" data-href="posts/20230416-hidden-gems-of-negros.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/LypihwCTXWE/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Travel — 2023.04.16</span>
+            <span class="video-card__meta">Travel</span>
             <span class="video-card__title">Hidden Gems of Negros</span>
             <span class="video-card__sub">An Introduction to Filipino Food Culture</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="travel">
-          <button type="button" class="video-card" data-video-select data-yt="ZlaPm0mgbRg" data-title="The best hideaway - Flower Island Resort" data-sub="地図にない楽園を求めて" data-meta="Travel — 2023.03.27" data-href="posts/20230327-flowerislandresort.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="ZlaPm0mgbRg" data-title="The best hideaway - Flower Island Resort" data-sub="地図にない楽園を求めて" data-meta="Travel" data-href="posts/20230327-flowerislandresort.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/ZlaPm0mgbRg/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Travel — 2023.03.27</span>
+            <span class="video-card__meta">Travel</span>
             <span class="video-card__title">The best hideaway - Flower Island Resort</span>
             <span class="video-card__sub">地図にない楽園を求めて</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="BS_X6_Zrc6Q" data-title="LIFE IS A JOURNEY #022" data-sub="Musician (M!LK)" data-meta="Column — 2020.07.03" data-href="posts/20200703-life-is-a-journey-22.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="BS_X6_Zrc6Q" data-title="LIFE IS A JOURNEY #022" data-sub="Musician (M!LK)" data-meta="Column" data-href="posts/20200703-life-is-a-journey-22.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/BS_X6_Zrc6Q/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.07.03</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #022</span>
             <span class="video-card__sub">Musician (M!LK)</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="Rtx58aBIxi0" data-title="LIFE IS A JOURNEY #021" data-sub="Musician (M!LK)" data-meta="Column — 2020.07.02" data-href="posts/20200702-life-is-a-journey-21.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="Rtx58aBIxi0" data-title="LIFE IS A JOURNEY #021" data-sub="Musician (M!LK)" data-meta="Column" data-href="posts/20200702-life-is-a-journey-21.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/Rtx58aBIxi0/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.07.02</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #021</span>
             <span class="video-card__sub">Musician (M!LK)</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="RJuKoSTkkAg" data-title="LIFE IS A JOURNEY #020" data-sub="Musician (M!LK)" data-meta="Column — 2020.07.01" data-href="posts/20200701-life-is-a-journey-020.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="RJuKoSTkkAg" data-title="LIFE IS A JOURNEY #020" data-sub="Musician (M!LK)" data-meta="Column" data-href="posts/20200701-life-is-a-journey-020.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/RJuKoSTkkAg/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.07.01</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #020</span>
             <span class="video-card__sub">Musician (M!LK)</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="zTFBJgnNgU4" data-title="LIFE IS A JOURNEY #019" data-sub="Actress/ Model" data-meta="Column — 2020.06.25" data-href="posts/20200625-life-is-a-journey-19.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="zTFBJgnNgU4" data-title="LIFE IS A JOURNEY #019" data-sub="Actress/ Model" data-meta="Column" data-href="posts/20200625-life-is-a-journey-19.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/zTFBJgnNgU4/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.06.25</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #019</span>
             <span class="video-card__sub">Actress/ Model</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="5GL9JoH4Sws" data-title="LIFE IS A JOURNEY #015" data-sub="Model/ TV personality" data-meta="Column — 2020.06.05" data-href="posts/20200605-life-is-a-journey-15.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="5GL9JoH4Sws" data-title="LIFE IS A JOURNEY #015" data-sub="Model/ TV personality" data-meta="Column" data-href="posts/20200605-life-is-a-journey-15.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/5GL9JoH4Sws/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.06.05</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #015</span>
             <span class="video-card__sub">Model/ TV personality</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="yC_j_dzkaVE" data-title="LIFE IS A JOURNEY #010" data-sub="Shogen" data-meta="Column — 2020.05.30" data-href="posts/20200530-life-is-a-journey-10.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="yC_j_dzkaVE" data-title="LIFE IS A JOURNEY #010" data-sub="Shogen" data-meta="Column" data-href="posts/20200530-life-is-a-journey-10.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/yC_j_dzkaVE/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.05.30</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #010</span>
             <span class="video-card__sub">Shogen</span>
           </button>
         </li>
         <li class="video-grid__item" data-cat="column">
-          <button type="button" class="video-card" data-video-select data-yt="phaJXp_zMYM" data-title="LIFE IS A JOURNEY #005" data-sub="Yuya Yagira" data-meta="Column — 2020.05.16" data-href="posts/20200516-life-is-a-journey-5.html" aria-current="false">
+          <button type="button" class="video-card" data-video-select data-yt="phaJXp_zMYM" data-title="LIFE IS A JOURNEY #005" data-sub="Yuya Yagira" data-meta="Column" data-href="posts/20200516-life-is-a-journey-5.html" aria-current="false">
             <span class="video-card__media"><img src="https://i.ytimg.com/vi/phaJXp_zMYM/hqdefault.jpg" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>
-            <span class="video-card__meta">Column — 2020.05.16</span>
+            <span class="video-card__meta">Column</span>
             <span class="video-card__title">LIFE IS A JOURNEY #005</span>
             <span class="video-card__sub">Yuya Yagira</span>
           </button>
@@ -301,13 +303,6 @@
   </div>
   <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
 </footer>
-
-<nav class="mockbar" aria-label="デザイン案の切り替え">
-  <a class="mockbar__label" href="../index.html">MOCK</a>
-  <a href="../a/video.html">A案</a>
-  <a href="../b/video.html" aria-current="page">B案</a>
-  <a href="../../category/video/index.html">現行</a>
-</nav>
 
 <script src="../shared/js/nav.js"></script>
 <script src="../shared/js/slider.js"></script>

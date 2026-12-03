@@ -587,3 +587,167 @@
   margin-inline: auto;
   object-fit: contain;
 }
+
+/* 英語表示で、訳していない記事の頭に出す一言（lang.js） */
+.lang-notice {
+  margin-bottom: 2em;
+  padding: 12px 16px;
+  border: 1px solid var(--line, currentColor);
+  font-family: var(--font-en);
+  font-size: 0.875rem;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  opacity: 0.8;
+}
+
+/* ---------- 最新号の購入バナー（すべての記事の下。build.py の ISSUE で中身を変える） ---------- */
+.buy-banner {
+  margin-top: clamp(56px, 7vw, 96px);
+  padding-block: clamp(32px, 4vw, 56px);
+  border-block: 1px solid var(--fg);
+}
+
+.buy-banner__inner {
+  display: grid;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  max-width: 960px;
+}
+
+@media (min-width: 640px) {
+  .buy-banner__inner {
+    grid-template-columns: minmax(140px, 220px) minmax(0, 1fr);
+  }
+}
+
+.buy-banner__cover {
+  width: min(220px, 60%);
+  margin-inline: auto;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.18);
+  transition: transform 0.5s var(--ease);
+}
+
+@media (min-width: 640px) {
+  .buy-banner__cover {
+    width: 100%;
+  }
+}
+
+.buy-banner__cover:hover {
+  transform: translateY(-4px);
+}
+
+.buy-banner__text {
+  display: grid;
+  gap: 8px;
+}
+
+.buy-banner__label {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-ja);
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+}
+
+.buy-banner__en {
+  font-family: var(--font-en);
+  font-size: 1.25rem;
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+.buy-banner__title {
+  font-family: var(--font-en);
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.buy-banner__sub {
+  font-family: var(--font-ja);
+  font-size: 0.9375rem;
+  letter-spacing: 0.08em;
+}
+
+.buy-banner__note {
+  font-family: var(--font-ja);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  color: var(--fg-muted);
+}
+
+.buy-banner__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.buy-banner__btn {
+  display: inline-block;
+  min-width: 160px;
+  padding: 13px 24px;
+  border: 1px solid var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+  font-family: var(--font-ja);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-align: center;
+  transition: background-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+
+.buy-banner__btn:hover {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.buy-banner__btn--line {
+  background: transparent;
+  color: var(--fg);
+  font-family: var(--font-en);
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+.buy-banner__btn--line:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+/* 前後の記事：写真つき（PREV は写真が左、NEXT は右） */
+.pager__item {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+}
+.pager__item--next { grid-template-columns: minmax(0, 1fr) 96px; }
+.pager__item--next .pager__media { order: 2; }
+.pager__item:not(:has(.pager__media)) { grid-template-columns: minmax(0, 1fr); }
+.pager__text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.pager__media { margin: 0; aspect-ratio: 1 / 1; overflow: hidden; }
+.pager__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.pager__item:hover { opacity: 1; }
+.pager__item:hover .pager__media img { transform: scale(1.06); }
+.pager__item:hover .pager__title { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 768px) {
+  .pager__item { grid-template-columns: 128px minmax(0, 1fr); gap: 24px; padding: 20px; }
+  .pager__item--next { grid-template-columns: minmax(0, 1fr) 128px; }
+}
+@media (max-width: 767px) {
+  .pager__item, .pager__item--next { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 12px; }
+  .pager__item--next .pager__media { order: 0; }
+  .pager__media { aspect-ratio: 3 / 2; }
+}

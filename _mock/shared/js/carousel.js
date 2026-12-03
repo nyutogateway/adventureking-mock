@@ -1,5 +1,5 @@
 /* ==========================================================
-   carousel.js — 横に並べたサムネイルのスライダー（トップの VIDEO）
+   carousel.js — 横に並べたサムネイルのスライダー（トップの VIDEO・BACK NUMBER）
    ・左右の矢印で1枚ずつ送る
    ・端まで行ったら、反対側の端へ戻る（現行サイトの slick の infinite と同じ考え方）
    ・指やトラックパッドでの横スクロールにも対応（scroll-snap）
@@ -13,8 +13,12 @@
     var track = root.querySelector('[data-carousel-track]') || root.querySelector('.carousel__track');
     if (!track) return;
 
+    // data-carousel-step="page" なら、見えている幅の8割ずつ送る（トップの BACK NUMBER）
+    var byPage = root.getAttribute('data-carousel-step') === 'page';
+
     function step() {
-      var item = track.firstElementChild;
+      if (byPage) return track.clientWidth * 0.8;
+      var item = track.querySelector('li');
       if (!item) return track.clientWidth;
       var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       return item.getBoundingClientRect().width + gap;

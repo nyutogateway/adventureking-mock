@@ -117,7 +117,7 @@
 }
 
 .vg-ep:hover {
-  background: var(--bg-tint);
+  background: transparent;
 }
 
 .vg-ep__no {
@@ -446,7 +446,7 @@
 button.vg-ep {
   position: relative;
   width: 100%;
-  grid-template-columns: 40px 3.2em minmax(0, 1fr) auto 7.5em;
+  grid-template-columns: 40px 3.2em minmax(0, 1fr) 7.5em; /* 日付は出さない */
   border: 0;
   border-bottom: 1px solid var(--line);
   background: none;

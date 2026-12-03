@@ -145,6 +145,7 @@
 
 .drawer__inner {
   padding-block: 40px 64px;
+  padding-inline: var(--gutter); /* 左右に余白 */
 }
 
 .drawer__search {
@@ -234,6 +235,37 @@
 
 .theme-toggle:hover {
   opacity: 0.7;
+}
+
+/* 日本語と英語の切り替え（JP / EN）。今の言語だけ濃く出す */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  padding-inline: 8px;
+  font-family: var(--font-en);
+  font-size: 0.875rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
+.lang-toggle__opt {
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.lang-toggle:hover .lang-toggle__opt {
+  opacity: 0.7;
+}
+
+.lang-toggle[data-lang="ja"] [data-opt="ja"],
+.lang-toggle[data-lang="en"] [data-opt="en"] {
+  opacity: 1;
+}
+
+.lang-toggle__sep {
+  opacity: 0.4;
 }
 
 /* 半分塗りの丸。切り替えると半回転する */

@@ -28,6 +28,11 @@
   var link = dialog.querySelector('.video-modal__link');
 
   function open(button) {
+    // ファイルを直接開いたとき（file://）は YouTube が埋め込みを断る（エラー153）ので、YouTube を新しいタブで開く
+    if (location.protocol === 'file:') {
+      window.open('https://www.youtube.com/watch?v=' + encodeURIComponent(button.dataset.yt), '_blank', 'noopener');
+      return;
+    }
     var iframe = document.createElement('iframe');
     iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(button.dataset.yt) + '?autoplay=1&rel=0';
     iframe.title = button.dataset.title || 'YouTube';

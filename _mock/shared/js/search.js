@@ -35,16 +35,24 @@
         shown++;
       }
     });
+    var en = document.documentElement.lang === 'en';
     if (!words.length) {
-      status.textContent = 'キーワードを入れて検索してください。';
+      status.textContent = en ? 'Enter a keyword to search.' : 'キーワードを入れて検索してください。';
     } else if (shown) {
-      status.innerHTML = '「<strong></strong>」の記事　<span>' + shown + '件</span>';
+      status.innerHTML = en
+        ? '<span>' + shown + (shown === 1 ? ' story' : ' stories') + '</span> for “<strong></strong>”'
+        : '「<strong></strong>」の記事　<span>' + shown + '件</span>';
       status.querySelector('strong').textContent = q.trim();
     } else {
-      status.innerHTML = '「<strong></strong>」に合う記事は見つかりませんでした。別の言葉で探してみてください。';
+      status.innerHTML = en
+        ? 'No stories found for “<strong></strong>”. Try another word.'
+        : '「<strong></strong>」に合う記事は見つかりませんでした。別の言葉で探してみてください。';
       status.querySelector('strong').textContent = q.trim();
     }
   }
+
+  // 言語を切り替えたら、結果の一文を出し直す（lang.js）
+  document.addEventListener('ak:langchange', function () { run(input.value); });
 
   var q = new URLSearchParams(location.search).get('s') || '';
   input.value = q;

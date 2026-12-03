@@ -80,10 +80,6 @@ body {
   color: #a9a49b;
 }
 
-.portal__card--current {
-  opacity: 0.75;
-}
-
 /* ページ別の表 */
 .portal__subtitle {
   margin-top: 72px;

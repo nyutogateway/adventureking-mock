@@ -1,5 +1,5 @@
 """モックの全ページを生成する。
-a/index.html・b/index.html（手書き）からヘッダー・フッターを取り出し、
+b/index.html（手書き）からヘッダー・フッターを取り出し、
 各テンプレート（記事・対談・一覧・ABOUT・バックナンバー）のページを作る。
 """
 import html
@@ -208,29 +208,14 @@ def rewrite_nav(s):
     return s
 
 
-CURRENT = {
-    'search.html': '../../index.html',
-    'index.html': '../../index.html',
-    'interview.html': '../../2026/08/16/kenji-sakaguchi/index.html',
-    'article.html': '../../2023/12/25/星のや京都/index.html',
-    'list.html': '../../category/interview/index.html',
-    'video.html': '../../category/video/index.html',
-    'travel.html': '../../category/travel/index.html',
-    'column.html': '../../category/column/index.html',
-    'about.html': '../../about-us/index.html',
-    'backnumber.html': '../../2019/07/01/cover-gallery/index.html',
-}
+MOCKBAR = re.compile(r'\n*<nav class="mockbar".*?</nav>\n*', re.S)
+MOCKBAR_CSS = '<link rel="stylesheet" href="../shared/css/mockbar.css">\n'
+CSS_ANCHOR = '<link rel="stylesheet" href="../shared/css/modal.css">\n'
 
 
-def mockbar(design, page):
-    cur_a = ' aria-current="page"' if design == 'a' else ''
-    cur_b = ' aria-current="page"' if design == 'b' else ''
-    return (f'<nav class="mockbar" aria-label="デザイン案の切り替え">\n'
-            f'  <a class="mockbar__label" href="../index.html">MOCK</a>\n'
-            f'  <a href="../a/{page}"{cur_a}>A案</a>\n'
-            f'  <a href="../b/{page}"{cur_b}>B案</a>\n'
-            f'  <a href="{CURRENT[page]}">現行</a>\n'
-            f'</nav>')
+def drop_mockbar(s):
+    """A案・B案・現行の切り替えバーを外す（B案に決まったので不要）"""
+    return MOCKBAR.sub('\n\n', s)
 
 
 # ------------------------------------------------------------------
@@ -261,14 +246,12 @@ def share(url):
 
 def post_hero(img, cat, title, sub, date, img_cls=''):
     ic = f' class="{img_cls}"' if img_cls else ''
-    d = date.replace('-', '.')
     return (f'<header class="post-hero">\n'
             f'  <figure class="post-hero__media"><img{ic} src="../../{img}" alt=""></figure>\n'
             f'  <div class="post-hero__text">\n'
             f'    <p class="post-hero__cat">{esc(cat)}</p>\n'
             f'    <h1 class="post-hero__title">{esc(title)}</h1>\n'
             f'    <p class="post-hero__sub">{esc(sub)}</p>\n'
-            f'    <p class="post-hero__date"><time datetime="{date}">{d}</time></p>\n'
             f'  </div>\n'
             f'</header>')
 
@@ -277,14 +260,59 @@ def pager(prev, nxt, back_label, back_href='list.html'):
     def one(a, dir_label, cls):
         if not a:
             return f'<span class="pager__item {cls} is-empty"></span>'
-        return (f'<a class="pager__item {cls}" href="{target(a["path"])}">'
-                f'<span class="pager__dir">{dir_label}</span>'
-                f'<span class="pager__title">{esc(ttl(a))}</span></a>')
+        img = (f'<figure class="pager__media"><img src="../../{a["img"]}" alt="" loading="lazy"></figure>'
+               if a.get('img') else '')
+        return (f'<a class="pager__item {cls}" href="{target(a["path"])}">{img}'
+                f'<span class="pager__text"><span class="pager__dir">{dir_label}</span>'
+                f'<span class="pager__title">{esc(ttl(a))}</span></span></a>')
     return ('<nav class="pager" aria-label="前後の記事">\n'
             f'  {one(prev, "PREV", "pager__item--prev")}\n'
             f'  <a class="pager__back" href="{back_href}">{back_label}</a>\n'
             f'  {one(nxt, "NEXT", "pager__item--next")}\n'
             '</nav>')
+
+
+# 最新号の購入バナー（すべての記事の下に同じものを置く）
+# ・号が変わったら、ここだけ直す。buy の URL は購入先が決まったら差し替える（今は仮）
+ISSUE = {
+    'name': 'Kenji Sakaguchi',
+    'catch': '知行合一な冒険野郎',
+    'cover': 'wp-content/uploads/2026/08/PC.jpg',
+    'story': 'interview.html',
+    'buy': 'https://akbooks.base.shop/items/152731247',  # 公式オンラインストア（BASE）の最新号 ISSUE 107 のページ
+    'shop': 'https://akbooks.base.shop/',  # 公式オンラインストア（AKBOOKS）
+    'amazon': 'https://www.amazon.co.jp/stores/ADVENTURE-KING%E7%B7%A8%E9%9B%86%E9%83%A8/author/B0GYBGVYB2/allbooks',  # Amazon の編集部ストア
+}
+# オンラインストアで買える号（新しい順）。表紙は shared/img/store/<商品番号>.jpg
+STORE_ISSUES = [
+    ('152731247', 'ISSUE 107', 'Summer 2026', ''),
+    ('151260891', 'ISSUE 106', 'Summer', ''),
+    ('151260771', '2025 Spring', '', ''),
+    ('151260597', 'ISSUE 104', 'Autumn / Winter 2024', ''),
+    ('151260296', 'ISSUE 103', 'Summer 2024', ''),
+    ('151260207', 'ISSUE 102', 'Spring 2024', ''),
+    ('151260131', 'ISSUE 101', 'Winter 2023', ''),
+]
+BUY_ATTR = ' target="_blank" rel="noopener"'  # 購入先は別のタブで開く
+
+
+def buy_banner():
+    i = ISSUE
+    return f'''<aside class="buy-banner" aria-labelledby="buy-banner-title">
+    <div class="buy-banner__inner container">
+      <a class="buy-banner__cover issue-cover" href="{i["story"]}">
+        <img class="issue-cover__photo" src="../../{i["cover"]}" alt="最新号の表紙" loading="lazy">
+        <img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">
+      </a>
+      <div class="buy-banner__text">
+        <p class="buy-banner__label"><span class="buy-banner__en">Now on Sale</span><span>最新号 発売中</span></p>
+        <h2 class="buy-banner__title" id="buy-banner-title">{esc(i["name"])}</h2>
+        <p class="buy-banner__sub">{esc(i["catch"])}</p>
+        <p class="buy-banner__note">全国の書店にて発売中</p>
+        <p class="buy-banner__links"><a class="buy-banner__btn" href="{i["buy"]}"{BUY_ATTR}>Buy Now</a><a class="buy-banner__btn buy-banner__btn--line" href="{i["story"]}">Cover Story</a></p>
+      </div>
+    </div>
+  </aside>'''
 
 
 def related(items, title_ja, cls_grid):
@@ -298,9 +326,7 @@ def related(items, title_ja, cls_grid):
 
 
 def side(design):
-    """B案の記事ページのサイドバー"""
-    if design != 'b':
-        return ''
+    """記事ページのサイドバー"""
     latest = [a for a in arts if a['img']][:4]
     rows = '\n'.join(
         f'<li><a class="row row--small" href="{target(a["path"])}"><figure class="row__media"><img src="../../{a["img"]}" alt="" loading="lazy"></figure>'
@@ -382,6 +408,7 @@ def page_interview(design):
       {side(design)}
     </div>
   </article>
+  {buy_banner()}
   {related(rel, 'あわせて読みたい', 'rhythm')}
 '''
 
@@ -466,6 +493,7 @@ def page_article(design):
       </div>
     </section>
   </article>
+  {buy_banner()}
   {related(rel, 'あわせて読みたい', 'rhythm')}
 '''
 
@@ -688,6 +716,7 @@ def page_post(a, design):
       {side(design)}
     </div>
   </article>
+  {buy_banner()}
   {related(rel, 'あわせて読みたい', 'rhythm')}
 '''
 
@@ -705,7 +734,7 @@ def build_posts(design, head, pre, post, label):
         if f.endswith('.html'):
             os.remove(os.path.join(d, f))
     links = '<link rel="stylesheet" href="css/article.css">\n<link rel="stylesheet" href="css/chat.css">\n'
-    h0 = head.replace('<link rel="stylesheet" href="../shared/css/mockbar.css">', links + '<link rel="stylesheet" href="../shared/css/mockbar.css">')
+    h0 = head.replace(CSS_ANCHOR, CSS_ANCHOR + links)
     p0 = pre.replace('<body>', '<body class="page-article">', 1)
     n = 0
     for a in arts:
@@ -714,16 +743,7 @@ def build_posts(design, head, pre, post, label):
             continue
         title = ttl(a)
         h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | {label} | ADVENTURE KING デザインモック</title>', h0)
-        ca = ' aria-current="page"' if design == 'a' else ''
-        cb = ' aria-current="page"' if design == 'b' else ''
-        bar = (f'<nav class="mockbar" aria-label="デザイン案の切り替え">\n'
-               f'  <a class="mockbar__label" href="../index.html">MOCK</a>\n'
-               f'  <a href="../a/posts/{POSTNAME[path]}"{ca}>A案</a>\n'
-               f'  <a href="../b/posts/{POSTNAME[path]}"{cb}>B案</a>\n'
-               f'  <a href="../../{a["path"]}">現行</a>\n'
-               f'</nav>')
-        out = (h + p0 + '<main>\n' + page_post(a, design) + '\n</main>' +
-               re.sub(r'<nav class="mockbar".*?</nav>', bar, post, flags=re.S))
+        out = h + p0 + '<main>\n' + page_post(a, design) + '\n</main>' + post
         open(os.path.join(d, POSTNAME[path]), 'w', encoding='utf-8').write(rebase(optimize_html(out)))
         n += 1
     print('wrote', design, f'posts/ x{n}')
@@ -738,8 +758,8 @@ def mag_opener(title, ja, count, img, contents, tabs_html):
     no = SECTION_NO.get(title, '')
     def row(i, c):
         # 記事は記事のページへ。連載（filter）は、下の一覧をその連載で絞り込んでから一覧まで下りる
-        inner = (f'<span class="mag-open__no">{i + 1:02d}</span><span class="mag-open__item">{esc(c["label"])}</span>'
-                 f'<span class="mag-open__meta">{esc(c.get("meta", ""))}</span>'
+        inner = (f'<span class="mag-open__no">{i + 1:02d}</span><span class="mag-open__item">{esc(c["label"])}</span>' +
+                 (f'<span class="mag-open__meta">{esc(c["meta"])}</span>' if c.get("meta") else '') +
                  f'<svg class="mag-open__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg>')
         if c.get('filter'):
             return f'            <li><button type="button" class="mag-open__link" data-filter-jump="{c["filter"]}">{inner}</button></li>'
@@ -773,7 +793,7 @@ def list_opener(title, count, media, tabs='', filter_tabs=False, contents=()):
     """一覧系のページの扉：写真とページ名、下にパンくずとタブ（filter_tabs なら、その場で絞り込むボタン）"""
     g = ' data-filter-group aria-label="絞り込み"' if filter_tabs else ''
     t = f'\n      <ul class="list-head__tabs"{g}>\n{tabs}\n      </ul>' if tabs else ''
-    # ページ名の日本語と本数（B案の扉で、ページ名の横に添える。A案では出さない）
+    # ページ名の日本語と本数（扉で、ページ名の横に添える）
     ja = {'INTERVIEW': 'インタビュー', 'TRAVEL': '旅', 'COLUMN': 'コラム', 'VIDEO': '映像', 'COVER': '表紙', 'SEARCH': '検索'}.get(title, '')
     bits = (f'<span class="list-head__ja">{ja}</span>' if ja else '') + (f'<span class="list-head__count">{count}</span>' if count else '')
     meta = f'\n          <p class="list-head__meta">{bits}</p>' if bits else ''
@@ -813,7 +833,7 @@ def page_list(design):
     head = list_opener('INTERVIEW', '63 Stories',
                        '<figure class="list-head__media"><img src="../../wp-content/uploads/2026/08/PC.jpg" alt=""></figure>',
                        '        <li><a href="list.html" aria-current="page">ALL</a></li>\n        <li><a href="list.html">unlimited</a></li>',
-                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': a['date'].replace('-', '.')} for a in items[:4]])
+                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': ''} for a in items[:4]])
     return head + f'''
   <section class="list-body">
     <div class="container">
@@ -923,14 +943,34 @@ def page_about(design):
 def page_backnumber(design):
     blocks = []
     for year, files in covers():
-        lis = '\n'.join(f'<li><a class="cover-item" href="backnumber.html"><img src="../../{f}" alt="{year}年の表紙" loading="lazy" width="212" height="300"></a></li>' for f in files)
+        lis = '\n'.join(f'<li><span class="cover-item"><img src="../../{f}" alt="{year}年の表紙" loading="lazy" width="212" height="300"></span></li>' for f in files)
         blocks.append(f'<section class="bn-year"><h2 class="bn-year__title">{year}</h2><ul class="bn-grid">\n{lis}\n</ul></section>')
     total = sum(len(f) for _, f in covers())
     strip = ''.join(f'<li><img src="../../{f}" alt="" width="212" height="300"></li>' for f in [x for _, fs in covers() for x in fs][:12])
     head = list_opener('COVER', '', '')  # 表紙は下の一覧で見せるので、扉は文字だけ
+    store = '\n'.join(
+        f'<li><a class="store-item" href="https://akbooks.base.shop/items/{no}"{BUY_ATTR}>'
+        + (f'<span class="store-item__cover store-item__cover--double">'
+           f'<span class="store-item__sheet issue-cover"><img class="issue-cover__photo" src="../../{ISSUE["cover"]}" alt="{issue} の表紙（{ISSUE["name"]}）" loading="lazy">'
+           f'<img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">'
+           f'<span class="issue-cover__name">{esc(ISSUE["name"])}</span></span>'
+           f'<span class="store-item__sheet"><img src="../shared/img/store/{no}.jpg" alt="{issue} のもう1つの表紙" loading="lazy" width="640" height="903"></span></span>'
+           if no == ISSUE['buy'].rsplit('/', 1)[-1] else
+           f'<span class="store-item__cover"><img src="../shared/img/store/{no}.jpg" alt="{issue} の表紙" loading="lazy" width="640" height="903"></span>')
+        + f'<span class="store-item__no">{issue}</span><span class="store-item__season">{season}</span>'
+        + ('<span class="store-item__name">Double Cover</span>' if no == ISSUE['buy'].rsplit('/', 1)[-1] else '')
+        + (f'<span class="store-item__name">{name}</span>' if name else '')
+        + '<span class="store-item__buy">Buy Now</span></a></li>'
+        for no, issue, season, name in STORE_ISSUES)
     return head + f'''
   <section class="list-body">
     <div class="container">
+      <section class="bn-store" aria-labelledby="bn-store-title">
+        <div class="bn-buy"><h2 class="bn-buy__title" id="bn-store-title"><span class="bn-buy__en">On Sale</span><span>オンラインストアで買える号</span></h2><p class="bn-buy__links"><a class="bn-buy__link bn-buy__link--line" href="{ISSUE['amazon']}"{BUY_ATTR}>Amazon</a><a class="bn-buy__link" href="{ISSUE['shop']}"{BUY_ATTR}>Online Store<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
+        <ul class="bn-grid bn-grid--store">
+{store}
+        </ul>
+      </section>
 {chr(10).join(blocks)}
     </div>
   </section>
@@ -964,7 +1004,7 @@ def piece(a, cls='piece', title=None, sub=None, label=None, img=None, img_cls=''
     t = title or ttl(a)
     s = a['sub'].splitlines()[0] if sub is None and a.get('sub') else (sub or '')
     ic = f' class="{img_cls}"' if img_cls else ''
-    d = f'<time datetime="{a["date"]}">{a["date"].replace("-", ".")}</time>' if date else ''
+    d = ''  # 日付は出さない（古い記事が古く見えないように）
     sub_html = f'<p class="piece__sub">{esc(s)}</p>' if s else ''
     return (f'<a class="{cls}" href="{target(a["path"])}"{attrs}>\n'
             f'  <figure class="piece__media"><img{ic} src="../../{img or a["img"]}" alt="" loading="lazy"></figure>\n'
@@ -984,113 +1024,9 @@ def index_item(no, href, name, catch, img, series=None):
             f'</a></li>')
 
 
-SPREADS = [
-    ('2025/11/18/megumi/index.html', 'Interview', 'MEGUMI', '進取果敢な女侍', 'obj-48'),
-    ('2025/11/16/inoran-3/index.html', 'Special Interview', 'INORAN', '過去・今・未来', 'obj-60'),
-    ('2023/12/13/yosuke-kubozuka-4/index.html', 'Winter 2023 — Cover Story', 'Yosuke Kubozuka', '則天去私の羅針盤', 'obj-8'),
-]
-MORE_PEOPLE = [
-    ('2025/08/28/mariya-nishiuchi/index.html', 'Mariya Nishiuchi', '明鏡止水な女神'),
-    ('2025/06/16/tenshin-nasukawa-x-katsuyuki-seto/index.html', 'Tenshin Nasukawa × Katsuyuki Seto', '明鏡止水な冒険野郎'),
-    ('2025/03/22/verbal-2/index.html', 'VERBAL', '有智高才な冒険野郎'),
-    ('2023/12/09/mototaka-ikawa/index.html', 'Mototaka Ikawa', '羽化登仙に生きる冒険野郎'),
-    ('2025/11/18/edouardcossy/index.html', 'Edouard Cossy', 'Laurent-Perrier Grand Siècle'),
-]
-SERIES = [
-    ('2020/06/24/life-is-a-journey-18/index.html', 'Life is a Journey', '#018 TERU (GLAY)', '旅は人生、人生は旅'),
-    ('2019/10/29/sakigake-otokotabi-ex/index.html', '魁!!!男旅', '番外編 Tokyo Night Cruising', 'ギンギンに旅する大人たち'),
-    ('2019/07/26/man-in-the-mirror-2/index.html', 'Man in the Mirror', 'Vol.1 Kaito Yoshimura', '鏡の中の自分と向き合う'),
-    ('2019/08/06/kings-phisique-2/index.html', "King's Physique", 'Ethan Schellin', '鍛えた身体で、冒険へ'),
-]
-
-
 def pcls(design, extra=''):
     """両案とも写真の上に文字（ADVENTURE KING らしさ）"""
     return 'piece rhythm__item piece--overlay' + (' ' + extra if extra else '')
-
-
-def section_latest(design):
-    latest = [a for a in arts if a['img'] and 'kenji-sakaguchi' not in a['path']][:6]
-    if design == 'a':
-        body = '<div class="rhythm">\n' + '\n'.join(piece(a, pcls(design)) for a in latest) + '\n</div>'
-    else:
-        rows = []
-        for i, a in enumerate(latest, 1):
-            rows.append(
-                f'<li><a class="contents__item" href="{target(a["path"])}">'
-                f'<span class="contents__thumb"><img src="../../{a["img"]}" alt="" loading="lazy"></span>'
-                f'<span class="contents__text"><span class="contents__meta">{esc(label_of(a))}　{a["date"].replace("-", ".")}</span>'
-                f'<span class="contents__title">{esc(ttl(a))}</span>'
-                f'<span class="contents__sub">{esc((a["sub"] or "").splitlines()[0] if a["sub"] else "")}</span></span>'
-                f'</a></li>')
-        body = '<ol class="contents">\n' + '\n'.join(rows) + '\n</ol>'
-    return f'''
-  <section class="ed-section ed-section--latest" id="latest" aria-labelledby="latest-title">
-    <div class="container">
-      {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
-      {body}
-    </div>
-  </section>'''
-
-
-def section_interview(design):
-    people = '\n'.join(
-        piece(a_of(path), pcls(design, 'piece--person'), title=name, sub='', label=issue, img_cls=ic, date=False, catch=catch)
-        for path, issue, name, catch, ic in SPREADS)
-    more = '\n'.join(index_item(f'{i:02d}', target(p), n, c, a_of(p)['img']) for i, (p, n, c) in enumerate(MORE_PEOPLE, 4))
-    return f'''
-  <section class="ed-section ed-section--interview" id="interview" aria-labelledby="interview-title">
-    <div class="container">
-      {ed_head('02', 'Interview', 'インタビュー', 'list.html', mod='ed-head--rail', hid='interview-title')}
-      <div class="rhythm">
-{people}
-      </div>
-      <ol class="index-list">
-{more}
-      </ol>
-    </div>
-  </section>'''
-
-
-def section_travel(design):
-    f = a_of('2025/11/18/laurent-perrier-tales-of-grand-siecle/index.html')
-    trio = [a_of('2023/12/25/星のや京都/index.html'), a_of('2023/03/27/flowerislandresort/index.html'),
-            a_of('2022/02/06/界-ポロト/index.html')]
-    scatter = '\n'.join(piece(a, pcls(design), date=False) for a in trio)
-    return f'''
-  <section class="ed-section ed-section--travel" id="travel" aria-labelledby="travel-title">
-    <div class="container">
-      {ed_head('03', 'Travel', '旅', 'travel.html', mod='ed-head--right', hid='travel-title')}
-    </div>
-    <a class="feature" href="{target(f["path"])}">
-      <figure class="feature__media"><img src="../../{f["img"]}" alt="" loading="lazy"></figure>
-      <div class="feature__cap container">
-        <p class="feature__label">Overseas</p>
-        <h3 class="feature__title">Laurent-Perrier</h3>
-        <p class="feature__sub">Tales of Grand Siècle</p>
-      </div>
-    </a>
-    <div class="container">
-      <div class="rhythm rhythm--travel">
-{scatter}
-      </div>
-      <p class="sublinks"><a href="travel.html">Adventure Japan</a><a href="travel.html">Domestic</a><a href="travel.html">Overseas</a></p>
-    </div>
-  </section>'''
-
-
-def section_column(design):
-    items = '\n'.join(index_item(f'{i:02d}', target(p), t, c, a_of(p)['img'], series=s)
-                      for i, (p, s, t, c) in enumerate(SERIES, 1))
-    return f'''
-  <section class="ed-section ed-section--column" id="column" aria-labelledby="column-title">
-    <div class="container">
-      {ed_head('04', 'Column', 'コラム・連載', 'column.html', mod='ed-head--center', hid='column-title')}
-      <ol class="index-list index-list--series">
-{items}
-      </ol>
-    </div>
-  </section>'''
 
 
 VOICE_SITE = 'https://voices.adventureking.jp/'
@@ -1204,7 +1140,6 @@ def page_voice_guest(g):
             f'<svg class="vg-ep__i-pause" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>'
             f'<span class="vg-ep__no">{("#" + e["no"]) if e["no"] else "EP"}</span>'
             f'<span class="vg-ep__title">{esc(e["title"])}</span>'
-            f'<time class="vg-ep__date" datetime="{e["date"]}">{e["date"].replace("-", ".")}</time>'
             f'<span class="vg-ep__time" data-audio-time>Listen</span>'
             f'<span class="vg-ep__bar" aria-hidden="true"><span data-audio-bar></span></span></button></li>'
             for e in g['eps'])
@@ -1301,7 +1236,7 @@ def section_video():
 
 
 def section_cover():
-    """バックナンバー：表紙を横1列に並べる（自動では流さない。手で横に送って見る）"""
+    """バックナンバー：表紙を横1列に並べる（自動では流さない。手で横に送るか、左右の矢印で送る）"""
     files = [f for _, fs in covers() for f in fs]
     def items(dup):
         hide = ' aria-hidden="true"' if dup else ''
@@ -1314,10 +1249,14 @@ def section_cover():
     <div class="container">
       {ed_head('07', 'Back Number', 'バックナンバー', 'backnumber.html', mod='ed-head--rule', hid='cover-title')}
     </div>
-    <div class="marquee">
-      <ul class="marquee__track">
+    <div class="cover-rail" data-carousel data-carousel-step="page">
+      <div class="marquee" data-carousel-track>
+        <ul class="marquee__track">
 {items(False)}
-      </ul>
+        </ul>
+      </div>
+      <button class="cover-rail__arrow cover-rail__arrow--prev" type="button" data-carousel-prev aria-label="前の表紙へ"><svg width="20" height="20" aria-hidden="true"><use href="#i-prev"/></svg></button>
+      <button class="cover-rail__arrow cover-rail__arrow--next" type="button" data-carousel-next aria-label="次の表紙へ"><svg width="20" height="20" aria-hidden="true"><use href="#i-next"/></svg></button>
     </div>
   </section>'''
 
@@ -1343,49 +1282,6 @@ TOC = [
     ('Travel', '2026/01/09/gastronomy-in-madrid-vol-1/index.html', 'Gastronomy in Madrid', '市場という名の美食空間'),
     ('Overseas', '2025/11/18/laurent-perrier-tales-of-grand-siecle/index.html', 'Laurent-Perrier', 'Tales of Grand Siècle'),
 ]
-
-
-STACK_POSTS = [
-    ('Interview', '2025/11/18/megumi/index.html', 'MEGUMI', '進取果敢な女侍', 'obj-48'),
-    ('Travel', '2026/01/09/gastronomy-in-madrid-vol-1/index.html', 'Gastronomy in Madrid', '市場という名の美食空間', ''),
-    ('Special Interview', '2025/11/16/inoran-3/index.html', 'INORAN', '過去・今・未来', 'obj-60'),
-    ('Overseas', '2025/11/18/laurent-perrier-tales-of-grand-siecle/index.html', 'Laurent-Perrier', 'Tales of Grand Siècle', ''),
-    ('Interview', '2025/08/28/mariya-nishiuchi/index.html', 'Mariya Nishiuchi', '明鏡止水な女神', ''),
-    ('Adventure Japan', '2023/12/25/星のや京都/index.html', '星のや京都', '平安貴族の“みやび”に包まれる場所', ''),
-]
-
-
-def hero_a():
-    """A案：最新号の表紙を正面に、記事の写真を後ろに重ねる。
-    正面がめくれて次の記事が前に出てきて、右の説明もその記事に切り替わる（stack.js）"""
-    cards = [
-        '        <a class="stack__card issue-cover" href="interview.html" data-label="Latest Issue — Cover Story"'
-        ' data-title="Kenji Sakaguchi" data-sub="知行合一な冒険野郎">\n'
-        '          <img class="issue-cover__photo" src="../../wp-content/uploads/2026/08/PC.jpg" alt="最新号の表紙">\n'
-        '          <img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">\n'
-        '          <span class="issue-cover__name">Kenji Sakaguchi</span>\n'
-        '        </a>']
-    for label, path, title, sub, ic in STACK_POSTS:
-        a = a_of(path)
-        cls = f' class="{ic}"' if ic else ''
-        # 後ろに重ねる記事は、写真そのもの（表紙のような飾りは付けない）
-        cards.append(
-            f'        <a class="stack__card" href="{target(path)}" tabindex="-1" data-label="{esc(label)}"'
-            f' data-title="{esc(title)}" data-sub="{esc(sub)}"><img{cls} src="../../{a["img"]}" alt=""></a>')
-    return f'''
-  <section class="cover-hero" aria-labelledby="cover-hero-title" data-stack>
-    <div class="cover-hero__inner">
-      <div class="stack" aria-label="最新号と新しい記事">
-{chr(10).join(cards)}
-      </div>
-      <div class="cover-hero__text" aria-live="polite">
-        <p class="cover-hero__issue" data-stack-label>Latest Issue — Cover Story</p>
-        <h1 class="cover-hero__name" id="cover-hero-title" data-stack-title>Kenji Sakaguchi</h1>
-        <p class="cover-hero__catch" data-stack-sub>知行合一な冒険野郎</p>
-        <p class="cover-hero__links"><a class="text-link" href="interview.html" data-stack-link>Read the story</a></p>
-      </div>
-    </div>
-  </section>'''
 
 
 HERO_SLIDES = [
@@ -1484,14 +1380,12 @@ def section_latest_b():
         sub = (first['sub'] or '').splitlines()[0] if first['sub'] else ''
         more = '\n'.join(
             f'            <li><a class="latest-cat__row" href="{target(a["path"])}">'
-            f'<time datetime="{a["date"]}">{a["date"].replace("-", ".")}</time>'
             f'<span>{esc(ttl(a))}</span></a></li>' for a in rest)
         cols.append(f'''
         <div class="latest-cat">
           <p class="latest-cat__head"><a href="{href}">{name}<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
           <a class="latest-cat__lead" href="{target(first["path"])}">
             <figure class="latest-cat__media"><img src="../../{first["img"]}" alt="" loading="lazy"></figure>
-            <time class="latest-cat__date" datetime="{first["date"]}">{first["date"].replace("-", ".")}</time>
             <span class="latest-cat__title">{esc(ttl(first))}</span>
             <span class="latest-cat__sub">{esc(sub)}</span>
           </a>
@@ -1504,106 +1398,6 @@ def section_latest_b():
     <div class="container">
       {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
       <div class="latest-cats">{''.join(cols)}
-      </div>
-    </div>
-  </section>'''
-
-
-def hero_a2():
-    """A案：Topic（最新の記事）を、画面いっぱいの暗い写真1枚で見せる（切り替えない）。
-    読み込み時に写真がゆっくり寄り、文字が下から現れる。最新号の表紙は右下に浮かせる"""
-    slides, texts, items = [], [], []
-    for i, (label, path, title, sub, ic) in enumerate(latest_slide()):
-        a = a_of(path)
-        href = target(path)
-        on = i == 0
-        act = ' is-active' if on else ''
-        hid = 'false' if on else 'true'
-        tab = '' if on else ' tabindex="-1"'
-        cls = f' class="{ic}"' if ic else ''
-        load = '' if on else ' loading="lazy"'
-        slides.append(f'      <a class="screen-hero__slide{act}" href="{href}" data-slide aria-hidden="{hid}"{tab}>'
-                      f'<img{cls} src="../../{a["img"]}" alt=""{load}></a>')
-        texts.append(f'          <a class="screen-hero__text{act}" href="{href}" data-slide-text aria-hidden="{hid}"{tab}>'
-                     f'<span class="screen-hero__label">{esc(label)}</span>'
-                     f'<span class="screen-hero__title">{esc(title)}</span>'
-                     f'<span class="screen-hero__sub">{esc(sub)}</span></a>')
-        items.append(f'          <li><button type="button" data-hero-go="{i}" aria-current="{str(on).lower()}">'
-                     f'<span class="screen-hero__no">{i + 1:02d}</span><span class="screen-hero__name">{esc(title)}</span>'
-                     f'<span class="screen-hero__line" aria-hidden="true"></span></button></li>')
-    return f'''
-  <section class="screen-hero screen-hero--still" aria-label="トピック">
-    <h1 class="visually-hidden">ADVENTURE KING</h1>
-    <div class="screen-hero__stage">
-{chr(10).join(slides)}
-    </div>
-    <div class="screen-hero__inner">
-      <div class="screen-hero__texts">
-{chr(10).join(texts)}
-      </div>
-      <a class="screen-hero__issue" href="interview.html">
-        <span class="screen-hero__issue-label"><em>Now on Sale</em>最新号 発売中</span>
-        <span class="screen-hero__cover issue-cover">
-          <img class="issue-cover__photo" src="../../wp-content/uploads/2026/08/PC.jpg" alt="最新号の表紙">
-          <img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">
-          <span class="issue-cover__name">Kenji Sakaguchi</span>
-        </span>
-        <span class="screen-hero__issue-more">Cover Story</span>
-      </a>
-    </div>
-  </section>'''
-
-
-A_INDEX = [('latest', 'Topics', 'トピックス'), ('interview', 'Interview', 'インタビュー'),
-           ('travel', 'Travel', '旅'), ('column', 'Column', 'コラム')]
-
-
-def side_a():
-    """A案：右の列。この段の目次（今読んでいる段が光る）と SNS"""
-    idx = '\n'.join(
-        f'          <li><a href="#{k}" data-spy="{k}"><span class="side-index__no">{i:02d}</span>'
-        f'<span class="side-index__en">{en}</span><span class="side-index__ja">{ja}</span></a></li>'
-        for i, (k, en, ja) in enumerate(A_INDEX, 1))
-    sns = re.search(r'<ul class="connect__sns">(.*?)</ul>', section_connect(), re.S).group(1)
-    return f'''
-    <aside class="top-side" aria-label="目次">
-      <div class="top-side__inner" data-sticky-side>
-        <nav class="side-index" aria-label="このページの目次">
-          <p class="side-index__head">Index</p>
-          <ol>
-{idx}
-          </ol>
-        </nav>
-        <ul class="top-side__sns">{sns}</ul>
-      </div>
-    </aside>'''
-
-
-def section_latest_a():
-    """A案の LATEST：カテゴリごとに1段。左に大きな写真（文字を重ねる）、右に続く2本"""
-    groups = [('interview', 'Interview', 'list.html'), ('travel', 'Travel', 'travel.html'), ('column', 'Column', 'column.html')]
-    rows = []
-    for g, name, href in groups:
-        items = [a for a in arts if group_of(a) == g and a['img']][:3]
-        first, rest = items[0], items[1:]
-        more = '\n'.join(
-            f'            <li><a class="latest-band__row" href="{target(a["path"])}">'
-            f'<span class="latest-band__thumb"><img src="../../{a["img"]}" alt="" loading="lazy"></span>'
-            f'<span class="latest-band__rtext"><time datetime="{a["date"]}">{a["date"].replace("-", ".")}</time>'
-            f'<span>{esc(ttl(a))}</span></span></a></li>' for a in rest)
-        rows.append(f'''
-        <div class="latest-band">
-          <p class="latest-band__head"><a href="{href}"><span>{name}</span><em>View all</em></a></p>
-{piece(first, 'piece piece--overlay latest-band__lead')}
-          <ul class="latest-band__list">
-{more}
-          </ul>
-        </div>''')
-    return f'''
-  <section class="ed-section ed-section--latest" id="latest" aria-labelledby="latest-title">
-    <div class="container">
-      {ed_head('01', 'Topics', 'トピックス', mod='ed-head--rule', hid='latest-title')}
-      <div class="latest-bands">{''.join(rows)}
       </div>
     </div>
   </section>'''
@@ -1641,7 +1435,7 @@ def section_latest_slide_b():
             f'              <li><a class="lslide-article" href="{target(a["path"])}"{tab}>'
             f'<span class="lslide-article__thumb"><img src="../../{a["img"]}" alt="" loading="lazy"></span>'
             f'<span class="lslide-article__text"><span class="lslide-article__title">{esc(ttl(a))}</span>'
-            f'<span class="lslide-article__meta">{esc(label_of(a))}　{a["date"].replace("-", ".")}</span></span></a></li>'
+            f'<span class="lslide-article__meta">{esc(label_of(a))}</span></span></a></li>'
             for a in items)
         sets.append(f'            <div class="lslide__set{act}" aria-hidden="{hid}">\n'
                     f'              <ul>\n{rows}\n              </ul>\n'
@@ -1718,28 +1512,8 @@ def notice_bar():
   </aside>'''
 
 
-def hero_latest():
-    """A案の冒頭：最新号（Kenji Sakaguchi）を打ち出す。写真を右に寄せて画面いっぱいに敷き、左に号の案内"""
-    href = target('2026/08/16/kenji-sakaguchi/index.html')
-    return f'''
-  <section class="issue-hero" aria-labelledby="issue-hero-title">
-    <h1 class="visually-hidden">ADVENTURE KING</h1>
-    <div class="issue-hero__bg" aria-hidden="true"><img src="../../wp-content/uploads/2026/08/PC.jpg" alt="" fetchpriority="high"></div>
-    <div class="issue-hero__inner">
-      <div class="issue-hero__text">
-        <p class="issue-hero__label"><span class="issue-hero__en">Latest Issue</span><span>最新号 発売中</span></p>
-        <p class="issue-hero__story">Cover Story</p>
-        <h2 class="issue-hero__title" id="issue-hero-title">Kenji<br>Sakaguchi</h2>
-        <p class="issue-hero__sub">知行合一な冒険野郎</p>
-        <p class="issue-hero__links"><a class="issue-hero__btn" href="{href}">Read the Cover Story<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="issue-hero__btn issue-hero__btn--line" href="backnumber.html">Back Number</a></p>
-      </div>
-    </div>
-    <a class="issue-hero__scroll" href="#latest" aria-label="下へ"><span>Scroll</span></a>
-  </section>'''
-
-
 def hero_issue_b():
-    """B案の冒頭：最新号の雑誌そのものを見せる。表紙を大きく立て、後ろに前の号を重ねる。右に号の案内"""
+    """B案の冒頭：最新号の雑誌そのものを見せる。表紙を1冊だけ大きく立て、右に号の案内"""
     href = target('2026/08/16/kenji-sakaguchi/index.html')
     logo = '<img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">'
     return f'''
@@ -1747,11 +1521,6 @@ def hero_issue_b():
     <h1 class="visually-hidden">ADVENTURE KING</h1>
     <div class="mag-hero__inner">
       <div class="mag-hero__stage">
-        <span class="mag-hero__back issue-cover issue-cover--light" aria-hidden="true">
-          <img class="issue-cover__photo" src="../../wp-content/uploads/2025/11/mobile-scaled.jpg" alt="">
-          {logo}
-          <span class="issue-cover__name">INORAN</span>
-        </span>
         <a class="mag-hero__cover issue-cover" href="{href}">
           <img class="issue-cover__photo" src="../../wp-content/uploads/2026/08/web1.jpg" alt="最新号の表紙（Kenji Sakaguchi）" fetchpriority="high">
           {logo}
@@ -1764,7 +1533,8 @@ def hero_issue_b():
         <p class="mag-hero__story">Cover Story</p>
         <h2 class="mag-hero__title" id="mag-hero-title">Kenji Sakaguchi</h2>
         <p class="mag-hero__sub">知行合一な冒険野郎</p>
-        <p class="mag-hero__links"><a class="mag-hero__btn" href="{href}">Read the Cover Story<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="mag-hero__btn mag-hero__btn--line" href="backnumber.html">Back Number</a></p>
+        <p class="mag-hero__links"><a class="mag-hero__btn mag-hero__btn--line" href="{href}">Read the Cover Story</a><a class="mag-hero__btn" href="{ISSUE["buy"]}"{BUY_ATTR}>Buy Now<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+        <p class="mag-hero__note">全国の書店にて発売中<a class="mag-hero__back" href="backnumber.html">Back Number</a></p>
       </div>
     </div>
   </section>'''
@@ -1774,7 +1544,7 @@ def pin_row(a):
     sub = (a['sub'] or '').splitlines()[0] if a['sub'] and a['sub'].strip() else ''
     return (f'          <li><a class="pin-row" href="{target(a["path"])}">'
             f'<span class="pin-row__thumb"><img src="../../{a["img"]}" alt="" loading="lazy"></span>'
-            f'<span class="pin-row__text"><span class="pin-row__meta">{esc(label_of(a))}　{a["date"].replace("-", ".")}</span>'
+            f'<span class="pin-row__text"><span class="pin-row__meta">{esc(label_of(a))}</span>'
             f'<span class="pin-row__title">{esc(ttl(a))}</span>'
             + (f'<span class="pin-row__sub">{esc(sub)}</span>' if sub else '') +
             '</span></a></li>')
@@ -1823,7 +1593,7 @@ def section_isplit_b(kind, sid, title, more, main_path, main_label, main_title, 
             f'          <li><a class="isplit-card" href="{target(a["path"])}">'
             f'<figure class="isplit-card__media"><img src="../../{a["img"]}" alt="" loading="lazy"></figure>'
             f'<span class="isplit-card__no">{i:02d}</span>'
-            f'<span class="isplit-card__meta">{esc(label_of(a))}<time datetime="{a["date"]}">{a["date"].replace("-", ".")}</time></span>'
+            f'<span class="isplit-card__meta">{esc(label_of(a))}</span>'
             f'<span class="isplit-card__title">{esc(ttl(a))}</span>'
             + (f'<span class="isplit-card__sub">{esc(sub)}</span>' if sub else '') +
             '</a></li>')
@@ -1850,44 +1620,20 @@ def section_isplit_b(kind, sid, title, more, main_path, main_label, main_title, 
 
 
 def page_top(design):
-    if design == 'b':
-        # 左（写真と記事）が流れ、右（最新号・ランキング）は止まる。BACK NUMBER はフッターのすぐ上
-        # 上：写真と最新号。各カテゴリの段は画面に固定して中だけ流す（マダムフィガロ式）。TRAVEL は横に流す
-        # 冒頭は最新号の雑誌そのものを大きく見せる
-        return (hero_issue_b() + notice_bar() +
-                section_latest_slide_b() +
-                section_isplit_b('interview', 'interview', 'Interview', 'list.html', '2025/11/18/megumi/index.html',
-                                 'Pick Up Interview', 'MEGUMI', '進取果敢な女侍', 'obj-48') +
-                section_isplit_b('travel', 'travel', 'Travel', 'travel.html',
-                                 '2025/11/18/laurent-perrier-tales-of-grand-siecle/index.html',
-                                 'Pick Up Travel', 'Laurent-Perrier', 'Tales of Grand Siècle', flip=True) +
-                section_video() +
-                section_isplit_b('column', 'column', 'Column', 'column.html', '2020/06/24/life-is-a-journey-18/index.html',
-                                 'Life is a Journey', '#018 TERU (GLAY)', '旅は人生、人生は旅') +
-                section_voice() + section_cover() + '\n')
-    hero = f'''
-  <section class="cover-hero" aria-labelledby="cover-hero-title">
-    <div class="cover-hero__bg" aria-hidden="true"><img src="../../wp-content/uploads/2026/08/PC.jpg" alt=""></div>
-    <div class="cover-hero__grid">
-      <p class="cover-hero__issue">Latest Issue<em>Cover Story</em></p>
-      <a class="cover-hero__cover issue-cover" href="interview.html">
-        <img class="issue-cover__photo" src="../../wp-content/uploads/2026/08/PC.jpg" alt="最新号の表紙">
-        <img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">
-        <span class="issue-cover__name">Kenji Sakaguchi</span>
-      </a>
-      <h1 class="cover-hero__name" id="cover-hero-title"><span>Kenji</span> <span>Sakaguchi</span></h1>
-      <p class="cover-hero__catch">知行合一な冒険野郎</p>
-      <p class="cover-hero__links"><a class="text-link" href="interview.html">Read the story</a><a class="text-link" href="backnumber.html">Back number</a></p>
-    </div>
-  </section>'''
-    if design == 'a':
-        # A案：画面いっぱいの写真のあと、左（記事）が流れ、右（目次・ランキング）は止まる。BACK NUMBER はフッターのすぐ上
-        return (hero_latest() + notice_bar() + '\n  <div class="top-split top-split--a">' +
-                '\n    <div class="top-split__feed">' + section_latest_a() + section_interview(design) +
-                section_travel(design) + section_column(design) + '\n    </div>' + side_a() + '\n  </div>' +
-                section_video() + section_voice() + section_cover() + '\n')
-    return (hero + section_latest(design) + section_interview(design) + section_travel(design) +
-            section_column(design) + section_video() + section_cover() + section_voice() + section_connect() + '\n')
+    # 左（写真と記事）が流れ、右（最新号・ランキング）は止まる。BACK NUMBER はフッターのすぐ上
+    # 上：写真と最新号。各カテゴリの段は画面に固定して中だけ流す（マダムフィガロ式）。TRAVEL は横に流す
+    # 冒頭は最新号の雑誌そのものを大きく見せる
+    return (hero_issue_b() + notice_bar() +
+            section_latest_slide_b() +
+            section_isplit_b('interview', 'interview', 'Interview', 'list.html', '2025/11/18/megumi/index.html',
+                             'Pick Up Interview', 'MEGUMI', '進取果敢な女侍', 'obj-48') +
+            section_isplit_b('travel', 'travel', 'Travel', 'travel.html',
+                             '2025/11/18/laurent-perrier-tales-of-grand-siecle/index.html',
+                             'Pick Up Travel', 'Laurent-Perrier', 'Tales of Grand Siècle', flip=True) +
+            section_video() +
+            section_isplit_b('column', 'column', 'Column', 'column.html', '2020/06/24/life-is-a-journey-18/index.html',
+                             'Life is a Journey', '#018 TERU (GLAY)', '旅は人生、人生は旅') +
+            section_voice() + section_cover() + '\n')
 
 
 # ------------------------------------------------------------------
@@ -1911,7 +1657,7 @@ def video_items():
 
 
 def video_meta(v):
-    return f'{v["key"].title()} — {v["date"].replace("-", ".")}'
+    return v['key'].title()
 
 
 def video_card(v, current):
@@ -1935,7 +1681,7 @@ def page_video(design):
     cards = '\n'.join(video_card(v, i == 0) for i, v in enumerate(vids))
     head = list_opener('VIDEO', '28 Films',
                        '<figure class="list-head__media"><img src="../../wp-content/uploads/2020/03/20200303_eye.jpg" alt=""></figure>',
-                       contents=[{'label': v['title'], 'href': target(v['path']), 'meta': v['date'].replace('-', '.')} for v in vids[:4]])
+                       contents=[{'label': v['title'], 'href': target(v['path']), 'meta': ''} for v in vids[:4]])
     return head + f'''
   <section class="video-page" data-video aria-label="映像">
     <div class="container">
@@ -2066,7 +1812,7 @@ def page_category(kind):
         f'        <li><button type="button" data-filter="{k}" aria-pressed="false">{esc(n)}</button></li>' for k, n in c['tabs'])
     head = list_opener(c['title'], c['count'],
                        f'<figure class="list-head__media"><img src="../../{c["img"]}" alt=""></figure>', tabs, filter_tabs=True,
-                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': a['date'].replace('-', '.')} for a in pool[:4]])
+                       contents=[{'label': ttl(a), 'href': target(a['path']), 'meta': ''} for a in pool[:4]])
     return head + f'''
   <section class="list-body">
     <div class="container">
@@ -2077,7 +1823,6 @@ def page_category(kind):
     </div>
   </section>
 '''
-
 
 
 PAGES = {
@@ -2094,7 +1839,6 @@ PAGES = {
 
 for _g in VOICES:
     PAGES[f'voice-{_g["key"]}.html'] = (f'{_g["ja"]}（VOICE）', ['list.css', 'voice.css'], page_voice_guest(_g))
-    CURRENT[f'voice-{_g["key"]}.html'] = f'{VOICE_SITE}voice/{_g["eps"][-1]["slug"]}/'
 
 RANKING = parse_ranking()
 
@@ -2218,7 +1962,7 @@ def run_img_jobs():
     print('images', len(IMG_JOBS), 'converted now', n)
 
 
-DESIGN = 'a'
+DESIGN = 'b'
 
 
 def build(design):
@@ -2231,33 +1975,31 @@ def build(design):
     main = src[src.index('<main>'):src.index('</main>') + len('</main>')]
     post = src[src.index('</main>') + len('</main>'):]
 
-    label = 'A案（表紙主導・余白型）' if design == 'a' else 'B案（白・編集グリッド型）'
+    label = 'B案（白・編集グリッド型）'
+    head = head.replace(MOCKBAR_CSS, '')
     pre = rewrite_nav(pre)
-    post = rewrite_nav(post)
+    post = drop_mockbar(rewrite_nav(post))
 
     # トップページも生成する（トップだけ top.css を読む）
     head = head.replace('<link rel="stylesheet" href="css/top.css">\n', '')
     pre = pre.replace('<body class="page-top">', '<body>')
-    th = head.replace('<link rel="stylesheet" href="../shared/css/mockbar.css">',
-                      '<link rel="stylesheet" href="css/top.css">\n<link rel="stylesheet" href="../shared/css/mockbar.css">')
+    th = head.replace(CSS_ANCHOR, CSS_ANCHOR + '<link rel="stylesheet" href="css/top.css">\n')
     tp = pre.replace('<body>', '<body class="page-top">', 1)
-    index = th + tp + '<main>\n' + page_top(design) + '</main>' + re.sub(r'<nav class="mockbar".*?</nav>', mockbar(design, 'index.html'), post, flags=re.S)
+    index = th + tp + '<main>\n' + page_top(design) + '</main>' + post
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(optimize_html(index))
 
     for page, (title, css, fn) in PAGES.items():
         h = re.sub(r'<title>.*?</title>', f'<title>{title} | {label} | ADVENTURE KING デザインモック</title>', head)
         links = ''.join(f'<link rel="stylesheet" href="css/{c}">\n' for c in css)
-        h = h.replace('<link rel="stylesheet" href="../shared/css/mockbar.css">', links + '<link rel="stylesheet" href="../shared/css/mockbar.css">')
+        h = h.replace(CSS_ANCHOR, CSS_ANCHOR + links)
         body_cls = 'page-' + page.split('.')[0]
         p = pre.replace('<body>', f'<body class="{body_cls}">', 1)
-        out = (h + p + '<main>\n' + fn(design) + '\n</main>' +
-               re.sub(r'<nav class="mockbar".*?</nav>', mockbar(design, page), post, flags=re.S))
+        out = h + p + '<main>\n' + fn(design) + '\n</main>' + post
         open(os.path.join(d, page), 'w', encoding='utf-8').write(optimize_html(out))
         print('wrote', design, page)
 
     build_posts(design, head, pre, post, label)
 
 
-for dsg in ('a', 'b'):
-    build(dsg)
+build('b')
 run_img_jobs()

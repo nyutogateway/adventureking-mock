@@ -8,6 +8,11 @@
      最初はサムネイルだけを表示し、クリックしたときに iframe を読み込む。
      （YouTube を最初から埋め込むとページが重くなるため） */
   function playVideo(stage, id, title) {
+    // ファイルを直接開いたとき（file://）は YouTube が埋め込みを断る（エラー153）ので、YouTube を新しいタブで開く
+    if (location.protocol === 'file:') {
+      window.open('https://www.youtube.com/watch?v=' + encodeURIComponent(id), '_blank', 'noopener');
+      return;
+    }
     var iframe = document.createElement('iframe');
     iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
     iframe.title = title || 'YouTube';

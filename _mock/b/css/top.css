@@ -1595,7 +1595,7 @@
 /* ---------- 冒頭：最新号の雑誌そのものを見せる ----------
    ヘッダー＋冒頭＝画面の高さ。左の薄い面に表紙を大きく立て、後ろに前の号を少し傾けて重ねる。右に号の案内 */
 .mag-hero {
-  --mag-tone: #eeece8;
+  --mag-tone: var(--bg);
   position: relative;
   height: calc(100vh - var(--header-h, 120px));
   min-height: 620px;
@@ -1629,8 +1629,7 @@
   --cover-h: min(calc(max(100vh - var(--header-h, 120px), 620px) - clamp(96px, 15vh, 170px)), 760px);
 }
 
-.mag-hero__cover,
-.mag-hero__back {
+.mag-hero__cover {
   grid-area: 1 / 1;
   height: var(--cover-h);
   width: auto;
@@ -1639,11 +1638,11 @@
 .mag-hero__cover {
   z-index: 1;
   box-shadow: 0 50px 90px rgba(0, 0, 0, 0.28), 0 12px 24px rgba(0, 0, 0, 0.18);
-  transform: rotate(-1.5deg);
+  transform: none; /* 傾けず、真っ直ぐ立てる */
 }
 
 .mag-hero__cover:hover {
-  transform: rotate(0deg) translateY(-6px);
+  transform: translateY(-6px);
 }
 
 .mag-hero__cover .issue-cover__photo {
@@ -1668,15 +1667,16 @@
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
 
-/* 前の号：右奥に少し傾けて */
-.mag-hero__back {
-  transform: translateX(26%) rotate(6deg) scale(0.92);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.18);
-  pointer-events: none;
-}
-
-.mag-hero__back .issue-cover__name {
-  font-size: clamp(1.75rem, 3vw, 3rem);
+/* 英語表示：キャッチが長くなるので、欧文のイタリックで詰めて1行に収める（名前と重ならないように） */
+html[lang="en"] .mag-hero__catch {
+  right: 7%;
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: clamp(0.75rem, 1.1vw, 1rem);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .mag-hero__text {
@@ -1792,14 +1792,9 @@
     --cover-h: auto;
   }
 
-  .mag-hero__cover,
-  .mag-hero__back {
+  .mag-hero__cover {
     width: min(64vw, 360px);
     height: auto;
-  }
-
-  .mag-hero__back {
-    transform: translateX(22%) rotate(6deg) scale(0.9);
   }
 
   .mag-hero__text {
@@ -1846,7 +1841,7 @@
   aspect-ratio: 4 / 5;
   margin-bottom: 10px;
   overflow: hidden;
-  background: var(--bg-sub, #f2f2f2);
+  background: var(--bg);
 }
 
 .isplit-card__media img {
@@ -2730,4 +2725,39 @@ a.voice-guest {
 
 .notice__inner {
   padding-inline: 0;
+}
+
+/* SP：Interview・Travel・Column は4本まで（続きは View all から） */
+@media (max-width: 767px) {
+  .isplit__list > li:nth-child(n + 5) { display: none; }
+}
+
+/* 冒頭：購入する（黒）・Cover Story（線）の下に、発売の案内とバックナンバーへの小さなリンク */
+.mag-hero__btn { font-family: var(--font-title); }
+.mag-hero__note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  margin: 18px 0 0;
+  font-family: var(--font-ja);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+}
+.mag-hero__back {
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 0.9375rem;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+  transition: opacity 0.3s;
+}
+.mag-hero__back:hover { opacity: 0.55; }
+@media (max-width: 899px) {
+  .mag-hero__note { justify-content: center; }
+}
+@media (max-width: 599px) {
+  .mag-hero__links { flex-direction: column; align-items: stretch; width: min(100%, 320px); }
+  .mag-hero__btn { justify-content: center; }
 }

@@ -7,6 +7,8 @@
 <meta name="robots" content="noindex, nofollow">
 <script src="../shared/js/fonts.js"></script>
 <script src="../shared/js/theme.js"></script>
+<script src="../shared/js/lang-en.js"></script>
+<script src="../shared/js/lang.js"></script>
 <script src="../shared/js/page-transition.js"></script>
 <link rel="stylesheet" href="../shared/css/reset.css">
 <link rel="stylesheet" href="css/base.css">
@@ -23,7 +25,6 @@
 <link rel="stylesheet" href="../shared/css/modal.css">
 <link rel="stylesheet" href="css/list.css">
 <link rel="stylesheet" href="css/page.css">
-<link rel="stylesheet" href="../shared/css/mockbar.css">
 </head>
 <body class="page-backnumber">
 
@@ -59,6 +60,7 @@
       </ul>
     </nav>
     <div class="header-tools">
+      <button class="lang-toggle" type="button" data-lang-toggle data-lang="ja" aria-label="Switch to English"><span class="lang-toggle__opt" data-opt="ja">JP</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span class="lang-toggle__opt" data-opt="en">EN</span></button>
       <button class="theme-toggle" type="button" data-theme-toggle><span class="theme-toggle__icon" aria-hidden="true"></span><span class="theme-toggle__label" data-theme-label>White</span></button>
       <a class="header-sns" href="https://www.instagram.com/adventureking_jp/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" aria-hidden="true"><use href="#i-instagram"/></svg></a>
       <a class="header-sns" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" aria-hidden="true"><use href="#i-youtube"/></svg></a>
@@ -124,55 +126,67 @@
   </section>
   <section class="list-body">
     <div class="container">
+      <section class="bn-store" aria-labelledby="bn-store-title">
+        <div class="bn-buy"><h2 class="bn-buy__title" id="bn-store-title"><span class="bn-buy__en">On Sale</span><span>オンラインストアで買える号</span></h2><p class="bn-buy__links"><a class="bn-buy__link bn-buy__link--line" href="https://www.amazon.co.jp/stores/ADVENTURE-KING%E7%B7%A8%E9%9B%86%E9%83%A8/author/B0GYBGVYB2/allbooks" target="_blank" rel="noopener">Amazon</a><a class="bn-buy__link" href="https://akbooks.base.shop/" target="_blank" rel="noopener">Online Store<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
+        <ul class="bn-grid bn-grid--store">
+<li><a class="store-item" href="https://akbooks.base.shop/items/152731247" target="_blank" rel="noopener"><span class="store-item__cover store-item__cover--double"><span class="store-item__sheet issue-cover"><img class="issue-cover__photo" src="../shared/img/w800/2026/08/PC.jpg.avif" alt="ISSUE 107 の表紙（Kenji Sakaguchi）" loading="lazy"><img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153"><span class="issue-cover__name">Kenji Sakaguchi</span></span><span class="store-item__sheet"><img src="../shared/img/store/152731247.jpg" alt="ISSUE 107 のもう1つの表紙" loading="lazy" width="640" height="903"></span></span><span class="store-item__no">ISSUE 107</span><span class="store-item__season">Summer 2026</span><span class="store-item__name">Double Cover</span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260891" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260891.jpg" alt="ISSUE 106 の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">ISSUE 106</span><span class="store-item__season">Summer</span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260771" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260771.jpg" alt="2025 Spring の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">2025 Spring</span><span class="store-item__season"></span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260597" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260597.jpg" alt="ISSUE 104 の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">ISSUE 104</span><span class="store-item__season">Autumn / Winter 2024</span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260296" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260296.jpg" alt="ISSUE 103 の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">ISSUE 103</span><span class="store-item__season">Summer 2024</span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260207" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260207.jpg" alt="ISSUE 102 の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">ISSUE 102</span><span class="store-item__season">Spring 2024</span><span class="store-item__buy">Buy Now</span></a></li>
+<li><a class="store-item" href="https://akbooks.base.shop/items/151260131" target="_blank" rel="noopener"><span class="store-item__cover"><img src="../shared/img/store/151260131.jpg" alt="ISSUE 101 の表紙" loading="lazy" width="640" height="903"></span><span class="store-item__no">ISSUE 101</span><span class="store-item__season">Winter 2023</span><span class="store-item__buy">Buy Now</span></a></li>
+        </ul>
+      </section>
 <section class="bn-year"><h2 class="bn-year__title">2019</h2><ul class="bn-grid">
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/191010_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190924_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/09/190918_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/09/190910_cover3-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190827_gallery-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190821_gallery-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190816_gallery2-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190806_gallery-1-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/covergarally-20190726-zeebra_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2019/07/20190719-kubozuka_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></a></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/191010_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190924_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/09/190918_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/09/190910_cover3-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190827_gallery-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190821_gallery-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190816_gallery2-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190806_gallery-1-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/covergarally-20190726-zeebra_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2019/07/20190719-kubozuka_cover-212x300.jpg.avif" alt="2019年の表紙" loading="lazy" width="212" height="300"></span></li>
 </ul></section>
 <section class="bn-year"><h2 class="bn-year__title">2016</h2><ul class="bn-grid">
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1604-1-212x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1603-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1602-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1601-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></a></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1604-1-212x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1603-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1602-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1601-1-211x300.jpg.avif" alt="2016年の表紙" loading="lazy" width="212" height="300"></span></li>
 </ul></section>
 <section class="bn-year"><h2 class="bn-year__title">2015</h2><ul class="bn-grid">
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1512-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1511-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1510-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1509-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1508-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1507-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1506-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1505-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1504-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1503-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1502-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1501-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></a></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1512-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1511-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1510-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1509-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1508-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1507-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1506-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1505-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1504-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1503-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1502-1-211x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1501-1-212x300.jpg.avif" alt="2015年の表紙" loading="lazy" width="212" height="300"></span></li>
 </ul></section>
 <section class="bn-year"><h2 class="bn-year__title">2014</h2><ul class="bn-grid">
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1412-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1411-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1410-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1409-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1408-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1407-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1406-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1405-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1404-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1403-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/04/1402-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/04/1401-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></a></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1412-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1411-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1410-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1409-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1408-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1407-1-211x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1406-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1405-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1404-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1403-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/04/1402-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/04/1401-1-212x300.jpg.avif" alt="2014年の表紙" loading="lazy" width="212" height="300"></span></li>
 </ul></section>
 <section class="bn-year"><h2 class="bn-year__title">2013</h2><ul class="bn-grid">
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/04/1312-1-212x300.jpg.avif" alt="2013年の表紙" loading="lazy" width="212" height="300"></a></li>
-<li><a class="cover-item" href="backnumber.html"><img src="../shared/img/w320/2016/02/1304-1-212x300.jpg.avif" alt="2013年の表紙" loading="lazy" width="212" height="300"></a></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/04/1312-1-212x300.jpg.avif" alt="2013年の表紙" loading="lazy" width="212" height="300"></span></li>
+<li><span class="cover-item"><img src="../shared/img/w320/2016/02/1304-1-212x300.jpg.avif" alt="2013年の表紙" loading="lazy" width="212" height="300"></span></li>
 </ul></section>
     </div>
   </section>
@@ -210,13 +224,6 @@
   </div>
   <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
 </footer>
-
-<nav class="mockbar" aria-label="デザイン案の切り替え">
-  <a class="mockbar__label" href="../index.html">MOCK</a>
-  <a href="../a/backnumber.html">A案</a>
-  <a href="../b/backnumber.html" aria-current="page">B案</a>
-  <a href="../../2019/07/01/cover-gallery/index.html">現行</a>
-</nav>
 
 <script src="../shared/js/nav.js"></script>
 <script src="../shared/js/slider.js"></script>
