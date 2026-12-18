@@ -50,6 +50,7 @@
   // 決まった形の文言（「〇〇 を再生」「2019年の表紙」など）
   var PATTERNS = [
     [/^(.+?)\s*\|\s*B案（白・編集グリッド型）\s*\|?\s*ADVENTURE KING デザインモック$/, function (m) { return tr(m[1]) + ' | ADVENTURE KING Design Mock'; }],
+    [/^(.+) \| ADVENTURE KING$/, function (m) { return done(m[1]) ? tr(m[1]) + ' | ADVENTURE KING' : null; }],
     [/^(.+)（(.+)）$/, function (m) { return done(m[1]) && done(m[2]) ? tr(m[1]) + ' (' + tr(m[2]) + ')' : null; }],
     [/^(.+) を再生$/, function (m) { return 'Play: ' + tr(m[1]); }],
     [/^(.+) をすべて見る$/, function (m) { return 'View all ' + tr(m[1]); }],
@@ -64,6 +65,9 @@
   // 訳がなければ元の文言をそのまま返す
   function tr(s) {
     if (Object.prototype.hasOwnProperty.call(DICT, s)) return DICT[s];
+    // 濁点が別の文字になっている文言（Mac で書かれた題など）も、ふつうの形に直して探す
+    var n = s.normalize ? s.normalize('NFC') : s;
+    if (n !== s && Object.prototype.hasOwnProperty.call(DICT, n)) return DICT[n];
     for (var i = 0; i < PATTERNS.length; i++) {
       var m = s.match(PATTERNS[i][0]);
       var out = m && PATTERNS[i][1](m);
