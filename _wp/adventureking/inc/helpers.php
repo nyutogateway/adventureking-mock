@@ -241,6 +241,9 @@ function ak_related( $post = null ) {
 function ak_videos( $n = 12 ) {
 	$list = array();
 	foreach ( get_posts( array( 'posts_per_page' => 100, 'meta_key' => '_ak_youtube', 'meta_compare' => '!=', 'meta_value' => '' ) ) as $p ) {
+		if ( 'column' === ak_group( $p ) ) {
+			continue; // コラムに貼ってあるのは他の人の音楽の YouTube なので、映像には出さない
+		}
 		$id = get_post_meta( $p->ID, '_ak_youtube', true );
 		$list[ $id ] = array( 'id' => $id, 'title' => get_the_title( $p ), 'href' => get_permalink( $p ), 'img' => ak_img( $p ), 'date' => get_post_time( 'U', true, $p ), 'thumb' => (int) get_post_thumbnail_id( $p ), 'post' => $p->ID );
 	}

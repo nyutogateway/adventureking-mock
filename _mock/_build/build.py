@@ -789,7 +789,7 @@ def build_posts(design, head, pre, post, label):
 SECTION_NO = {'INTERVIEW': '01', 'TRAVEL': '02', 'COLUMN': '03', 'VIDEO': '04', 'COVER': '06'}
 
 
-def mag_opener(title, ja, count, img, contents, tabs_html):
+def mag_opener(title, ja, count, img, contents, tabs_html, wide=False):
     """B案の一覧の扉：雑誌の特集の最初の見開き。
     左のページは写真を裁ち落としで、右のページは紙面（柱・大きなページ名・日本語・この号の中身・ノンブル）"""
     no = SECTION_NO.get(title, '')
@@ -808,7 +808,7 @@ def mag_opener(title, ja, count, img, contents, tabs_html):
   <section class="list-head list-head--mag">
     <div class="container">
       <div class="mag-open">
-        <figure class="mag-open__photo"><img src="{img}" alt=""></figure>
+        <figure class="mag-open__photo{" mag-open__photo--wide" if wide else ""}"><img src="{img}" alt=""></figure>
         <div class="mag-open__page" style="--len: {len(title)}">
           <p class="mag-open__run"><span>ADVENTURE KING</span></p>
           <div class="mag-open__head">
@@ -1246,14 +1246,22 @@ def page_voice_guest(g):
 def section_video():
     """VIDEO：縦長のサムネイルを自動で横に流し続ける。押すとポップアップで再生（現行サイトと同じ動き）。
     つなぎ目なくループさせるため、同じ並びを2回書く"""
-    vids = json.load(open(os.path.join(SCRATCH, 'home_videos.json'), encoding='utf-8'))
+    # 本番の front-page.php と同じ：VIDEO ページと同じ並びの新しい10本（写真は記事の写真、なければ YouTube のサムネイル）
+    home = {v['id']: v['img'] for v in json.load(open(os.path.join(SCRATCH, 'home_videos.json'), encoding='utf-8'))}
+    vids = []
+    for v in video_items(10):
+        a = BYPATH.get(unicodedata.normalize('NFC', v['path'])) if v['path'] else None
+        img = home.get(v['id']) or (a or {}).get('img')
+        vids.append({'id': v['id'], 'title': v['title'], 'path': v['path'],
+                     'img': ('../../' + img) if img else f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg'})
     def items(dup):
         hide = ' aria-hidden="true"' if dup else ''
         tab = ' tabindex="-1"' if dup else ''
         return '\n'.join(
             f'        <li{hide}><button type="button" class="video-thumb" data-modal-video data-yt="{v["id"]}"{tab}'
-            f' data-title="{esc(v["title"])}" data-href="{target(v["path"])}">'
-            f'<span class="video-thumb__media"><img src="../../{v["img"]}" alt="" loading="lazy">'
+            f' data-title="{esc(v["title"])}"' + (f' data-href="{target(v["path"])}"' if v['path'] else '') + '>'
+            f'<span class="video-thumb__media"><img src="{v["img"]}" alt="" loading="lazy"'
+            ' onload="if(this.naturalWidth>this.naturalHeight)this.parentNode.classList.add(\'video-thumb__media--wide\')">'
             f'<span class="video-thumb__tag" aria-hidden="true">Play</span></span>'
             f'<span class="video-thumb__title">{esc(v["title"])}</span></button></li>'
             for v in vids)
@@ -1679,28 +1687,72 @@ VIDEO_CAT = {'INTERVIEW': 'interview', 'TRAVEL': 'travel', 'Special Travel': 'tr
              'ADVENTURE JAPAN': 'travel'}  # COLUMN は外す（コラムに貼ってあるのは他の人の音楽の YouTube で、自前の映像ではないため）
 
 
-def video_items():
-    """videos.json（記事に埋め込まれた YouTube）から、重複を除いて新しい順に13本"""
+YT_CHANNEL = 'UC0tFvjxtskreGS7ZfneQlaQ'
+
+
+def youtube_feed():
+    """YouTube チャンネルの新着（本番の ak_youtube_feed と同じ：RSS から最大15本、ショートは除く）。
+    読めたら youtube_feed.json にとっておき、読めないとき（オフライン）はそれを使う"""
+    import urllib.request
+    from datetime import datetime
+    cache = os.path.join(SCRATCH, 'youtube_feed.json')
+    try:
+        with urllib.request.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id=' + YT_CHANNEL, timeout=8) as r:
+            body = r.read().decode('utf-8')
+        out = []
+        for e in re.findall(r'<entry>(.*?)</entry>', body, re.S):
+            m = re.search(r'<yt:videoId>([^<]+)</yt:videoId>', e)
+            if not m or '/shorts/' in e:
+                continue
+            t = re.search(r'<title>([^<]*)</title>', e)
+            d = re.search(r'<published>([^<]+)</published>', e)
+            out.append({'id': m.group(1), 'title': html.unescape(t.group(1) if t else ''),
+                        'date': datetime.fromisoformat(d.group(1)).strftime('%Y-%m-%d') if d else ''})
+        if out:
+            json.dump(out, open(cache, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            return out
+    except Exception:
+        pass
+    return json.load(open(cache, encoding='utf-8')) if os.path.exists(cache) else []
+
+
+def video_items(n=60):
+    """本番の ak_videos と同じ並び：YouTube の入った記事と、チャンネルの新着を合わせて新しい順。
+    同じ動画は記事のほうを優先。コラムは出さない（貼ってあるのは他の人の音楽の YouTube のため）"""
     vids = json.load(open(os.path.join(SCRATCH, 'videos.json'), encoding='utf-8'))
-    seen, out = set(), []
+    lst = {}
     for v in vids:
-        cat = VIDEO_CAT.get(v['cat'])
-        if not cat or v['id'] in seen:
+        if v['id'] in lst:
             continue
-        seen.add(v['id'])
-        out.append(dict(v, key=cat))
-    return out[:13]
+        lst[v['id']] = dict(v, key=VIDEO_CAT.get(v['cat'], 'column' if v['cat'] == 'COLUMN' else 'other'))
+    for v in youtube_feed():
+        if v['id'] in lst:
+            lst[v['id']]['date'] = max(lst[v['id']]['date'], v['date'])
+        else:
+            lst[v['id']] = dict(v, key='youtube', sub='', path='')
+    out = sorted(lst.values(), key=lambda v: v['date'], reverse=True)
+    out = [v for v in out if v['key'] in ('interview', 'travel', 'youtube')]
+    return out[:n]
+
+
+VIDEO_LABELS = {'interview': 'Interview', 'travel': 'Travel', 'youtube': 'YouTube'}
 
 
 def video_meta(v):
-    return v['key'].title()
+    return VIDEO_LABELS[v['key']]
 
 
-def video_card(v, current):
+def video_href(v):
+    return target(v['path']) if v['path'] else ''
+
+
+def video_card(v, i):
+    href = video_href(v)
+    mid = ' is-mid' if i % 3 == 1 else ''
     return (
-        f'        <li class="video-grid__item" data-cat="{v["key"]}">\n'
+        f'        <li class="video-grid__item{mid}" data-cat="{v["key"]}">\n'
         f'          <button type="button" class="video-card" data-modal-video data-yt="{v["id"]}"'
-        f' data-title="{esc(v["title"])}" data-href="{target(v["path"])}">\n'  # 押すとその場でポップアップ再生（上のプレーヤーへ戻さない）
+        f' data-title="{esc(v["title"])}"' + (f' data-href="{href}"' if href else '') + '>\n'  # 押すとその場でポップアップ再生（上のプレーヤーへ戻さない）
         f'            <span class="video-card__media"><img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy">'
         f'<span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span>\n'
         f'            <span class="video-card__text">'
@@ -1712,19 +1764,29 @@ def video_card(v, current):
 
 
 def page_video(design):
+    """本番の page-video.php と同じ形"""
     vids = video_items()
     first = vids[0]
-    cards = '\n'.join(video_card(v, i == 0) for i, v in enumerate(vids))
-    head = list_opener('VIDEO', '28 Films',
-                       '<figure class="list-head__media"><img src="../../wp-content/uploads/2020/03/20200303_eye.jpg" alt=""></figure>',
-                       contents=[{'label': v['title'], 'href': target(v['path']), 'meta': ''} for v in vids[:4]])
+    cards = '\n'.join(video_card(v, i) for i, v in enumerate(vids))
+    head = mag_opener('VIDEO', '', '', f'https://i.ytimg.com/vi/{first["id"]}/maxresdefault.jpg',
+                      [{'label': v['title'], 'href': video_href(v) or 'https://www.youtube.com/watch?v=' + v['id']} for v in vids[:4]], '', wide=True)
+    cats = [c for c in VIDEO_LABELS if any(v['key'] == c for v in vids)]
+    if len(cats) > 1:
+        filt = ('      <div class="video-filter" role="group" aria-label="区分で絞り込む" data-filter-group>\n'
+                '        <button type="button" data-filter="all" aria-pressed="true">All</button>\n' +
+                ''.join(f'        <button type="button" data-filter="{c}" aria-pressed="false">{VIDEO_LABELS[c]}</button>\n' for c in cats) +
+                '      </div>')
+    else:
+        filt = '      <div class="video-filter" aria-hidden="true"></div>'
+    fhref = video_href(first)
+    link_attr = f'href="{fhref}"' if fhref else 'href="#" hidden'
     return head + f'''
   <section class="video-page" data-video aria-label="映像">
     <div class="container">
       <div class="video-feature">
         <div class="video-stage" data-video-stage>
           <button class="video-poster" type="button" data-video-play data-yt="{first["id"]}" data-title="{esc(first["title"])}">
-            <img src="https://i.ytimg.com/vi/{first["id"]}/hqdefault.jpg" alt="">
+            <img src="https://i.ytimg.com/vi/{first["id"]}/maxresdefault.jpg" alt="">
             <span class="video-poster__icon"><svg width="26" height="26" aria-hidden="true"><use href="#i-play"/></svg></span>
             <span class="visually-hidden">再生する</span>
           </button>
@@ -1733,17 +1795,14 @@ def page_video(design):
           <p class="video-feature__meta" data-video-meta>{esc(video_meta(first))}</p>
           <h2 class="video-feature__title" data-video-title>{esc(first["title"])}</h2>
           <p class="video-feature__sub" data-video-sub>{esc(first["sub"])}</p>
-          <p class="video-feature__links"><a class="text-link" href="{target(first["path"])}" data-video-link>記事を読む</a><a class="text-link" href="https://www.youtube.com/channel/UC0tFvjxtskreGS7ZfneQlaQ" target="_blank" rel="noopener">YouTube</a></p>
+          <p class="video-feature__links"><a class="text-link" {link_attr} data-video-link>記事を読む</a><a class="text-link" href="https://www.youtube.com/channel/{YT_CHANNEL}" target="_blank" rel="noopener">YouTube</a></p>
         </div>
       </div>
-      <div class="video-filter" role="group" aria-label="カテゴリで絞り込む" data-filter-group>
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="interview" aria-pressed="false">Interview</button>
-        <button type="button" data-filter="travel" aria-pressed="false">Travel</button>
-      </div>
-      <ul class="video-grid" data-filter-list>
+{filt}
+      <ul class="video-grid" data-filter-list data-more-list>
 {cards}
       </ul>
+      <button class="load-more" type="button" data-more>MORE STORIES{ARROW}</button>
     </div>
   </section>
 '''
