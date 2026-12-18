@@ -842,7 +842,7 @@ def list_opener(title, count, media, tabs='', filter_tabs=False, contents=()):
     g = ' data-filter-group aria-label="絞り込み"' if filter_tabs else ''
     t = f'\n      <ul class="list-head__tabs"{g}>\n{tabs}\n      </ul>' if tabs else ''
     # ページ名の日本語と本数（扉で、ページ名の横に添える）
-    ja = {'INTERVIEW': 'インタビュー', 'TRAVEL': '旅', 'COLUMN': 'コラム', 'VIDEO': '映像', 'COVER': '表紙', 'SEARCH': '検索'}.get(title, '')
+    ja = ''  # ページ名の横の日本語（表紙・検索など）は出さない
     bits = (f'<span class="list-head__ja">{ja}</span>' if ja else '') + (f'<span class="list-head__count">{count}</span>' if count else '')
     meta = f'\n          <p class="list-head__meta">{bits}</p>' if bits else ''
     m = re.search(r'<img src="([^"]+)"', media or '')

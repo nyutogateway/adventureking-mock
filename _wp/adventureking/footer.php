@@ -15,16 +15,16 @@
       <?php if ( $children ) : foreach ( $children as $c ) : ?>
       <dd><a href="<?php echo esc_url( get_category_link( $c ) ); ?>"><?php echo esc_html( $c->name ); ?></a></dd>
       <?php endforeach; else : ?>
-      <dd><a href="<?php echo esc_url( ak_cat_url( $slug ) ); ?>"><?php echo esc_html( ucfirst( strtolower( $label ) ) ); ?> 一覧</a></dd>
+      <dd><a href="<?php echo esc_url( ak_cat_url( $slug ) ); ?>">All <?php echo esc_html( ucfirst( strtolower( $label ) ) ); ?>s</a></dd>
       <?php endif; ?>
     </dl>
     <?php endforeach; ?>
     <dl>
       <dt>ABOUT</dt>
-      <dd><a href="<?php echo esc_url( home_url( '/about/' ) ); ?>">ADVENTURE KING について</a></dd>
-      <dd><a href="<?php echo esc_url( get_post_type_archive_link( 'ak_issue' ) ); ?>">バックナンバー</a></dd>
-      <dd><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">プライバシーポリシー</a></dd>
-      <dd><a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">サイトのご利用について</a></dd>
+      <dd><a href="<?php echo esc_url( home_url( '/about/' ) ); ?>">About ADVENTURE KING</a></dd>
+      <dd><a href="<?php echo esc_url( get_post_type_archive_link( 'ak_issue' ) ); ?>">Back Numbers</a></dd>
+      <dd><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a></dd>
+      <dd><a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">Terms of Use</a></dd>
     </dl>
   </div>
   <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
