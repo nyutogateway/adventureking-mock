@@ -1764,8 +1764,8 @@ def video_card(v, i):
     mid = ' is-mid' if i % 3 == 1 else ''
     return (
         f'        <li class="video-grid__item{mid}" data-cat="{v["key"]}">\n'
-        f'          <button type="button" class="video-card" data-inline-video data-yt="{v["id"]}"'
-        f' data-title="{esc(v["title"])}"' + (f' data-href="{href}"' if href else '') + '>\n'  # 押すとそのカードの場所で再生（ポップアップも、上へ戻すこともしない）
+        f'          <button type="button" class="video-card" data-modal-video data-yt="{v["id"]}"'
+        f' data-title="{esc(v["title"])}"' + (f' data-href="{href}"' if href else '') + '>\n'  # 押すと画面の中央に大きくポップアップで再生（上のプレーヤーへ戻さない）
         f'            <span class="video-card__media"><img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy">'
         f'<span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span>\n'
         f'            <span class="video-card__text">'
