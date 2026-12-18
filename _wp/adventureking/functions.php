@@ -60,6 +60,7 @@ add_action( 'wp_enqueue_scripts', function () {
 		$css['article'] = 'article.css';
 		$css['chat'] = 'chat.css';
 	} elseif ( is_page() && ! is_page_template( 'page-video.php' ) && ! is_page( 'video' ) ) {
+		$css['list'] = 'list.css'; // 文字だけの扉（list-head）
 		$css['page'] = 'page.css';
 	} else {
 		$css['list'] = 'list.css';
@@ -115,14 +116,20 @@ add_filter( 'body_class', function ( $c ) {
 	return $c;
 } );
 
-// テーマを有効にしたとき：「映像」「ADVENTURE KING について」の固定ページがなければ作る
+// テーマを有効にしたとき：「映像」「ADVENTURE KING について」「プライバシーポリシー」「サイトのご利用について」の固定ページがなければ作る
 add_action( 'after_switch_theme', function () {
 	$pages = array(
 		'video' => array( '映像', '' ),
 		'about' => array( 'ADVENTURE KING について', "<!-- wp:paragraph -->\n<p>ADVENTURE KING は、冒険を愛する大人のためのマガジンです。</p>\n<!-- /wp:paragraph -->" ),
+		'privacy-policy' => array( 'プライバシーポリシー', '' ), // 中身はテンプレート（page-privacy-policy.php）
+		'terms' => array( 'サイトのご利用について', '' ),        // 中身はテンプレート（page-terms.php）
 	);
 	foreach ( $pages as $slug => $p ) {
-		if ( ! get_page_by_path( $slug ) ) {
+		$found = get_page_by_path( $slug );
+		if ( $found && 'publish' !== $found->post_status ) {
+			wp_update_post( array( 'ID' => $found->ID, 'post_status' => 'publish' ) ); // WordPress が最初から作る下書きのプライバシーポリシーも公開する
+		}
+		if ( ! $found ) {
 			wp_insert_post( array( 'post_type' => 'page', 'post_status' => 'publish', 'post_name' => $slug,
 				'post_title' => $p[0], 'post_content' => $p[1] ) );
 		}

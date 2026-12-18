@@ -202,3 +202,38 @@
   object-fit: cover;
   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
 }
+
+/* ---------- 文字だけの固定ページ（プライバシーポリシー・サイトのご利用について・WordPress の固定ページ） ---------- */
+.ak-page {
+  max-width: 760px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 2;
+}
+
+.ak-page > * + * {
+  margin-top: 1.4em;
+}
+
+.ak-page h2 {
+  margin-top: 2.6em;
+  padding-left: 16px;
+  border-left: 3px solid var(--fg);
+  font-family: var(--font-ja);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.ak-page__lead {
+  font-family: var(--font-ja);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  letter-spacing: 0.1em;
+}
+
+.ak-page__date {
+  margin-top: 3em;
+  font-size: 0.875rem;
+  color: var(--fg-muted);
+  text-align: right;
+}

@@ -39,14 +39,7 @@
 .ak-video-grid .video-thumb { width: 100%; }
 
 /* 固定ページの本文 */
-.ak-page {
-  max-width: 760px;
-  font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 2;
-}
-.ak-page > * + * { margin-top: 1.4em; }
-.ak-page h2 { font-family: var(--font-title); font-size: 1.5rem; line-height: 1.5; margin-top: 2.4em; }
+/* 固定ページの本文（.ak-page）は page.css（モックと共通） */
 
 /* 管理バーが出ているとき、ヘッダーをその下に */
 .admin-bar .site-header { top: 32px; }

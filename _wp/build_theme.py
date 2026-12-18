@@ -46,6 +46,15 @@ open(os.path.join(THEME, 'page-about.php'), 'w', encoding='utf-8').write(
     "<?php\n/**\n * ABOUT（固定ページ「about」）。中身は _mock/about.html から build_theme.py が作る（直すときはモックを直して作り直す）\n */\nget_header();\n?>"
     + about.rstrip() + "\n<?php\nget_footer();\n")
 
+# プライバシーポリシー・サイトのご利用について も、モックの本文をそのままテンプレートにする
+for src, slug, name in (('privacy.html', 'privacy-policy', 'プライバシーポリシー'), ('terms.html', 'terms', 'サイトのご利用について')):
+    body = open(os.path.join(MOCK, src), encoding='utf-8').read()
+    body = body[body.index('<main>') + len('<main>'):body.index('</main>')]
+    body = body.replace('href="index.html"', "href=\"<?php echo esc_url( home_url( '/' ) ); ?>\"")
+    open(os.path.join(THEME, f'page-{slug}.php'), 'w', encoding='utf-8').write(
+        f"<?php\n/**\n * {name}（固定ページ「{slug}」）。中身は _mock/{src} から build_theme.py が作る（直すときはモックを直して作り直す）\n */\nget_header();\n?>"
+        + body.rstrip() + "\n<?php\nget_footer();\n")
+
 # 記事・号の写真（インポートでアイキャッチが入らなかったときの予備）。WXR から「種類:スラッグ → 写真の URL」を作る
 import json
 import urllib.parse

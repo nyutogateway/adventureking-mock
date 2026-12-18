@@ -23,6 +23,8 @@
       <dt>ABOUT</dt>
       <dd><a href="<?php echo esc_url( home_url( '/about/' ) ); ?>">ADVENTURE KING について</a></dd>
       <dd><a href="<?php echo esc_url( get_post_type_archive_link( 'ak_issue' ) ); ?>">バックナンバー</a></dd>
+      <dd><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">プライバシーポリシー</a></dd>
+      <dd><a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">サイトのご利用について</a></dd>
     </dl>
   </div>
   <p class="site-footer__copy container">&copy; ADVENTUREKING. ALL RIGHTS RESERVED.</p>
