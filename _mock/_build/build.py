@@ -780,6 +780,19 @@ def build_posts(design, head, pre, post, label):
             continue
         title = ttl(a)
         h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | ADVENTURE KING</title>', h0)
+        # 英語の本文：_build/en/<名前>.json（日本語 → 英語）があれば、その記事だけの辞書 shared/en/<名前>.js を読む
+        name = POSTNAME[path][:-5]
+        en = os.path.join(SCRATCH, 'en', name + '.json')
+        try:
+            en_map = json.load(open(en, encoding='utf-8')) if os.path.exists(en) else None
+        except ValueError:
+            en_map = None  # 書きかけの訳は使わない
+        if en_map:
+            os.makedirs(os.path.join(MOCK, 'shared', 'en'), exist_ok=True)
+            open(os.path.join(MOCK, 'shared', 'en', name + '.js'), 'w', encoding='utf-8').write(
+                'window.AK_EN_PAGE = ' + json.dumps(en_map, ensure_ascii=False) + ';\n')
+            h = h.replace('<script src="../shared/js/lang.js"></script>',
+                          f'<script src="../shared/en/{name}.js"></script>\n<script src="../shared/js/lang.js"></script>', 1)
         out = h + p0 + '<main>\n' + page_post(a, design) + '\n</main>' + post
         open(os.path.join(d, POSTNAME[path]), 'w', encoding='utf-8').write(to_root(rebase(optimize_html(out)), 1))
         n += 1
@@ -2116,7 +2129,23 @@ def to_root(html, depth):
     up, new = '../' * (depth + 1), '../' * depth
     for q in ('="', "url('", 'url("', 'url(', ', '):
         html = html.replace(q + up, q + new)
-    return html
+    return with_version(html)
+
+
+_VER = {}
+def with_version(html):
+    """CSS・JS に中身の指紋（?v=）を付ける。直したものを見る人のブラウザが、古いものを使い続けないように"""
+    import hashlib
+    def add(m):
+        rel = m.group(3)
+        f = os.path.join(MOCK, rel)
+        if rel not in _VER or rel.startswith('shared/en/'):
+            try:
+                _VER[rel] = hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
+            except OSError:
+                return m.group(0)
+        return f'{m.group(1)}{m.group(2)}{rel}?v={_VER[rel]}"'
+    return re.sub(r'((?:src|href)=")((?:\.\./)*)((?:shared/(?:js|css|en)|css)/[\w.-]+\.(?:js|css))"', add, html)
 
 
 def build(design):

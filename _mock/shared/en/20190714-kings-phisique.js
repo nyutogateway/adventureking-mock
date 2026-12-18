@@ -1,0 +1,1 @@
+window.AK_EN_PAGE = {"フィットネスモデル/パーソナルトレーナー南青山パーソナルジム ACE GYM代表ベストボディジャパンチャンピオンであるイースン裕太シェレンによる、「最強の肉体」を手にいれるためのフィットネスコーナー。": "A fitness corner on how to build the “ultimate physique,” by fitness model and personal trainer Yuta Sheren Eason, representative of ACE GYM personal gym in Minami-Aoyama and Best Body Japan champion."};

@@ -12,6 +12,12 @@
   var KEY = 'ak-mock-lang';
   var root = document.documentElement;
   var DICT = window.AK_EN || {};
+  // 記事ごとの英語の本文（shared/en/〇〇.js）があれば、辞書に足す
+  if (window.AK_EN_PAGE) {
+    for (var k in window.AK_EN_PAGE) {
+      if (Object.prototype.hasOwnProperty.call(window.AK_EN_PAGE, k)) DICT[k] = window.AK_EN_PAGE[k];
+    }
+  }
   var ATTRS = ['aria-label', 'placeholder', 'alt', 'title'];
   var JP = /[぀-ヿ㐀-鿿]/;
   var original = new WeakMap(); // 置き換えた文字ノード → 元の日本語
