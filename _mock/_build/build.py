@@ -998,11 +998,11 @@ def page_backnumber(design):
     head = list_opener('COVER', '', '')  # 表紙は下の一覧で見せるので、扉は文字だけ
     store = '\n'.join(
         f'<li><a class="store-item" href="https://akbooks.base.shop/items/{no}"{BUY_ATTR}>'
-        + (f'<span class="store-item__cover store-item__cover--double">'
-           f'<span class="store-item__sheet issue-cover"><img class="issue-cover__photo" src="../../{ISSUE["cover"]}" alt="{issue} の表紙（{ISSUE["name"]}）" loading="lazy">'
+        + (f'<span class="store-item__cover store-item__cover--double">'  # 手前は Yuko Sumida Jackson の表紙、奥に Kenji Sakaguchi
+           f'<span class="store-item__sheet"><img src="../shared/img/store/{no}.jpg" alt="{issue} の表紙（Yuko Sumida Jackson）" loading="lazy" width="640" height="903"></span>'
+           f'<span class="store-item__sheet issue-cover"><img class="issue-cover__photo" src="../../{ISSUE["cover"]}" alt="{issue} のもう1つの表紙（{ISSUE["name"]}）" loading="lazy">'
            f'<img class="issue-cover__logo" src="../../wp-content/themes/advking/img/logo.png" alt="" width="849" height="153">'
-           f'<span class="issue-cover__name">{esc(ISSUE["name"])}</span></span>'
-           f'<span class="store-item__sheet"><img src="../shared/img/store/{no}.jpg" alt="{issue} のもう1つの表紙" loading="lazy" width="640" height="903"></span></span>'
+           f'<span class="issue-cover__name">{esc(ISSUE["name"])}</span></span></span>'
            if no == ISSUE['buy'].rsplit('/', 1)[-1] else
            f'<span class="store-item__cover"><img src="../shared/img/store/{no}.jpg" alt="{issue} の表紙" loading="lazy" width="640" height="903"></span>')
         + f'<span class="store-item__no">{issue}</span><span class="store-item__season">{season}</span>'

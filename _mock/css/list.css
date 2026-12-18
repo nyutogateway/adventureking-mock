@@ -992,4 +992,3 @@
 .store-item:hover .store-item__cover--double { transform: none; box-shadow: none; }
 .store-item:hover .store-item__sheet:first-child { transform: translateX(-6%) rotate(-6deg); }
 .store-item:hover .store-item__sheet:last-child { transform: translateX(6%) rotate(6deg); }
-.store-item:hover .store-item__sheet.issue-cover { transform: translateX(-6%) rotate(-6deg); }

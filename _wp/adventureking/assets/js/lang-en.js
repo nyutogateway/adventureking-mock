@@ -877,5 +877,7 @@ window.AK_EN = {
   "15:00～/チェックアウト：～12:00":
     "From 15:00 / Check-out: until 12:00",
   "阪急嵐山駅より徒歩約10分、京都南ICより車で約30分":
-    "About 10 minutes on foot from Hankyu Arashiyama Station; about 30 minutes by car from Kyoto-minami IC"
+    "About 10 minutes on foot from Hankyu Arashiyama Station; about 30 minutes by car from Kyoto-minami IC",
+  "ISSUE 107 の表紙（Yuko Sumida Jackson）": "Cover of ISSUE 107 (Yuko Sumida Jackson)",
+  "ISSUE 107 のもう1つの表紙（Kenji Sakaguchi）": "Alternate cover of ISSUE 107 (Kenji Sakaguchi)"
 };
