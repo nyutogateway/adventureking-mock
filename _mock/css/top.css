@@ -655,10 +655,13 @@
 
 .lslide__titles {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* 中の長い言葉で列が広がらないように */
 }
 
 .lslide__title {
   grid-area: 1 / 1;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   align-content: center;
   justify-items: center;
@@ -677,9 +680,11 @@
 }
 
 .lslide__en {
+  max-width: 100%;
   font-family: var(--font-en);
-  font-size: clamp(2.25rem, 3.4vw, 3.5rem);
+  font-size: clamp(1.625rem, 3.4vw, 3.5rem); /* 狭い画面でも長い名前がはみ出さない大きさまで下げる */
   line-height: 1.05;
+  overflow-wrap: break-word;
 }
 
 .lslide__ja {

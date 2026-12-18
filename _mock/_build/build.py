@@ -851,7 +851,7 @@ def list_opener(title, count, media, tabs='', filter_tabs=False, contents=()):
     return f'''
   <section class="list-head">
     <div class="container">
-      <div class="list-head__opener{' list-head__opener--plain' if not media else ''}">
+      <div class="list-head__opener{' list-head__opener--plain' if not media else ''}" style="--len: {len(title)}">
         {media}
         <div class="list-head__text">
           <h1 class="list-head__title">{title}</h1>{meta}
@@ -1967,9 +1967,11 @@ def page_policy(key):
     title, ja, blocks = POLICY_PAGES[key]
     body = []
     for h, paras in blocks:
+        ps = ''.join(f'<p>{x}</p>' for x in paras)
         if h:
-            body.append(f'        <h2>{h}</h2>')
-        body += [f'        <p>{x}</p>' for x in paras]
+            body.append(f'        <section class="ak-page__sec"><h2>{h}</h2><div class="ak-page__text">{ps}</div></section>')
+        else:
+            body.append(f'        <div class="ak-page__intro">{ps}</div>')
     body.append('        <p class="ak-page__date">2026年12月 制定</p>')
     return list_opener(title, '', '') + f'''
   <section class="list-body">

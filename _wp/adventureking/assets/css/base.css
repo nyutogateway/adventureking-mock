@@ -281,3 +281,9 @@ body.is-menu-open {
 [data-more][hidden] {
   display: none !important;
 }
+
+/* どの幅でも、ページが横にずれて動かないように（はみ出しは切る。clip なので sticky などはそのまま効く） */
+html,
+body {
+  overflow-x: clip;
+}

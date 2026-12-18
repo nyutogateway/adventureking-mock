@@ -383,9 +383,15 @@
   border: 0;
 }
 
+.list-head__opener--plain .list-head__text {
+  container-type: inline-size;
+}
+
+/* ページ名は、どの幅でも1行に収める（文字数 --len から大きさを決める。長い名前は小さく） */
 .list-head__opener--plain .list-head__title {
   color: var(--fg);
-  font-size: clamp(3.5rem, 12vw, 10rem);
+  font-size: min(10rem, calc(100cqi / (var(--len, 6) * 0.78)));
+  white-space: nowrap;
 }
 
 /* タブが多いときは折り返す（スマホではみ出さないように） */
@@ -592,7 +598,8 @@
 .mag-open__title {
   margin: 0;
   font-family: var(--font-en);
-  font-size: clamp(2.5rem, calc(100cqi / (var(--len) * 0.8)), 10rem);
+  font-size: min(10rem, calc(100cqi / (var(--len) * 0.8)));
+  white-space: nowrap;
   font-weight: 700;
   line-height: 0.88;
   letter-spacing: 0;

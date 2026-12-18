@@ -149,7 +149,7 @@ function ak_mag_opener( $title, $ja, $slug, $img, $latest, $tabs = '', $wide = f
 /** 文字だけの扉（検索・COVER など） */
 function ak_plain_opener( $title ) {
 	return '<section class="list-head"><div class="container">' .
-		'<div class="list-head__opener list-head__opener--plain"><div class="list-head__text"><h1 class="list-head__title">' . esc_html( $title ) . '</h1></div></div>' .
+		'<div class="list-head__opener list-head__opener--plain" style="--len: ' . (int) max( 4, mb_strlen( $title ) ) . '"><div class="list-head__text"><h1 class="list-head__title">' . esc_html( $title ) . '</h1></div></div>' .
 		'<div class="list-head__bar"><ol class="breadcrumb"><li><a href="' . esc_url( home_url( '/' ) ) . '">HOME</a></li><li>' . esc_html( $title ) . '</li></ol></div>' .
 		'</div></section>';
 }

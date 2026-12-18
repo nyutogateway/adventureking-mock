@@ -311,3 +311,14 @@
 .site-header__inner {
   padding-inline: clamp(16px, 2.4vw, 32px);
 }
+
+/* とても狭い画面（〜400px）：ロゴと間を少し詰めて、ヘッダーが横にはみ出さないように */
+@media (max-width: 400px) {
+  .site-header__inner {
+    column-gap: 8px;
+  }
+
+  .site-logo {
+    width: 120px;
+  }
+}

@@ -203,9 +203,9 @@
   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
 }
 
-/* ---------- 文字だけの固定ページ（プライバシーポリシー・サイトのご利用について・WordPress の固定ページ） ---------- */
+/* ---------- 文字だけの固定ページ（プライバシーポリシー・サイトのご利用について・WordPress の固定ページ） ----------
+   幅は他のページと同じ（容器いっぱい）。広い画面では ABOUT と同じく、左に見出し・右に本文の2列 */
 .ak-page {
-  max-width: 760px;
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 2;
@@ -216,7 +216,7 @@
 }
 
 .ak-page h2 {
-  margin-top: 2.6em;
+  margin-top: 2.6rem;
   padding-left: 16px;
   border-left: 3px solid var(--fg);
   font-family: var(--font-ja);
@@ -236,4 +236,35 @@
   font-size: 0.875rem;
   color: var(--fg-muted);
   text-align: right;
+}
+
+.ak-page__text > * + *,
+.ak-page__intro > * + * {
+  margin-top: 1.4em;
+}
+
+/* 広い画面では ABOUT と同じく、左に見出し・右に本文 */
+@media (min-width: 1024px) {
+  .ak-page__sec {
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+    column-gap: 48px;
+    align-items: start;
+    margin-top: 3rem;
+  }
+
+  .ak-page__sec h2 {
+    margin-top: 0;
+    padding: 14px 0 0;
+    border-left: 0;
+    border-top: 2px solid var(--fg);
+  }
+
+  .ak-page__sec .ak-page__text {
+    padding-top: 16px;
+  }
+
+  .ak-page__intro {
+    max-width: 75%;
+  }
 }
