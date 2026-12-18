@@ -1,0 +1,187 @@
+/* ==========================================================
+   B案 card.css — 記事カード
+   小さいカードは写真の下に文字（Qualitas 風）。大きいカードだけ写真の上に文字
+   どちらもリード文なし
+   ========================================================== */
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--panel);
+  isolation: isolate;
+}
+
+.card__media {
+  height: 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s var(--ease), filter 0.5s var(--ease);
+}
+
+.card:hover .card__media img {
+  transform: scale(1.05);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.5) 42%, rgba(0, 0, 0, 0) 72%);
+  pointer-events: none;
+}
+
+.card__body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: clamp(16px, 1.8vw, 24px);
+}
+
+.card__label {
+  font-family: var(--font-label);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+
+/* 号の表記をラベルとして大きく見せる */
+.card__label--issue {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 6px 10px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
+}
+
+.card__label--issue span {
+  font-size: 0.625rem;
+  font-weight: 400;
+}
+
+.card__title {
+  margin-top: 8px;
+  font-family: var(--font-title);
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.card__sub {
+  margin-top: 6px;
+  font-family: var(--font-ja);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--fg-muted);
+}
+
+/* ---------- バリエーション ---------- */
+.card--portrait .card__media {
+  aspect-ratio: 3 / 4;
+}
+
+/* グリッドの中で大きく扱う1枚 */
+.card--lead .card__title {
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.card--lead .card__sub {
+  font-size: 1rem;
+}
+
+.card--lead .card__body {
+  padding: clamp(24px, 3vw, 40px);
+}
+
+/* 枠線付き（コラム） */
+.card--framed .card__media {
+  outline: 1px solid var(--line-strong);
+  outline-offset: 6px;
+  margin: 7px;
+  transition: outline-color 0.3s;
+}
+
+.card--framed:hover .card__media {
+  outline-color: var(--fg);
+}
+
+.card--framed .card__media {
+  aspect-ratio: 1 / 1;
+}
+
+/* ---------- 写真の下に文字（lead 以外） ---------- */
+.card:not(.card--lead) {
+  background: none;
+  overflow: visible;
+}
+
+.card:not(.card--lead)::after {
+  display: none;
+}
+
+.card:not(.card--lead) .card__media {
+  height: auto;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.card:not(.card--lead) .card__body {
+  position: static;
+  padding: 14px 0 0;
+}
+
+.card:not(.card--lead) .card__label {
+  color: var(--fg-muted);
+  font-weight: 400;
+}
+
+.card:not(.card--lead) .card__title {
+  margin-top: 4px;
+  font-family: var(--font-title);
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.card:not(.card--lead):hover .card__title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+/* ---------- 写真の上に文字（lead） ---------- */
+.card--lead {
+  color: var(--on-photo);
+}
+
+.card--lead .card__label {
+  color: var(--accent-on-photo);
+}
+
+.card--lead .card__sub {
+  color: var(--on-photo-muted);
+}
+
+/* 号の表記（白地のときは黒いラベル） */
+.card:not(.card--lead) .card__label--issue {
+  background: var(--fg);
+  color: var(--bg);
+  font-weight: 400;
+}
+
+/* 人物の位置に合わせた切り抜き位置（左からの%） */
+.obj-22 { object-position: 22% 50%; }
+.obj-48 { object-position: 48% 50%; }
+.obj-60 { object-position: 60% 50%; }
+.obj-62 { object-position: 62% 50%; }

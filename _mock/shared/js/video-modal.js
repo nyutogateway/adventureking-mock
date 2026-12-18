@@ -41,6 +41,7 @@
     frame.replaceChildren(iframe);
     title.textContent = button.dataset.title || '';
     link.setAttribute('href', button.dataset.href || '#');
+    link.hidden = !button.dataset.href; // YouTube だけの映像（記事なし）はリンクを出さない
     dialog.showModal();
     document.body.classList.add('is-modal-open');
   }

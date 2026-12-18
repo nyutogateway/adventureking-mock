@@ -606,9 +606,46 @@ def _ends_sentence(t):
     return t.rstrip()[-1:] in '。！？!?」』）)'
 
 
+def split_inline_speakers(blocks):
+    """吹き出しの中に「質問＋改行＋MEGUMI：答え」がまとめて入っている記事を、話し手ごとの吹き出しに分け直す。
+    行頭の「名前：」が記事の中で2回以上出てくる名前だけを話し手とみなし、名前のない行は聞き手（AK）の発言にする"""
+    pre = re.compile(r'^([^\s：:、。「」]{1,15})[：:]\s*(.+)$', re.S)
+    lines = lambda v: [ln.strip() for t in v['text'] for ln in t.split('\n') if ln.strip()]
+    count = {}
+    for k, v in blocks:
+        if k == 'turn':
+            for ln in lines(v):
+                if (m := pre.match(ln)):
+                    count[m.group(1)] = count.get(m.group(1), 0) + 1
+    names = {n for n, c in count.items() if c >= 2}
+    if not names:
+        return blocks
+    out = []
+    for k, v in blocks:
+        if k != 'turn' or not any((m := pre.match(ln)) and m.group(1) in names for ln in lines(v)):
+            out.append((k, v))
+            continue
+        cur = None
+        for ln in lines(v):
+            m = pre.match(ln)
+            if m and m.group(1) in names:
+                who, ln = m.group(1), m.group(2)
+            elif cur is None:
+                who = 'AK'
+            else:
+                who = cur['name']
+            if cur is None or who != cur['name']:
+                host = who == 'AK'
+                cur = {'side': 'host' if host else 'guest', 'icon': HOST_ICON if host else None, 'name': who, 'text': []}
+                out.append(('turn', cur))
+            cur['text'].append(ln)
+    return out
+
+
 def to_dialogue(blocks):
     """文字だけで書かれた対談（「瀬戸　〜」「那須川　〜」のように名前のあとに発言が続き、行ごとに段落が切れているもの）を、
     会話の形（turn）に組み直す。「−〜」で始まる見出しは聞き手の質問にする。名前の行が4つ未満の記事はそのまま返す"""
+    blocks = split_inline_speakers(blocks)
     alias = {}
     for k, v in blocks:
         if k == 'text':
@@ -728,7 +765,7 @@ def rebase(s):
 
 
 def build_posts(design, head, pre, post, label):
-    d = os.path.join(MOCK, design, 'posts')
+    d = os.path.join(MOCK, 'posts')
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d):
         if f.endswith('.html'):
@@ -742,9 +779,9 @@ def build_posts(design, head, pre, post, label):
         if path in SPECIAL:
             continue
         title = ttl(a)
-        h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | {label} | ADVENTURE KING デザインモック</title>', h0)
+        h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | ADVENTURE KING</title>', h0)
         out = h + p0 + '<main>\n' + page_post(a, design) + '\n</main>' + post
-        open(os.path.join(d, POSTNAME[path]), 'w', encoding='utf-8').write(rebase(optimize_html(out)))
+        open(os.path.join(d, POSTNAME[path]), 'w', encoding='utf-8').write(to_root(rebase(optimize_html(out)), 1))
         n += 1
     print('wrote', design, f'posts/ x{n}')
 
@@ -773,11 +810,9 @@ def mag_opener(title, ja, count, img, contents, tabs_html):
       <div class="mag-open">
         <figure class="mag-open__photo"><img src="{img}" alt=""></figure>
         <div class="mag-open__page" style="--len: {len(title)}">
-          <p class="mag-open__run"><span>ADVENTURE KING</span><span>Section {no}</span></p>
+          <p class="mag-open__run"><span>ADVENTURE KING</span></p>
           <div class="mag-open__head">
-            <p class="mag-open__kicker">— Section {no}</p>
             <h1 class="mag-open__title">{title}</h1>
-            <p class="mag-open__ja">{ja}</p>
           </div>
 {toc}        </div>
       </div>
@@ -966,7 +1001,7 @@ def page_backnumber(design):
   <section class="list-body">
     <div class="container">
       <section class="bn-store" aria-labelledby="bn-store-title">
-        <div class="bn-buy"><h2 class="bn-buy__title" id="bn-store-title"><span class="bn-buy__en">On Sale</span><span>オンラインストアで買える号</span></h2><p class="bn-buy__links"><a class="bn-buy__link bn-buy__link--line" href="{ISSUE['amazon']}"{BUY_ATTR}>Amazon</a><a class="bn-buy__link" href="{ISSUE['shop']}"{BUY_ATTR}>Online Store<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
+        <div class="bn-buy"><h2 class="bn-buy__title" id="bn-store-title"><span class="bn-buy__en">On Sale</span></h2><p class="bn-buy__links"><a class="bn-buy__link bn-buy__link--line" href="{ISSUE['amazon']}"{BUY_ATTR}>Amazon</a><a class="bn-buy__link" href="{ISSUE['shop']}"{BUY_ATTR}>Online Store<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
         <ul class="bn-grid bn-grid--store">
 {store}
         </ul>
@@ -1134,14 +1169,16 @@ def page_voice_guest(g):
     """VOICE の出演者のページ：写真とプロフィール、声の全エピソード（押すとその場で聴ける）、本誌に出た記事、ほかの出演者"""
     def build_page(design):
         eps = '\n'.join(
-            # 押すとその場で再生（voice-player.js）。もう一度押すと一時停止。下の線が聴いたところまで伸びる
-            f'            <li><button class="vg-ep" type="button" data-audio="{esc(e["audio"])}" aria-pressed="false" aria-label="{esc(e["title"])} を再生">'
-            f'<span class="vg-ep__icon" aria-hidden="true"><svg class="vg-ep__i-play" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>'
-            f'<svg class="vg-ep__i-pause" width="12" height="12" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>'
-            f'<span class="vg-ep__no">{("#" + e["no"]) if e["no"] else "EP"}</span>'
-            f'<span class="vg-ep__title">{esc(e["title"])}</span>'
-            f'<span class="vg-ep__time" data-audio-time>Listen</span>'
-            f'<span class="vg-ep__bar" aria-hidden="true"><span data-audio-bar></span></span></button></li>'
+            # 大きな再生ボタンと題。波形を押すとその位置へ。再生中は画面の下に小さなプレーヤーが残る（voice-player.js）
+            f'            <li class="vg-ep" data-ep>'
+            f'<button class="vg-ep__play" type="button" data-audio="{esc(e["audio"])}" aria-pressed="false" aria-label="{esc(e["title"])} を再生">'
+            f'<span class="vg-ep__icon" aria-hidden="true"><svg class="vg-ep__i-play" width="16" height="16" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>'
+            f'<svg class="vg-ep__i-pause" width="16" height="16" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span></button>'
+            f'<div class="vg-ep__body"><p class="vg-ep__meta"><span class="vg-ep__no">{("#" + e["no"]) if e["no"] else "Episode"}</span>'
+            f'<span class="vg-ep__now" aria-hidden="true"><i></i><i></i><i></i>Now Playing</span></p>'
+            f'<p class="vg-ep__title">{esc(e["title"])}</p>'
+            f'<div class="vg-ep__wave" data-audio-wave role="slider" tabindex="0" aria-label="再生位置" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>'
+            f'<p class="vg-ep__foot"><span data-audio-time>0:00</span><span data-audio-dur>Listen</span></p></div></li>'
             for e in g['eps'])
         photos = '\n'.join(f'          <li><img src="{esc(u)}" alt="" loading="lazy"></li>' for u in g['photos'][1:])
         cards = '\n'.join(piece(a, pcls(design)) for a in g['arts'])
@@ -1168,7 +1205,7 @@ def page_voice_guest(g):
       <div class="vg-hero__inner">
         <figure class="vg-hero__photo"><img src="{esc(g["img"])}" alt="{esc(g["ja"])}"></figure>
         <div class="vg-hero__text">
-          <p class="vg-hero__label"><span class="vg-hero__en-label">Voice</span><span>出演者</span></p>
+          <p class="vg-hero__label"><span class="vg-hero__en-label">Voice</span></p>
           <h1 class="vg-hero__name">{esc(g["ja"])}</h1>
           {f'<p class="vg-hero__en">{esc(g["en"])}</p>' if g["en"] else ''}
           <p class="vg-hero__role">{esc(g["role"])}</p>
@@ -1592,7 +1629,6 @@ def section_isplit_b(kind, sid, title, more, main_path, main_label, main_title, 
         cards.append(
             f'          <li><a class="isplit-card" href="{target(a["path"])}">'
             f'<figure class="isplit-card__media"><img src="../../{a["img"]}" alt="" loading="lazy"></figure>'
-            f'<span class="isplit-card__no">{i:02d}</span>'
             f'<span class="isplit-card__meta">{esc(label_of(a))}</span>'
             f'<span class="isplit-card__title">{esc(ttl(a))}</span>'
             + (f'<span class="isplit-card__sub">{esc(sub)}</span>' if sub else '') +
@@ -1640,7 +1676,7 @@ def page_top(design):
 # VIDEO（その場で再生できる映像の一覧）
 # ------------------------------------------------------------------
 VIDEO_CAT = {'INTERVIEW': 'interview', 'TRAVEL': 'travel', 'Special Travel': 'travel', 'OVERSEAS': 'travel',
-             'ADVENTURE JAPAN': 'travel', 'COLUMN': 'column'}
+             'ADVENTURE JAPAN': 'travel'}  # COLUMN は外す（コラムに貼ってあるのは他の人の音楽の YouTube で、自前の映像ではないため）
 
 
 def video_items():
@@ -1663,14 +1699,14 @@ def video_meta(v):
 def video_card(v, current):
     return (
         f'        <li class="video-grid__item" data-cat="{v["key"]}">\n'
-        f'          <button type="button" class="video-card" data-video-select data-yt="{v["id"]}"'
-        f' data-title="{esc(v["title"])}" data-sub="{esc(v["sub"])}" data-meta="{esc(video_meta(v))}"'
-        f' data-href="{target(v["path"])}" aria-current="{str(current).lower()}">\n'
+        f'          <button type="button" class="video-card" data-modal-video data-yt="{v["id"]}"'
+        f' data-title="{esc(v["title"])}" data-href="{target(v["path"])}">\n'  # 押すとその場でポップアップ再生（上のプレーヤーへ戻さない）
         f'            <span class="video-card__media"><img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy">'
-        f'<span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span></span>\n'
-        f'            <span class="video-card__meta">{esc(video_meta(v))}</span>\n'
-        f'            <span class="video-card__title">{esc(v["title"])}</span>\n'
-        f'            <span class="video-card__sub">{esc(v["sub"])}</span>\n'
+        f'<span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span>\n'
+        f'            <span class="video-card__text">'
+        f'<span class="video-card__meta">{esc(video_meta(v))}</span>'
+        f'<span class="video-card__title">{esc(v["title"])}</span>'
+        f'<span class="video-card__sub">{esc(v["sub"])}</span></span></span>\n'
         f'          </button>\n'
         f'        </li>')
 
@@ -1704,7 +1740,6 @@ def page_video(design):
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="interview" aria-pressed="false">Interview</button>
         <button type="button" data-filter="travel" aria-pressed="false">Travel</button>
-        <button type="button" data-filter="column" aria-pressed="false">Column</button>
       </div>
       <ul class="video-grid" data-filter-list>
 {cards}
@@ -1965,11 +2000,21 @@ def run_img_jobs():
 DESIGN = 'b'
 
 
+def to_root(html, depth):
+    """ページは b/ に置く前提の道筋で組み立て、書き出すときに _mock/ 直下から見た形に直す（../ を1つ減らす）
+    depth：0＝_mock/ 直下のページ、1＝_mock/posts/ の記事"""
+    up, new = '../' * (depth + 1), '../' * depth
+    for q in ('="', "url('", 'url("', 'url(', ', '):
+        html = html.replace(q + up, q + new)
+    return html
+
+
 def build(design):
     global DESIGN
     DESIGN = design
-    d = os.path.join(MOCK, design)
-    src = open(os.path.join(d, 'index.html'), encoding='utf-8').read()
+    d = MOCK  # URL に案の名前（b/）を出さない：_mock/ 直下に書き出す
+    # ヘッダー・フッターの元（手書き）。道筋は b/ に置いたときの形のまま
+    src = open(os.path.join(MOCK, '_build', 'layout.html'), encoding='utf-8').read()
     head = src[:src.index('<body')]
     pre = src[src.index('<body'):src.index('<main>')]
     main = src[src.index('<main>'):src.index('</main>') + len('</main>')]
@@ -1986,20 +2031,21 @@ def build(design):
     th = head.replace(CSS_ANCHOR, CSS_ANCHOR + '<link rel="stylesheet" href="css/top.css">\n')
     tp = pre.replace('<body>', '<body class="page-top">', 1)
     index = th + tp + '<main>\n' + page_top(design) + '</main>' + post
-    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(optimize_html(index))
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(to_root(optimize_html(index), 0))
 
     for page, (title, css, fn) in PAGES.items():
-        h = re.sub(r'<title>.*?</title>', f'<title>{title} | {label} | ADVENTURE KING デザインモック</title>', head)
+        h = re.sub(r'<title>.*?</title>', f'<title>{title} | ADVENTURE KING</title>', head)
         links = ''.join(f'<link rel="stylesheet" href="css/{c}">\n' for c in css)
         h = h.replace(CSS_ANCHOR, CSS_ANCHOR + links)
         body_cls = 'page-' + page.split('.')[0]
         p = pre.replace('<body>', f'<body class="{body_cls}">', 1)
         out = h + p + '<main>\n' + fn(design) + '\n</main>' + post
-        open(os.path.join(d, page), 'w', encoding='utf-8').write(optimize_html(out))
+        open(os.path.join(d, page), 'w', encoding='utf-8').write(to_root(optimize_html(out), 0))
         print('wrote', design, page)
 
     build_posts(design, head, pre, post, label)
 
 
-build('b')
-run_img_jobs()
+if __name__ == '__main__':  # wxr.py から関数だけ読み込めるように
+    build('b')
+    run_img_jobs()

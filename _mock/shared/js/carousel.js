@@ -1,7 +1,7 @@
 /* ==========================================================
    carousel.js — 横に並べたサムネイルのスライダー（トップの VIDEO・BACK NUMBER）
    ・左右の矢印で1枚ずつ送る
-   ・端まで行ったら、反対側の端へ戻る（現行サイトの slick の infinite と同じ考え方）
+   ・端まで行ったら止まり、その向きの矢印は薄くなって押せなくなる
    ・指やトラックパッドでの横スクロールにも対応（scroll-snap）
    ========================================================== */
 (function () {
@@ -27,9 +27,7 @@
     function go(dir) {
       var max = track.scrollWidth - track.clientWidth;
       var left = track.scrollLeft + dir * step();
-      // 端を越えたら、反対側の端へ
-      if (dir > 0 && track.scrollLeft >= max - 2) left = 0;
-      if (dir < 0 && track.scrollLeft <= 2) left = max;
+      left = Math.max(0, Math.min(max, left)); // 端で止める（反対側へは飛ばない）
       track.scrollTo({ left: left, behavior: reduce ? 'auto' : 'smooth' });
     }
 
@@ -48,6 +46,15 @@
       bar.style.setProperty('--size', visible);
       bar.style.setProperty('--pos', ratio * (1 - visible) / visible);
     }
+    // 端に着いたら、その向きの矢印を薄くして押せないようにする
+    function ends() {
+      var max = track.scrollWidth - track.clientWidth;
+      if (prevBtn) prevBtn.disabled = track.scrollLeft <= 2;
+      if (nextBtn) nextBtn.disabled = track.scrollLeft >= max - 2;
+    }
+    track.addEventListener('scroll', ends, { passive: true });
+    window.addEventListener('resize', ends);
+    ends();
     track.addEventListener('scroll', progress, { passive: true });
     window.addEventListener('resize', progress);
     progress();

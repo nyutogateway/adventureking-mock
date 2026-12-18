@@ -38,7 +38,7 @@
     'html.lang-pending body{visibility:hidden}' +
     'html[lang="en"] .lslide__ja,html[lang="en"] .mag-open__ja,html[lang="en"] .list-head__ja,' +
     'html[lang="en"] .vg-section__ja,html[lang="en"] .ed-head__ja,html[lang="en"] .sec-head__ja,' +
-    'html[lang="en"] .buy-banner__label>span:not(.buy-banner__en){display:none}';
+    'html[lang="en"] .buy-banner__label>span:not(.buy-banner__en),html[lang="en"] .bn-buy__title>span:not(.bn-buy__en){display:none}';
   document.head.appendChild(style);
   root.lang = lang;
   if (lang === 'en') {
@@ -54,6 +54,7 @@
     [/^(.+) を再生$/, function (m) { return 'Play: ' + tr(m[1]); }],
     [/^(.+) をすべて見る$/, function (m) { return 'View all ' + tr(m[1]); }],
     [/^(.+) 一覧へ$/, function (m) { return 'Back to ' + tr(m[1]); }],
+    [/^(.+) 一覧$/, function (m) { return 'All ' + tr(m[1]); }],
     [/^(\d{4})年の表紙$/, function (m) { return 'Covers of ' + m[1]; }],
     [/^写真 (\d+)$/, function (m) { return 'Photo ' + m[1]; }],
     [/^#(.+)$/, function (m) { return done(m[1]) ? '#' + tr(m[1]) : null; }],
@@ -132,13 +133,40 @@
     }
   }
 
+  // ---------- 英語版がある記事：本文を丸ごと入れ替える ----------
+  // <template data-en-start> と <template data-en-body>（中身が英語の本文）のあいだが日本語の本文
+  var swaps = [];
+  function swapBodies() {
+    document.querySelectorAll('template[data-en-body]').forEach(function (end) {
+      var s = swaps.filter(function (x) { return x.end === end; })[0];
+      if (!s) {
+        var start = end.parentNode.querySelector('template[data-en-start]');
+        if (!start) return;
+        s = { start: start, end: end, ja: null, en: null };
+        swaps.push(s);
+      }
+      if (lang === 'en' && !s.ja) {
+        s.ja = document.createDocumentFragment();
+        while (s.start.nextSibling && s.start.nextSibling !== end) s.ja.appendChild(s.start.nextSibling);
+        var en = end.content.cloneNode(true);
+        s.en = Array.prototype.slice.call(en.childNodes);
+        end.parentNode.insertBefore(en, end);
+      } else if (lang !== 'en' && s.ja) {
+        s.en.forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
+        end.parentNode.insertBefore(s.ja, end);
+        s.ja = null;
+        s.en = null;
+      }
+    });
+  }
+
   // ---------- 訳していない記事への一言 ----------
   // 記事の本文に日本語が残っているときだけ、本文の頭に「日本語のみ」と添える
   function notice() {
     var body = document.querySelector('.post-body');
     var old = document.querySelector('.lang-notice');
     if (lang !== 'en') { if (old) old.remove(); return; }
-    if (!body || old) return;
+    if (!body || old || document.querySelector('template[data-en-body]')) return;
     if (!JP.test(body.textContent)) return;
     var p = document.createElement('p');
     p.className = 'lang-notice';
@@ -176,6 +204,7 @@
   function apply() {
     busy = true;
     root.lang = lang;
+    swapBodies();
     if (lang === 'en') {
       walk(document.head.querySelector('title') || document.head);
       walk(document.body);

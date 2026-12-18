@@ -43,13 +43,12 @@
         var linkEl = root.querySelector('[data-video-link]');
         if (subEl && button.dataset.sub !== undefined) subEl.textContent = button.dataset.sub;
         if (metaEl && button.dataset.meta) metaEl.textContent = button.dataset.meta;
-        if (linkEl && button.dataset.href) linkEl.setAttribute('href', button.dataset.href);
-        playVideo(stage, button.dataset.yt, button.dataset.title);
-        // プレーヤーが画面の外なら、そこまで戻す
-        var box = stage.getBoundingClientRect();
-        if (box.top < 0 || box.bottom > window.innerHeight) {
-          stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (linkEl) {
+          // 記事のない動画（YouTube だけ）は「記事を読む」を隠す
+          linkEl.hidden = !button.dataset.href;
+          if (button.dataset.href) linkEl.setAttribute('href', button.dataset.href);
         }
+        playVideo(stage, button.dataset.yt, button.dataset.title); // 画面は動かさない（わざわざ上へ戻さない）
       });
     });
   });

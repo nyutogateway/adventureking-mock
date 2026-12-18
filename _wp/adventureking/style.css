@@ -1,0 +1,11 @@
+/*
+Theme Name: ADVENTURE KING
+Theme URI: https://adventureking.jp/
+Description: ADVENTURE KING のテーマ（白基調・編集グリッド型）。号（表紙・購入リンク）は「号」メニュー、各段の Pick Up と映像の YouTube ID は投稿の編集画面、お知らせの帯は「外観 → カスタマイズ」で変えられます。
+Version: 0.1.0
+Requires at least: 6.4
+Requires PHP: 8.0
+Text Domain: adventureking
+*/
+
+/* 見た目は assets/css/ のファイル（モックと同じもの）で組んでいます */

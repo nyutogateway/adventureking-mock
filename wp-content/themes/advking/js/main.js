@@ -74,11 +74,3 @@ $(function () {
     }
   });
 });
-/* ===== モック確認用：右下に A案・B案 への切り替えバーを出す（_mock/shared/js/current-bar.js）。本番には入れない ===== */
-(function () {
-  var me = document.currentScript;
-  if (!me) return;
-  var s = document.createElement('script');
-  s.src = new URL('../../../../_mock/shared/js/current-bar.js', me.src).href;
-  (document.body || document.head).appendChild(s);
-})();

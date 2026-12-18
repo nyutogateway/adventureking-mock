@@ -12,6 +12,7 @@ window.AK_EN = {
   '対談記事': 'Interview',
   '記事': 'Story',
   '一覧': 'List',
+  'すべて見る': 'View all',
   '映像': 'Video',
   'カテゴリ': 'Category',
   'バックナンバー': 'Back Issues',
