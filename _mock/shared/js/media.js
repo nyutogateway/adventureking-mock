@@ -53,6 +53,53 @@
     });
   });
 
+  /* ---------- VIDEO の一覧：押したカードの場所で、そのまま再生する ----------
+     再生できるのは1本だけ。別のカードを押すと、前のカードは写真に戻る */
+  var playing = null;
+  function stopInline() {
+    if (!playing) return;
+    playing.box.replaceWith(playing.button);
+    playing = null;
+  }
+  document.querySelectorAll('[data-inline-video]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      if (location.protocol === 'file:') {
+        window.open('https://www.youtube.com/watch?v=' + encodeURIComponent(button.dataset.yt), '_blank', 'noopener');
+        return;
+      }
+      stopInline();
+      var box = document.createElement('div');
+      box.className = 'video-card is-playing';
+      var media = document.createElement('div');
+      media.className = 'video-card__media';
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(button.dataset.yt) + '?autoplay=1&rel=0&playsinline=1';
+      iframe.title = button.dataset.title || 'YouTube';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      media.appendChild(iframe);
+      box.appendChild(media);
+      // 題と記事へのリンクは動画の下に（動画の上に重ねると操作のじゃまになる）
+      var cap = document.createElement('p');
+      cap.className = 'video-card__caption';
+      cap.textContent = button.dataset.title || '';
+      if (button.dataset.href) {
+        var a = document.createElement('a');
+        a.className = 'text-link';
+        a.href = button.dataset.href;
+        a.textContent = '記事を読む';
+        cap.appendChild(a);
+      }
+      box.appendChild(cap);
+      button.replaceWith(box);
+      playing = { button: button, box: box };
+    });
+  });
+  // 絞り込み・MORE STORIES で隠れたら止める
+  document.addEventListener('click', function (e) {
+    if (playing && e.target.closest && e.target.closest('[data-filter], [data-more]')) stopInline();
+  });
+
   /* ---------- VOICE ----------
      data-src に音声ファイルの URL があれば実際に再生する。
      まだ音源がないので、空のときは 30 秒のデモとして進むだけ。 */

@@ -61,7 +61,7 @@ if ( $vids ) {
       <ul class="video-grid" data-filter-list data-more-list>
         <?php foreach ( $vids as $i => $v ) : ?>
         <li class="video-grid__item<?php echo 1 === $i % 3 ? ' is-mid' : ''; ?>" data-cat="<?php echo esc_attr( $v['cat'] ); ?>">
-          <button type="button" class="video-card" data-modal-video data-yt="<?php echo esc_attr( $v['id'] ); ?>" data-title="<?php echo esc_attr( $v['title'] ); ?>" data-href="<?php echo esc_url( $v['href'] ); ?>"><?php // 押すとその場でポップアップ再生（上のプレーヤーへ戻さない） ?>
+          <button type="button" class="video-card" data-inline-video data-yt="<?php echo esc_attr( $v['id'] ); ?>" data-title="<?php echo esc_attr( $v['title'] ); ?>" data-href="<?php echo esc_url( $v['href'] ); ?>"><?php // 押すとそのカードの場所で再生（ポップアップも、上へ戻すこともしない） ?>
             <span class="video-card__media"><img src="<?php echo esc_url( $v['img'] ); ?>" alt="" loading="lazy"><span class="video-card__play"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg></span>
             <span class="video-card__text"><span class="video-card__meta"><?php echo esc_html( $v['meta'] ); ?></span><span class="video-card__title"><?php echo esc_html( $v['title'] ); ?></span><span class="video-card__sub"><?php echo esc_html( $v['sub'] ); ?></span></span></span>
           </button>
