@@ -78,7 +78,7 @@ add_action( 'wp_enqueue_scripts', function () {
 		wp_enqueue_script( 'ak-' . $h, AK_URI . '/assets/js/' . $h . '.js', array(), ak_ver( 'js/' . $h . '.js' ), false );
 	}
 	foreach ( array( 'nav', 'slider', 'media', 'filter', 'load-more', 'gallery', 'carousel', 'video-modal', 'voice-player',
-		'split-scroll', 'latest-slide', 'notice', 'scroll-feel', 'motion' ) as $h ) {
+		'split-scroll', 'latest-slide', 'notice', 'motion' ) as $h ) {
 		wp_enqueue_script( 'ak-' . $h, AK_URI . '/assets/js/' . $h . '.js', array(), ak_ver( 'js/' . $h . '.js' ), true );
 	}
 } );

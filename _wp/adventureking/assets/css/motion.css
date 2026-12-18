@@ -486,23 +486,6 @@ html.pt-in-go .site-footer {
   overflow-clip-margin: 0;
 }
 
-/* ==========================================================
-   先を読みたくなる、静かな手がかり（scroll-feel.js）
-   ========================================================== */
-/* 読み進めた分の線：ヘッダーのすぐ下、左から伸びる */
-.read-line {
-  position: fixed;
-  top: var(--header-h, 69px);
-  left: 0;
-  right: 0;
-  z-index: 95;
-  height: 1px;
-  background: var(--fg);
-  transform: scaleX(0);
-  transform-origin: 0 50%;
-  pointer-events: none;
-}
-
 /* 段の見出し：文字が下からせり上がり、右の線が左から引かれる */
 .has-motion .ed-head.reveal { transform: none; }
 .has-motion .ed-head.reveal .ed-head__title {
